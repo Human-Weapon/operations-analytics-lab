@@ -1,0 +1,11 @@
+rule,rank,ref,origin,destination,max_hours_late,review_cents,verified_cents
+value,1,T071,Glen,Brook,259,548145,548145
+value,2,T031,Cove,Mesa,33,523075,0
+value,3,T088,Cove,Glen,129,513975,513975
+value,4,T029,Cove,Brook,173,308385,308385
+value,5,T040,Glen,Brook,74,254375,9455
+age,1,T071,Glen,Brook,259,548145,548145
+age,2,T011,Brook,Glen,256,52305,52305
+age,3,T032,Mesa,Brook,248,19150,19150
+age,4,T052,Brook,Cove,247,8800,8800
+age,5,T043,Mesa,Brook,232,104300,104300

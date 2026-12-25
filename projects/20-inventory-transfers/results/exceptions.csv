@@ -1,0 +1,17 @@
+snapshot,id,ref,lot,site,issue,held
+close,2,T001,A,Cove,excess claim,4
+close,16,T001,Z,Cove,unplanned lot,5
+close,17,T001,A,Mesa,wrong site,4
+close,18,T999,A,Cove,unknown transfer,3
+review,2,T001,A,Cove,excess claim,4
+review,16,T001,Z,Cove,unplanned lot,5
+review,17,T001,A,Mesa,wrong site,4
+review,18,T999,A,Cove,unknown transfer,3
+revised,2,T001,A,Cove,excess claim,4
+revised,16,T001,Z,Cove,unplanned lot,5
+revised,17,T001,A,Mesa,wrong site,4
+revised,18,T999,A,Cove,unknown transfer,3
+verified,2,T001,A,Cove,excess claim,4
+verified,16,T001,Z,Cove,unplanned lot,5
+verified,17,T001,A,Mesa,wrong site,4
+verified,18,T999,A,Cove,unknown transfer,3

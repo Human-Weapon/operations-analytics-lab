@@ -1,0 +1,9 @@
+reference,candidate,days_costlier,days_tied,days_cheaper,worst_day,extra_usd_worst_day
+oldest,queue,6,0,74,119,350
+oldest,appointments,16,2,62,118,328
+oldest,queue_guard,12,1,67,72,292
+oldest,appointments_guard,19,3,58,132,326
+queue,appointments,54,6,20,125,766
+queue,queue_guard,49,21,10,125,1490
+appointments,appointments_guard,45,23,12,62,1286
+queue_guard,appointments_guard,49,6,25,124,530

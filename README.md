@@ -1,6 +1,6 @@
 # Operations & Data Analytics Lab
 
-**18 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
+**20 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
 
 ## Three ways to explore the work
 
@@ -8,7 +8,7 @@
 |---|---|---|
 | **Operational excellence** | Would one more packer pay for a shift? Under a 25% demand surge, modeled cost fell by **$689 per shift**. On a regular day the same hire added $136. | [Dispatch study](projects/01-dispatch/) · [A3 report](projects/01-dispatch/results/a3.pdf) |
 | **Industrial quality** | Can a precise gage still read high? A crossed study passed the precision screen. Reference measurements uncovered **23.92 µm of bias**. | [Minitab and Python](projects/06-pipe-quality/) · [Study chart](projects/06-pipe-quality/results/study.png) |
-| **Predictive analytics** | Which alerts give planners at least two days of warning? On unseen pumps the multisensor model flagged **74 of 104 failures**, versus 58 for the vibration rule. | [Out-of-time test](projects/13-predictive-maintenance/) · [Alert ledger](projects/13-predictive-maintenance/results/alert_audit.csv) |
+| **Predictive analytics** | Which pump failures can planners anticipate? The multisensor rule flagged **74 of 104 failures** between 48 and just under 96 hours ahead, versus 58 for vibration alone. Of its 231 visits, 157 had no matching failure. | [Out-of-time test](projects/13-predictive-maintenance/) · [Alert ledger](projects/13-predictive-maintenance/results/alert_audit.csv) |
 
 [![A3 decision report showing simulated warehouse flow, policy trade-offs and pilot design](projects/01-dispatch/results/a3.png)](projects/01-dispatch/results/a3.pdf)
 
@@ -17,6 +17,8 @@
 | Case | Question | Methods |
 |---|---|---|
 | [Inventory reconciliation](projects/02-stock-ledger/) | Which count differences survive late postings? | SQL cutoff logic, Power BI, DAX |
+| [Inbound dock scheduling](projects/19-dock-scheduling/) | Which truck gets the next door when the cheapest schedule leaves bulky loads waiting? | Rolling decisions, matched simulations, queue priorities |
+| [Inventory in transit](projects/20-inventory-transfers/) | With just five calls, which overdue transfers should receiving investigate? | SQLite window functions, FIFO allocation, inventory conservation |
 | [Supplier risk](projects/04-supplier-risk/) | How much should a buyer pay to reduce shortage risk? | Integer enumeration, CVaR, stress testing |
 | [Demand and inventory](projects/05-demand-inventory/) | How much working capital does a higher fill rate require? | Rolling forecasts, intermittent demand, policy replay |
 | [Shift scheduling](projects/07-staffing/) | How many agency shifts are necessary during absences? | OR-Tools CP-SAT, skill and rest constraints |
@@ -52,8 +54,14 @@ python -m unittest discover -s tests
 python tools/reproduce.py --jobs 2
 ```
 
-To follow the staffing decision from the warehouse simulation to the next-day forecast, run `python tools/reproduce.py 1 16`. The runner checks the project index against the folders, regenerates tables in temporary copies and checks for missing or extra files. Headers, integer amounts, identifiers and JSON types must match. Floating-point measurements allow an absolute difference of 0.000000001. See [the comparison code](tools/reproduce.py) and [regression tests](tests/test_reproduce.py). Keep Python assertions enabled.
+To follow the staffing decision from the warehouse simulation to the next-day forecast, run `python tools/reproduce.py 1 16`. Keep Python assertions enabled.
 
-The default run uses the archived Minitab measurements for comparison. Optional native checks for Minitab, Spark, Tableau Hyper and Power BI are described in the relevant project folders. To regenerate shared assets after changing an input, use [the charts](tools/figures.py), [Power BI builder](tools/build_reports.py) and [Spark notebook builder](tools/build_spark_notebook.py).
+| Check | What it verifies |
+|---|---|
+| [Rebuild](tools/reproduce.py) | The project index matches the folders. Each temporary build reproduces its CSV and JSON inventory, the service dashboard HTML in case 03 and the generated SQL in case 18. Case 06 uses its archived Minitab measurements as a reference. |
+| [Comparison tests](tests/test_reproduce.py) | Table headers, row widths, integer amounts and JSON types must match. Decimal measurements allow an absolute difference of 0.000000001. |
+| [Cross-checks](tests/test_case_links.py) | The three Power BI models match their source CSVs row by row. The next-day forecast uses the paired averages from the dispatch study, rounded to cents. |
+
+The automated checks cover data and selected generated files. Review chart layouts, report filters and DAX calculations separately. Instructions for native checks in Minitab, Spark, Tableau Hyper and Power BI are in the relevant project folders. To regenerate shared assets after changing an input, use [the charts](tools/figures.py), [Power BI builder](tools/build_reports.py) and [Spark notebook builder](tools/build_spark_notebook.py).
 
 All data generators run locally. All monetary amounts are illustrative USD. Each study states what would require further evidence before an operational rollout.

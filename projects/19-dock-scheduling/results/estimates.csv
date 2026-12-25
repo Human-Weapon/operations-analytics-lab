@@ -1,0 +1,4 @@
+load,delay_ticks,service_ticks
+Dry,1,2
+Chilled,1,3
+Bulky,1,4
