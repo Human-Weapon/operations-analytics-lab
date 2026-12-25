@@ -1,6 +1,7 @@
 """Recompute decision quantities from stored evidence without importing generators."""
 from collections import Counter
 import csv
+from fractions import Fraction
 from pathlib import Path
 from statistics import mean, stdev
 import unittest
@@ -15,6 +16,28 @@ def read(number, table):
 
 
 class DecisionTests(unittest.TestCase):
+    def test_press_surfaces_by_symmetry(self):
+        # Orthogonal contrasts for the balanced corners, axes and extra center runs.
+        observed = read(39, "design")
+        grid = read(39, "grid")
+        self.assertEqual(len(grid), 41**2)
+        for field in ("strength", "ripple"):
+            totals = [Fraction(0)] * 6
+            for r in observed:
+                x, y = int(r["heat"]), int(r["pressure"])
+                for j, weight in enumerate((1, x, y, x*y, x*x, y*y)):
+                    totals[j] += weight * Fraction(r[field])
+            total, sx, sy, cross, xx, yy = totals
+            a = (50*total - 30*(xx+yy)) / 700
+            curvature = (50*(xx+yy) - 60*total) / 700
+            contrast = (xx-yy) / 10
+            for r in grid:
+                x, y = Fraction(r["heat"]), Fraction(r["pressure"])
+                predicted = a + (sx*x + sy*y)/30 + cross*x*y/20
+                predicted += ((curvature+contrast)*x*x + (curvature-contrast)*y*y)/2
+                self.assertEqual(round(predicted, 8), Fraction(r[field+"_fit"]))
+                self.assertEqual(round(10000+1100*x+650*y+150*x*x), int(r["cents"]))
+
     def test_market_spillovers(self):
         series = read(26, "paths")
         weights = {int(r["market"]): float(r["weight"]) for r in read(26, "donors")}

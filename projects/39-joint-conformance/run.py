@@ -1,6 +1,7 @@
 """Choose a lower-cost setting under two simultaneous specifications."""
 from scipy.stats import beta, t
 import csv
+from fractions import Fraction
 from pathlib import Path
 
 import matplotlib
@@ -47,6 +48,29 @@ def design(z):
     return np.column_stack([np.ones(len(x)),x,y,x*y,x*x,y*y])
 
 
+def exact_surfaces(X, obs):
+    """Solve this small integer design exactly, using the six-decimal observations."""
+    fixed = np.rint(obs * 1_000_000).astype(np.int64)
+    A = X.astype(np.int64)
+    assert np.array_equal(X, A) and np.array_equal(fixed / 1_000_000, obs)
+    # With six columns and these bounded inputs both cross-products fit in int64.
+    data = np.column_stack([A.T @ A, A.T @ fixed])
+    rows = [list(map(Fraction, row)) for row in data.tolist()]
+    for i, row in enumerate(rows):
+        pivot = row[i]
+        assert pivot  # The Gram matrix is positive definite for this design.
+        rows[i] = [v / pivot for v in row]
+        for j, other in enumerate(rows):
+            if j != i:
+                rows[j] = [v - other[i] * basis for v, basis in zip(other, rows[i])]
+    return np.array([[v / 1_000_000 for v in row[len(rows):]] for row in rows], dtype=object)
+
+
+def report_values(values):
+    """Round in rational arithmetic before converting to the CSV representation."""
+    return np.array([[float(round(v, 8)) for v in row] for row in values])
+
+
 def line(z, rng, drift=False):
     # Latent physical functions are used only to make data and test frozen settings.
     x,y=z.T
@@ -72,28 +96,41 @@ def main():
     obs=line(train,rng).round(6)
     save('design','run heat pressure strength ripple',[[i+1,*p,*r] for i,(p,r) in enumerate(zip(train,obs))])
     X=design(train)
-    coef,_,rank,_=np.linalg.lstsq(X,obs,rcond=None)
+    numerical,_,rank,_=np.linalg.lstsq(X,obs,rcond=None)
+    rational=exact_surfaces(X,obs)
+    coef=rational.astype(float)
+    assert np.allclose(coef,numerical,rtol=0,atol=1e-11)
     df=len(train)-rank
     residuals=obs-X@coef
     sigma=np.sqrt(np.sum(residuals**2,axis=0)/df)
     assert rank==6 and np.allclose(X.T@residuals,0)
-    save('fit','term strength ripple',[[term,*b] for term,b in zip(['constant','heat','pressure','cross','heat2','pressure2'],coef)])
-    axis=np.linspace(-1.,1.,41)
-    grid=np.array([(x,y) for x in axis for y in axis])
+    save('fit','term strength ripple',[[term,*b] for term,b in zip(['constant','heat','pressure','cross','heat2','pressure2'],report_values(rational))])
+    axis=np.arange(-20,21)/20
+    scale=range(-20,21)
+    ticks=np.array([(x,y) for x in scale for y in scale])
+    grid=ticks/20
     G=design(grid)
-    means=G@coef
+    # Each basis row is an integer vector divided by 400. Several fitted
+    # means lie exactly halfway between adjacent eight-decimal report values.
+    x_tick,y_tick=ticks.T
+    basis=np.column_stack([np.full(len(ticks),400),20*x_tick,20*y_tick,
+                           x_tick*y_tick,x_tick**2,y_tick**2])
+    fractions=basis.astype(object) @ rational / 400
+    means=fractions.astype(float)
+    assert np.allclose(means,G@numerical,rtol=0,atol=1e-11)
+    printed=report_values(fractions)
     leverage=np.sum(G*np.linalg.solve(X.T@X,G.T).T,axis=1)
     predicted=np.sqrt(1+leverage[:,None])*sigma
     # Bonferroni splits 5% between strength below 52 and ripple above 8.
     buffer=t.ppf(.975,df)*predicted
     margins=np.column_stack([means[:,0]-52,8-means[:,1]])
-    cost=np.rint(10000+1100*grid[:,0]+650*grid[:,1]+150*grid[:,0]**2).astype(int)
+    cost=np.rint((80000+440*ticks[:,0]+260*ticks[:,1]+3*ticks[:,0]**2)/8).astype(int)
     feasible=(margins>=0).all(axis=1)
     guarded=(margins>=buffer).all(axis=1)
     assert np.all(~guarded | feasible) and guarded.any()
     save('grid','heat pressure cents strength_fit ripple_fit lower_strength upper_ripple nominal guarded',
-         [[*p,c,*m,m[0]-b[0],m[1]+b[1],int(v),int(g)] for p,c,m,b,v,g in
-          zip(grid,cost,means,buffer,feasible,guarded)])
+         [[*p,c,*out,m[0]-b[0],m[1]+b[1],int(v),int(g)] for p,c,out,m,b,v,g in
+          zip(grid,cost,printed,means,buffer,feasible,guarded)])
     choices=[]
     for label,mask in [('Mean',feasible),('Joint',guarded)]:
         idx=min(np.where(mask)[0],key=lambda i:(cost[i],i))

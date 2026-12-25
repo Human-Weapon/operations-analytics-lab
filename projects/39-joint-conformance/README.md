@@ -18,6 +18,10 @@ The line requires a strength index of at least 52 and a ripple index of at most 
 
 Heat and pressure are dimensionless codes on [−1, 1]. The illustrative cost in cents is 10,000 + 1,100x + 650y + 150x² rounded to the nearest cent. The $7.68 operating difference excludes rework. Using the stable sample, **$331 per failed run** would consume the estimated advantage ($7.68 divided by 58/2,500). That calculation is sensitive to the true failure rates.
 
+## Reproducible rounding
+
+Some fitted values are exactly halfway between two report values. For example, at heat −0.80 and pressure +0.70 the fitted ripple is 8.830311485. The eight-decimal report rounds ties to even. The script solves the six-column design as exact fractions of the recorded observations and checks both surfaces against numerical least squares. The selection rule uses unrounded predictions. Costs use integer eighths of a cent before rounding.
+
 ## Design, search and confirmation
 
 1. Randomize 50 runs of a face-centered central composite design. Use five replicates of each corner and axial point, plus ten center runs. Fit separate full quadratic models to strength and ripple. Check the normal equations and residual correlation. [Run order](results/design.csv) · [Coefficients](results/fit.csv) · [Diagnostics](results/diagnostics.csv).
