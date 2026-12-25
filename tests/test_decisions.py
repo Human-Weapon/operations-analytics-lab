@@ -2,6 +2,7 @@
 from collections import Counter
 import csv
 from fractions import Fraction
+from math import comb
 from pathlib import Path
 from statistics import mean, stdev
 import unittest
@@ -16,6 +17,49 @@ def read(number, table):
 
 
 class DecisionTests(unittest.TestCase):
+    def test_published_receiving_gate(self):
+        plan, = [p for p in read(37, "policies") if p["plan"] == "double"]
+        self.assertEqual([int(plan[k]) for k in ("n1", "n2", "accept_early", "accept_final")],
+                         [30, 45, 0, 2])
+        gate, = read(37, "gate")
+        s = Fraction(gate["minimum_sensitivity"])
+        tick = Fraction(1, 10**8)
+        self.assertEqual(s % tick, 0)
+
+        def acceptance(d, sensitivity):
+            # Pre-draw all 75 units. With more than two hits overall, the lot
+            # passes only when every hit falls in the last 45 (early stop).
+            total = 0
+            for k in range(d + 1):
+                sample = Fraction(comb(d, k)*comb(400-d, 75-k), comb(400, 75))
+                for hits in range(k + 1):
+                    prob = comb(k, hits)*sensitivity**hits*(1-sensitivity)**(k-hits)
+                    accepted = 1 if hits <= 2 else Fraction(comb(45, hits), comb(75, hits))
+                    total += sample*prob*accepted
+            return total
+
+        good, bad = acceptance(4, s), acceptance(32, s)
+        self.assertGreaterEqual(good, Fraction(95, 100))
+        self.assertLessEqual(bad, Fraction(1, 10))
+        self.assertGreater(acceptance(32, s-tick), Fraction(1, 10))
+        for expected, field in ((good, "good_pass"), (bad, "bad_pass")):
+            self.assertEqual(round(expected, 12), Fraction(gate[field]))
+
+    def test_print_shop_pays_customer_credit(self):
+        # Expected costs in cents include $30 times each provider's late rate.
+        for r in read(29, "evaluation"):
+            exploration = {"base": 36, "sparse": 3}[r["log"]]
+            saving = 0
+            for p in read(29, "profiles"):
+                b, f, d = (int(p[x]) for x in ("bulk", "finish", "distant"))
+                costs = (950 + 1180*b + 780*f + 540*d,
+                         1440 + 500*b + 730*f - 150*d,
+                         1550 + 680*b - 100*f + 170*d)
+                incumbent = costs[int(p["incumbent"])]
+                baseline = incumbent + Fraction(exploration, 100)*(Fraction(sum(costs), 3)-incumbent)
+                saving += Fraction(p["prior_probability"])*(baseline-costs[int(p["proposed"])])
+            self.assertEqual(saving/100, Fraction(r["oracle"]))
+
     def test_press_surfaces_by_symmetry(self):
         # Orthogonal contrasts for the balanced corners, axes and extra center runs.
         observed = read(39, "design")

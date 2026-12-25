@@ -1,6 +1,6 @@
 """Finite-lot inspection. Optimize two-stage plans, then stress imperfect detection."""
 from itertools import product
-from math import comb
+from math import ceil, comb
 from scipy.stats import hypergeom, binom
 from scipy.optimize import brentq
 import csv
@@ -113,7 +113,14 @@ def main():
 
     gate=brentq(lambda s: missed(BAD,s)-.10,0.,1.)
     assert abs(missed(BAD,gate)-.10)<1e-10 and missed(GOOD,gate)>=.95
-    save('gate','minimum_sensitivity good_pass bad_pass',[[gate,missed(GOOD,gate),missed(BAD,gate)]])
+    # Rounding to nearest can put the published sensitivity below the risk limit.
+    scale = 10**8
+    tick = ceil(gate * scale)
+    threshold = tick / scale
+    good, bad = missed(GOOD, threshold), missed(BAD, threshold)
+    assert good >= .95 and bad <= .10 < missed(BAD, (tick-1) / scale)
+    save('gate','minimum_sensitivity good_pass bad_pass',
+         [[f'{threshold:.8f}', f'{good:.12f}', f'{bad:.12f}']])
     for d in (GOOD,BAD):
         first=rng.hypergeometric(d,N-d,n,trials)
         second=rng.hypergeometric(d-first,N-n-d+first,m)

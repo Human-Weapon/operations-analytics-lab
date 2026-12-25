@@ -25,6 +25,8 @@ The fictional contract requires at least 95% acceptance at four defects and at m
 
 ## How accurate must detection be?
 
-Suppose each defective unit is independently detectable with probability s. The count detectable in a lot with D defects is binomial with parameters D and s. Weight the finite-lot acceptance curve by that distribution. This exact mixture gives 13.71% acceptance at 90% sensitivity, within two simulation standard errors of 13.87%. Solving for a 10% acceptance rate at 32 defects yields a [minimum sensitivity](results/gate.csv) of about **99.10%**. Use the unrounded threshold for decisions. Correlated misses or false positives would require a different model.
+Suppose each defective unit is independently detectable with probability s. The count detectable in a lot with D defects is binomial with parameters D and s. Weight the finite-lot acceptance curve by that distribution. This exact mixture gives 13.71% acceptance at 90% sensitivity, within two simulation standard errors of 13.87%.
+
+At eight decimal places, **0.99101149** is the [lowest detection sensitivity](results/gate.csv) that meets both limits. The next lower value, 0.99101148, puts acceptance of a 32-defect lot just over 10%. The program rounds the required sensitivity up and recalculates both acceptance probabilities at the published value. This precision describes the model boundary. A pilot would need evidence that detection clears it despite measurement uncertainty. Correlated misses or false positives would require a different model.
 
 Run `python -m pip install -r requirements.txt` followed by `python run.py` in this folder. See [implementation](run.py) and [operating characteristics](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc243.htm).

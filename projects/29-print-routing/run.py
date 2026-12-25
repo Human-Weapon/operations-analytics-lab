@@ -52,7 +52,7 @@ METHODS = ("matched_only", "direct", "inverse", "doubly_robust")
 
 
 def market():
-    # Provider costs include printing, freight and a $30 late-job credit.
+    # Each delay adds a $30 customer credit paid by the shop on top of printing and freight.
     price = np.column_stack((800 + 850*BULK + 480*FINISH + 300*DISTANT,
                              1050 + 500*BULK + 370*FINISH,
                              1280 + 680*BULK + 80*FINISH + 110*DISTANT))

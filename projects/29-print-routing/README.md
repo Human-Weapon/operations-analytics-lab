@@ -15,7 +15,7 @@ Orders vary by lot size, finishing requirement and distance. The incumbent sends
 | [Base](results/base_log.csv) | 36% | 1,597 | $2.13 | $1.72 to $2.55 | $2.16 |
 | [Sparse](results/sparse_log.csv) | 3% | 144 | $1.94 | $0.39 to $3.48 | $1.62 |
 
-The comparison is against continuing each randomized historical rule. Changing exploration changes the baseline cost as well as precision. Each log contains 9,000 independent jobs. The simulator uses profile-specific printing and freight charges, an independent fluctuation of up to 80 cents and a $30 credit for a late job. Seed 29071 drives both experiments.
+The comparison is against continuing each randomized historical rule. Changing exploration changes the baseline cost as well as precision. Each log contains 9,000 independent jobs. The simulator uses profile-specific printing and freight charges and an independent fluctuation of up to 80 cents. For each late job, the print shop issues its customer a $30 credit, increasing the shop's cost by $30. Seed 29071 drives both experiments.
 
 ## Why matching alone overstates the case
 
