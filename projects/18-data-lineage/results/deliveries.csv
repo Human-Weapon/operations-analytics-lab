@@ -1,0 +1,46 @@
+end_hour,arrival_min,feed,rows,schema
+6,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+6,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+6,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+7,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+7,5,catalog,12,fragile INTEGER|price_cents INTEGER|sku INTEGER
+7,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+7,32,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+8,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+8,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+8,42,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+9,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+9,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+9,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+9,21,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+10,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+10,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+10,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+10,38,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+11,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+11,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+11,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+11,17,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+12,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+12,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+12,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+13,3,picks,96,audit_code TEXT|elapsed_s TEXT|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+13,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+13,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+13,27,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+14,3,picks,86,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+14,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+14,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+14,33,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+14,47,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+15,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+15,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+15,15,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+15,36,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+16,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+16,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+16,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER
+16,25,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+17,3,picks,96,audit_code TEXT|elapsed_s INTEGER|job_id INTEGER|sku INTEGER|state TEXT|units INTEGER
+17,5,catalog,12,fragile INTEGER|sku INTEGER|unit_cents INTEGER
+17,6,labor,8,minutes INTEGER|role TEXT|worker INTEGER

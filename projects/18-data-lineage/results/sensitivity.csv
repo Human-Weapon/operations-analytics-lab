@@ -1,0 +1,16 @@
+source,replacement,observed_tiles,predicted_tiles,missed,missed_without_filters,missed_without_joins
+picks.job_id,999,,,0,0,0
+picks.sku,2,stock.fragile_units|stock.value_cents,stock.fragile_units|stock.value_cents,0,0,2
+picks.units,9,flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,0,0,0
+picks.state,void,flow.jobs|flow.slow_jobs|flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,flow.jobs|flow.slow_jobs|flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,0,6,0
+picks.elapsed_s,30,flow.slow_jobs,flow.slow_jobs,0,0,0
+picks.audit_code,checked,,,0,0,0
+catalog.sku,999,stock.fragile_units|stock.value_cents,stock.fragile_units|stock.value_cents,0,0,2
+catalog.unit_cents,780,stock.value_cents,stock.value_cents,0,0,0
+catalog.fragile,0,stock.fragile_units,stock.fragile_units,0,0,0
+labor.worker,999,,,0,0,0
+labor.role,pack,labor_board.minutes|labor_board.uph_x100,labor_board.minutes|labor_board.uph_x100,0,2,0
+labor.minutes,15,labor_board.minutes|labor_board.uph_x100,labor_board.minutes|labor_board.uph_x100,0,0,0
+picks.@rows,drop first row,flow.jobs|flow.slow_jobs|flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,flow.jobs|flow.slow_jobs|flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,0,0,0
+catalog.@rows,drop first row,stock.fragile_units|stock.value_cents,stock.fragile_units|stock.value_cents,0,0,0
+labor.@rows,drop first row,labor_board.minutes|labor_board.uph_x100,labor_board.minutes|labor_board.uph_x100,0,0,0

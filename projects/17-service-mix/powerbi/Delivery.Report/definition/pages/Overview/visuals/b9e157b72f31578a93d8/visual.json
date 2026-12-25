@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b9e157b72f31578a93d8",
+  "position": {
+    "x": 668,
+    "y": 238,
+    "width": 628,
+    "height": 280,
+    "z": 357668,
+    "tabOrder": 357668
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "route"
+                }
+              },
+              "queryRef": "Delivery.route",
+              "nativeQueryRef": "route"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P1 volume"
+                }
+              },
+              "queryRef": "Delivery.P1 volume",
+              "nativeQueryRef": "P1 volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P2 volume"
+                }
+              },
+              "queryRef": "Delivery.P2 volume",
+              "nativeQueryRef": "P2 volume"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dispatches by route'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

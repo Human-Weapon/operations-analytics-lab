@@ -115,9 +115,10 @@ def check(folder):
         assert fresh == reports, (folder.name, "table inventory differs", sorted(fresh ^ reports))
         for report in sorted(reports):
             compare(folder / report, copy / report)
-        if folder.name.startswith("03-"):
-            dashboard = Path("results/dashboard.html")
-            assert (folder / dashboard).read_text(encoding="utf-8") == (copy / dashboard).read_text(encoding="utf-8")
+        for prefix, name in (("03-", "dashboard.html"), ("18-", "build.sql")):
+            if folder.name.startswith(prefix):
+                asset = Path("results") / name
+                assert (folder / asset).read_text(encoding="utf-8") == (copy / asset).read_text(encoding="utf-8"), name
     return f"PASS  {folder.name:<32} {len(reports):>2} reproduced tables"
 
 

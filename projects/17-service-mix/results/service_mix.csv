@@ -1,0 +1,13 @@
+site,route,dispatches_p1,on_time_p1,dispatches_p2,on_time_p2
+Alder,Urban,21161,20347,14270,13931
+Alder,Regional,7787,7002,11605,10723
+Alder,Remote,3871,2800,10422,8084
+Birch,Urban,15130,14422,10574,10269
+Birch,Regional,7504,6556,9693,8757
+Birch,Remote,2582,1766,13751,10089
+Cedar,Urban,19387,18708,13002,12727
+Cedar,Regional,5599,5031,7695,7150
+Cedar,Remote,2805,2093,9190,7242
+Maple,Urban,18073,17298,12073,11776
+Maple,Regional,8262,7268,11381,10325
+Maple,Remote,4825,3346,14221,10648

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "9b860629e1b953b990a0",
+  "position": {
+    "x": 22,
+    "y": 104,
+    "width": 1276,
+    "height": 115,
+    "z": 156022,
+    "tabOrder": 156022
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P1 on time"
+                }
+              },
+              "queryRef": "Delivery.P1 on time",
+              "nativeQueryRef": "P1 on time"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P2 on time"
+                }
+              },
+              "queryRef": "Delivery.P2 on time",
+              "nativeQueryRef": "P2 on time"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P2 at P1 mix"
+                }
+              },
+              "queryRef": "Delivery.P2 at P1 mix",
+              "nativeQueryRef": "P2 at P1 mix"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

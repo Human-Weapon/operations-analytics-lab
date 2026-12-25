@@ -1,6 +1,6 @@
 # Operations & Data Analytics Lab
 
-**16 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
+**18 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
 
 ## Three ways to explore the work
 
@@ -31,6 +31,7 @@
 | [Service performance](projects/03-service-levels/) | Which issue has the most breaches, and which has the highest rate? | SLA clocks, Tableau Hyper, [offline dashboard](projects/03-service-levels/results/dashboard.html) |
 | [Margin bridge](projects/11-margin-bridge/) | How did contribution fall while sales increased? | Price, volume and mix decomposition, Power BI |
 | [Delivery reminders](projects/12-delivery-experiment/) | Does a detectable reduction in failed deliveries justify rollout? | Matched randomization, power simulation, financial thresholds |
+| [On-time delivery and route mix](projects/17-service-mix/) | Why did the network rate fall when all 12 depot and route combinations improved? | Simpson’s paradox, fixed-mix weighting, Power BI and DAX |
 
 ## Data engineering and reliability
 
@@ -39,6 +40,7 @@
 | [Receipt pipeline](projects/09-incremental-pipeline/) | Does replaying a corrected batch double-count receipts? | DuckDB transactions, [Spark notebook](projects/09-incremental-pipeline/spark_receipts.ipynb) |
 | [Sensor stream](projects/14-sensor-stream/) | Can a closed hourly total recover from an outage? | Event time, checkpoints, SQLite, late corrections |
 | [Revenue history](projects/15-revenue-history/) | What was known at month-end, and what changed later? | Bitemporal SQL, SQLite and DuckDB |
+| [Warehouse KPI lineage](projects/18-data-lineage/) | Which metrics can still refresh if one source fails? | SQLite, column lineage, data contracts and fault injection |
 
 ## Reproduce the evidence
 

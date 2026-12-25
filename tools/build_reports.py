@@ -1,4 +1,4 @@
-"""Generate self-contained PBIP projects from the two audited CSV snapshots."""
+"""Generate self-contained PBIP projects from the audited CSV snapshots."""
 import csv
 import json
 from pathlib import Path
@@ -8,6 +8,8 @@ BASE = Path(__file__).resolve().parents[1] / "projects"
 SCHEMA = "https://developer.microsoft.com/json-schemas/fabric/"
 CASH = "$#,0.00;($#,0.00);$0.00"
 COUNT = "#,0"
+RATE = "0.00%;(0.00%);0.00%"
+POINTS = '0.00" pp";(0.00" pp");0.00" pp"'
 
 
 def write(file, content, schema=None):
@@ -130,3 +132,24 @@ if __name__ == "__main__":
            "Quarterly contribution bridge", "Simulated distribution business  /  Select a family to inspect its SKU effects  /  USD",
            [("family", ["Net impact"], "Net change by family"),
             ("family", list(cols)[3:], "Components of change")], ["family", "sku", *list(cols)[2:]])
+    changes = ["Within effect", "Mix effect", "Observed change"]
+    report("17-service-mix", "Delivery", "service_mix.csv", ["site", "route"], {
+        "P1 on time": ("DIVIDE(SUM('Delivery'[on_time_p1]), SUM('Delivery'[dispatches_p1]))", RATE),
+        "P2 on time": ("DIVIDE(SUM('Delivery'[on_time_p2]), SUM('Delivery'[dispatches_p2]))", RATE),
+        "P2 at P1 mix": (
+            "VAR HasSupport = ISEMPTY(FILTER('Delivery', 'Delivery'[dispatches_p1] <= 0 || "
+            "'Delivery'[dispatches_p2] <= 0 || ISBLANK('Delivery'[on_time_p1]) || "
+            "ISBLANK('Delivery'[on_time_p2]))) "
+            "VAR ExpectedCount = SUMX('Delivery', 'Delivery'[dispatches_p1] * "
+            "DIVIDE('Delivery'[on_time_p2], 'Delivery'[dispatches_p2])) "
+            "RETURN IF(HasSupport, IF(COUNTROWS('Delivery') = 1, [P2 on time], "
+            "DIVIDE(ExpectedCount, SUM('Delivery'[dispatches_p1]))))", RATE),
+        changes[0]: ("IF(NOT ISBLANK([P2 at P1 mix]), 100 * ([P2 at P1 mix] - [P1 on time]))", POINTS),
+        changes[1]: ("IF(NOT ISBLANK([P2 at P1 mix]), 100 * ([P2 on time] - [P2 at P1 mix]))", POINTS),
+        changes[2]: ("IF(NOT ISBLANK([P1 on time]) && NOT ISBLANK([P2 on time]), "
+                     "100 * ([P2 on time] - [P1 on time]))", POINTS),
+        "P1 volume": ("SUM('Delivery'[dispatches_p1])", COUNT),
+        "P2 volume": ("SUM('Delivery'[dispatches_p2])", COUNT)},
+        "On-time delivery and route mix", "Synthetic dispatches  /  P1 weights within selection  /  Changes in percentage points",
+        [("site", changes, "Change by depot (pp)"), ("route", ["P1 volume", "P2 volume"], "Dispatches by route")],
+        ["site", "route", "P1 volume", "P2 volume", "P1 on time", "P2 on time", *changes])

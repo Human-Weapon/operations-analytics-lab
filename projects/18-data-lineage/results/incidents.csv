@@ -1,0 +1,12 @@
+end_hour,feed,fault,root,affected_tiles,clean_arrival_min,verified_min
+7,catalog,renamed price,catalog.unit_cents,stock.value_cents,32,40
+8,labor,late,labor.@rows,labor_board.minutes|labor_board.uph_x100,42,55
+9,picks,invalid state,picks.state,flow.jobs|flow.slow_jobs|flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,21,25
+10,catalog,duplicate key,catalog.sku,stock.fragile_units|stock.value_cents,38,40
+11,picks,orphan SKU,picks.sku,stock.fragile_units|stock.value_cents,17,25
+13,picks,duration as text,picks.elapsed_s,flow.slow_jobs,27,40
+14,picks,short extract,picks.@rows,flow.jobs|flow.slow_jobs|flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,47,55
+14,labor,negative minutes,labor.minutes,labor_board.minutes|labor_board.uph_x100,33,40
+15,catalog,late,catalog.@rows,stock.fragile_units|stock.value_cents,15,25
+15,picks,negative units,picks.units,flow.units|labor_board.uph_x100|stock.fragile_units|stock.value_cents,36,40
+16,picks,null audit tag,picks.audit_code,,25,25

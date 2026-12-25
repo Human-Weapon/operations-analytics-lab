@@ -1,0 +1,172 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "6f3cc1ce746f588b858e",
+  "position": {
+    "x": 22,
+    "y": 536,
+    "width": 1276,
+    "height": 298,
+    "z": 804022,
+    "tabOrder": 804022
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "site"
+                }
+              },
+              "queryRef": "Delivery.site",
+              "nativeQueryRef": "site"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "route"
+                }
+              },
+              "queryRef": "Delivery.route",
+              "nativeQueryRef": "route"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P1 volume"
+                }
+              },
+              "queryRef": "Delivery.P1 volume",
+              "nativeQueryRef": "P1 volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P2 volume"
+                }
+              },
+              "queryRef": "Delivery.P2 volume",
+              "nativeQueryRef": "P2 volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P1 on time"
+                }
+              },
+              "queryRef": "Delivery.P1 on time",
+              "nativeQueryRef": "P1 on time"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "P2 on time"
+                }
+              },
+              "queryRef": "Delivery.P2 on time",
+              "nativeQueryRef": "P2 on time"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "Within effect"
+                }
+              },
+              "queryRef": "Delivery.Within effect",
+              "nativeQueryRef": "Within effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "Mix effect"
+                }
+              },
+              "queryRef": "Delivery.Mix effect",
+              "nativeQueryRef": "Mix effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Delivery"
+                    }
+                  },
+                  "Property": "Observed change"
+                }
+              },
+              "queryRef": "Delivery.Observed change",
+              "nativeQueryRef": "Observed change"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select a bar to filter the detail'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

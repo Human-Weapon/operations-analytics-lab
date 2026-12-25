@@ -1,0 +1,120 @@
+{
+  "name": "Delivery",
+  "id": "569c3924-c6b0-55d6-a793-c2a3daa483f8",
+  "compatibilityLevel": 1601,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Delivery",
+        "columns": [
+          {
+            "name": "site",
+            "sourceColumn": "site",
+            "summarizeBy": "none",
+            "dataType": "string"
+          },
+          {
+            "name": "route",
+            "sourceColumn": "route",
+            "summarizeBy": "none",
+            "dataType": "string"
+          },
+          {
+            "name": "dispatches_p1",
+            "sourceColumn": "dispatches_p1",
+            "summarizeBy": "none",
+            "dataType": "int64"
+          },
+          {
+            "name": "on_time_p1",
+            "sourceColumn": "on_time_p1",
+            "summarizeBy": "none",
+            "dataType": "int64"
+          },
+          {
+            "name": "dispatches_p2",
+            "sourceColumn": "dispatches_p2",
+            "summarizeBy": "none",
+            "dataType": "int64"
+          },
+          {
+            "name": "on_time_p2",
+            "sourceColumn": "on_time_p2",
+            "summarizeBy": "none",
+            "dataType": "int64"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Delivery",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [site = text, route = text, dispatches_p1 = Int64.Type, on_time_p1 = Int64.Type, dispatches_p2 = Int64.Type, on_time_p2 = Int64.Type], {",
+                "{\"Alder\", \"Urban\", 21161, 20347, 14270, 13931},",
+                "{\"Alder\", \"Regional\", 7787, 7002, 11605, 10723},",
+                "{\"Alder\", \"Remote\", 3871, 2800, 10422, 8084},",
+                "{\"Birch\", \"Urban\", 15130, 14422, 10574, 10269},",
+                "{\"Birch\", \"Regional\", 7504, 6556, 9693, 8757},",
+                "{\"Birch\", \"Remote\", 2582, 1766, 13751, 10089},",
+                "{\"Cedar\", \"Urban\", 19387, 18708, 13002, 12727},",
+                "{\"Cedar\", \"Regional\", 5599, 5031, 7695, 7150},",
+                "{\"Cedar\", \"Remote\", 2805, 2093, 9190, 7242},",
+                "{\"Maple\", \"Urban\", 18073, 17298, 12073, 11776},",
+                "{\"Maple\", \"Regional\", 8262, 7268, 11381, 10325},",
+                "{\"Maple\", \"Remote\", 4825, 3346, 14221, 10648}",
+                "})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "P1 on time",
+            "expression": "DIVIDE(SUM('Delivery'[on_time_p1]), SUM('Delivery'[dispatches_p1]))",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "P2 on time",
+            "expression": "DIVIDE(SUM('Delivery'[on_time_p2]), SUM('Delivery'[dispatches_p2]))",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "P2 at P1 mix",
+            "expression": "VAR HasSupport = ISEMPTY(FILTER('Delivery', 'Delivery'[dispatches_p1] <= 0 || 'Delivery'[dispatches_p2] <= 0 || ISBLANK('Delivery'[on_time_p1]) || ISBLANK('Delivery'[on_time_p2]))) VAR ExpectedCount = SUMX('Delivery', 'Delivery'[dispatches_p1] * DIVIDE('Delivery'[on_time_p2], 'Delivery'[dispatches_p2])) RETURN IF(HasSupport, IF(COUNTROWS('Delivery') = 1, [P2 on time], DIVIDE(ExpectedCount, SUM('Delivery'[dispatches_p1]))))",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Within effect",
+            "expression": "IF(NOT ISBLANK([P2 at P1 mix]), 100 * ([P2 at P1 mix] - [P1 on time]))",
+            "formatString": "0.00\" pp\";(0.00\" pp\");0.00\" pp\""
+          },
+          {
+            "name": "Mix effect",
+            "expression": "IF(NOT ISBLANK([P2 at P1 mix]), 100 * ([P2 on time] - [P2 at P1 mix]))",
+            "formatString": "0.00\" pp\";(0.00\" pp\");0.00\" pp\""
+          },
+          {
+            "name": "Observed change",
+            "expression": "IF(NOT ISBLANK([P1 on time]) && NOT ISBLANK([P2 on time]), 100 * ([P2 on time] - [P1 on time]))",
+            "formatString": "0.00\" pp\";(0.00\" pp\");0.00\" pp\""
+          },
+          {
+            "name": "P1 volume",
+            "expression": "SUM('Delivery'[dispatches_p1])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "P2 volume",
+            "expression": "SUM('Delivery'[dispatches_p2])",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ]
+  }
+}

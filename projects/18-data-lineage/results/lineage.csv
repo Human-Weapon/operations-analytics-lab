@@ -1,0 +1,46 @@
+upstream,downstream,dependency
+picks.@rows,shipped.@rows,row set
+picks.state,shipped.@rows,filter
+shipped.@rows,shipped.sku,row set
+picks.sku,shipped.sku,expression
+shipped.@rows,shipped.units,row set
+picks.units,shipped.units,expression
+shipped.@rows,shipped.elapsed_s,row set
+picks.elapsed_s,shipped.elapsed_s,expression
+shipped.@rows,valued.@rows,row set
+catalog.@rows,valued.@rows,row set
+catalog.sku,valued.@rows,join
+shipped.sku,valued.@rows,join
+valued.@rows,valued.value_cents,row set
+catalog.unit_cents,valued.value_cents,expression
+shipped.units,valued.value_cents,expression
+valued.@rows,valued.fragile_units,row set
+catalog.fragile,valued.fragile_units,expression
+shipped.units,valued.fragile_units,expression
+shipped.@rows,throughput.@rows,row set
+throughput.@rows,throughput.jobs,row set
+throughput.@rows,throughput.units,row set
+shipped.units,throughput.units,expression
+throughput.@rows,throughput.slow_jobs,row set
+shipped.elapsed_s,throughput.slow_jobs,expression
+valued.@rows,inventory.@rows,row set
+inventory.@rows,inventory.value_cents,row set
+valued.value_cents,inventory.value_cents,expression
+inventory.@rows,inventory.fragile_units,row set
+valued.fragile_units,inventory.fragile_units,expression
+labor.@rows,staffing.@rows,row set
+labor.role,staffing.@rows,filter
+staffing.@rows,staffing.minutes,row set
+labor.minutes,staffing.minutes,expression
+throughput.@rows,productivity.@rows,row set
+staffing.@rows,productivity.@rows,row set
+productivity.@rows,productivity.uph_x100,row set
+staffing.minutes,productivity.uph_x100,expression
+throughput.units,productivity.uph_x100,expression
+throughput.jobs,flow.jobs,dashboard
+throughput.units,flow.units,dashboard
+throughput.slow_jobs,flow.slow_jobs,dashboard
+inventory.value_cents,stock.value_cents,dashboard
+inventory.fragile_units,stock.fragile_units,dashboard
+staffing.minutes,labor_board.minutes,dashboard
+productivity.uph_x100,labor_board.uph_x100,dashboard
