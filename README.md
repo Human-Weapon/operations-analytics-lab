@@ -61,6 +61,7 @@ To follow the staffing decision from the warehouse simulation to the next-day fo
 | [Rebuild](tools/reproduce.py) | The project index matches the folders. Each temporary build reproduces its CSV and JSON inventory, the service dashboard HTML in case 03 and the generated SQL in case 18. Case 06 uses its archived Minitab measurements as a reference. |
 | [Comparison tests](tests/test_reproduce.py) | Table headers, row widths, integer amounts and JSON types must match. Decimal measurements allow an absolute difference of 0.000000001. |
 | [Cross-checks](tests/test_case_links.py) | The three Power BI models match their source CSVs row by row. The next-day forecast uses the paired averages from the dispatch study, rounded to cents. |
+| [Staffing ties](tests/test_staffing.py) | Case 07 accepts different optimal staff assignments only after independently checking feasibility, pay, overtime, agency use and the solver bound for both rosters. Manual assignments remain fixed. |
 
 The automated checks cover data and selected generated files. Review chart layouts, report filters and DAX calculations separately. Instructions for native checks in Minitab, Spark, Tableau Hyper and Power BI are in the relevant project folders. To regenerate shared assets after changing an input, use [the charts](tools/figures.py), [Power BI builder](tools/build_reports.py) and [Spark notebook builder](tools/build_spark_notebook.py).
 

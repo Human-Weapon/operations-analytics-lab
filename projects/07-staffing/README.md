@@ -32,7 +32,7 @@ The study assumes sufficient qualified agency staff, zero minimum guaranteed hou
 
 ## Reproduce and inspect
 
-Run from this folder with Python 3.13. One solver worker and a fixed seed keep runs repeatable.
+Run from this folder with Python 3.13. One solver worker and a fixed seed reduce variability. Different platforms can select different workers in tied optimal schedules. The [portfolio verifier](../../tools/reproduce.py) checks both rosters against the same inputs. It permits alternate CP-SAT assignments only when coverage, qualifications, absence and rest constraints hold, and post count, cost, overtime, agency use and the optimality certificate all match. Manual assignments must match exactly.
 
 ```sh
 python -m pip install -r requirements.txt
