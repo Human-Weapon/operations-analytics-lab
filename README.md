@@ -1,6 +1,6 @@
 # Operations & Data Analytics Lab
 
-**15 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
+**16 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
 
 ## Three ways to explore the work
 
@@ -20,6 +20,7 @@
 | [Supplier risk](projects/04-supplier-risk/) | How much should a buyer pay to reduce shortage risk? | Integer enumeration, CVaR, stress testing |
 | [Demand and inventory](projects/05-demand-inventory/) | How much working capital does a higher fill rate require? | Rolling forecasts, intermittent demand, policy replay |
 | [Shift scheduling](projects/07-staffing/) | How many agency shifts are necessary during absences? | OR-Tools CP-SAT, skill and rest constraints |
+| [Forecasting tomorrow's staffing needs](projects/16-workload-forecast/) | How likely must a demand surge be to justify extra coverage? | Probability calibration, cost-sensitive decisions, paired weekly bootstrap |
 | [Maintenance backlog](projects/08-maintenance-priority/) | Which jobs wait longer under a risk-based queue? | Paired simulation, bootstrap intervals |
 | [Purchase-to-pay](projects/10-process-mining/) | Which delays come from receipts and which from approvals? | Process mining, event sequencing, conformance checks |
 
@@ -45,10 +46,11 @@ Each case has a decision brief, source code, input assumptions, machine-readable
 
 ```bash
 python -m pip install -r requirements.txt
+python -m unittest discover -s tests
 python tools/reproduce.py --jobs 2
 ```
 
-To check one area, pass its project numbers, for example `python tools/reproduce.py 1 6 13`. The runner uses temporary copies and compares each regenerated table to its published counterpart. Numerical tolerances are defined in [the comparison code](tools/reproduce.py). Keep Python assertions enabled.
+To follow the staffing decision from the warehouse simulation to the next-day forecast, run `python tools/reproduce.py 1 16`. The runner checks the project index against the folders, regenerates tables in temporary copies and checks for missing or extra files. Headers, integer amounts, identifiers and JSON types must match. Floating-point measurements allow an absolute difference of 0.000000001. See [the comparison code](tools/reproduce.py) and [regression tests](tests/test_reproduce.py). Keep Python assertions enabled.
 
 The default run uses the archived Minitab measurements for comparison. Optional native checks for Minitab, Spark, Tableau Hyper and Power BI are described in the relevant project folders. To regenerate shared assets after changing an input, use [the charts](tools/figures.py), [Power BI builder](tools/build_reports.py) and [Spark notebook builder](tools/build_spark_notebook.py).
 

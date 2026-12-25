@@ -1,0 +1,7 @@
+policy,shifts_added,peaks_covered,normal_days_staffed,peaks_missed,normal_days_skipped,savings_vs_never_usd,loss_vs_perfect_usd
+never,0,0,0,460,1724,0.00,316857.20
+always,2184,460,1724,0,0,83013.84,233843.36
+weekday,832,243,589,217,1135,87491.30,229365.90
+raw,678,308,370,152,1354,161969.76,154887.44
+half,239,164,75,296,1649,102793.48,214063.72
+economic,1041,375,666,85,1058,167971.26,148885.94
