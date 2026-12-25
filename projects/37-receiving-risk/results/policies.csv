@@ -1,0 +1,3 @@
+plan,n1,n2,accept_early,accept_final,good_pass,bad_pass,good_asn,bad_asn,weighted_asn
+single,62,0,2,2,0.98730323,0.09789493,62,62,62
+double,30,45,0,2,0.98248822,0.09692204,42.03054283,51.95261446,44.51106074

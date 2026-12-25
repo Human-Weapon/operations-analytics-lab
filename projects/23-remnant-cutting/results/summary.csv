@@ -1,0 +1,6 @@
+policy,bars_today,stored_lengths_mm,rack_slots,base_usd,shifted_usd,mean_trim_mm
+no_rack,3,,0,507.84,484.8,6425.0
+best_fit,3,1400,1,515.84,492.8,6425.0
+mean,3,,0,507.84,484.8,6425.0
+stochastic,4,5100 2400,2,480.64,488.32,3680.0
+shift_optimum,3,,0,507.84,484.8,6425.0

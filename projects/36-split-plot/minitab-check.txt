@@ -1,0 +1,19 @@
+p_two_sided = 0.045196368136705335
+lower95 = 0.01754501555764021
+upper95 = 1.3561131061090266
+Estadísticas descriptivas
+
+                         Error
+                      estándar
+                         de la
+ N  Media  Desv.Est.     media   IC de 95% para μ
+12  0.687      1.053     0.304    (0.018, 1.356)
+
+μ: media de población de WarmDiff
+Prueba
+
+Hipótesis nula     H₀: μ = 0
+Hipótesis alterna  H₁: μ ≠ 0
+
+Valor T  Valor p
+   2.26    0.045

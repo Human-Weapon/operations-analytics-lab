@@ -1,0 +1,13 @@
+split,reference,stochastic_savings_kusd,low_95,high_95,weeks_costlier
+design,spot,42.20925,7.03635,78.700612,24
+design,mean,23.17575,-1.386581,48.975781,25
+design,stochastic,0.0,0.0,0.0,0
+design,full,1.493,-2.862381,5.091087,7
+test,spot,47.450833,36.444496,58.378525,186
+test,mean,19.804,11.524527,28.269378,237
+test,stochastic,0.0,0.0,0.0,0
+test,full,2.05525,0.673633,3.323175,57
+stress,spot,109.934833,97.725702,121.861438,110
+stress,mean,68.643889,59.16247,77.90299,142
+stress,stochastic,0.0,0.0,0.0,0
+stress,full,-3.906167,-5.694585,-2.109323,118

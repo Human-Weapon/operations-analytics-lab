@@ -1,0 +1,2 @@
+stress,units,failures,fraction,lower95,upper95
+0.25,1100,33,0.03,0.02073871,0.0418748

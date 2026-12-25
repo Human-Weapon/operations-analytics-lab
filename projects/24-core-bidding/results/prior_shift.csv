@@ -1,0 +1,4 @@
+case,p_ll,p_lh,p_hl,p_hh,frozen_usd,no_reports_usd,reoptimized_usd,first_action
+base,0.36,0.14,0.15,0.35,381.301003,349.5904,381.301003,B
+mostly_high,0.04,0.15,0.06,0.75,749.722293,841.984,841.984,stop
+mostly_low,0.75,0.1,0.1,0.05,14.968806,0.0,18.71808,B

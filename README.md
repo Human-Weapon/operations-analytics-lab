@@ -1,6 +1,18 @@
 # Operations & Data Analytics Lab
 
-**20 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
+**40 reproducible case studies in continuous improvement, operations research and data engineering.** All business scenarios, devices, workers, prices and observations in these experiments are simulated. The numbers below describe model outcomes under stated assumptions.
+
+## Start with a difficult decision
+
+| Your focus | Study | What could change the decision? |
+|---|---|---|
+| Plant leadership | [Release control in a reentrant factory](projects/25-fab-release/) | A short factory cycle can conceal a long wait before release. Follow the customer clock. |
+| Quality engineering | [A split-plot experiment with a Minitab check](projects/36-split-plot/) | A detectable effect can still fall short of what a process change costs. |
+| Operations research | [Contingency rail capacity](projects/22-river-rail/) | Reserving capacity costs more in 237 of 360 weeks, yet reduces average cost. |
+| Applied data science | [Regional campaign measurement](projects/26-campaign-lift/) | Spillover into just two comparison markets reverses the estimated return. |
+| Data engineering | [Recovering two event streams](projects/34-stream-joins/) | Draining an older queue avoids 308 false alerts but delays genuine exceptions. |
+
+Each study includes a decision, an alternative, a reproducible experiment and a limit on its interpretation. For the full set of new studies, see [research studies 21–40](#research-studies).
 
 ## Three ways to explore the work
 
@@ -44,6 +56,48 @@
 | [Revenue history](projects/15-revenue-history/) | What was known at month-end, and what changed later? | Bitemporal SQL, SQLite and DuckDB |
 | [Warehouse KPI lineage](projects/18-data-lineage/) | Which metrics can still refresh if one source fails? | SQLite, column lineage, data contracts and fault injection |
 
+## Research studies
+
+### Industrial planning under uncertainty
+
+| Case | Decision | Challenge |
+|---|---|---|
+| [21 · Fleet charging](projects/21-depot-charging/) | Set a monthly peak with uncertain nightly returns. | Check dynamic programming against a perfect-information bound. |
+| [22 · River and rail](projects/22-river-rail/) | Reserve rail blocks before river capacity is known. | Compare Benders cuts with a full stochastic program and unseen weeks. |
+| [23 · Cutting stock](projects/23-remnant-cutting/) | Open an extra bar now to preserve useful offcuts. | Check material balance and change the next order mix. |
+| [24 · Returned components](projects/24-core-bidding/) | Buy another quality report or bid immediately. | Price information under correlated quality and changing priors. |
+| [25 · Factory release](projects/25-fab-release/) | Limit lots or remaining work at the bottleneck. | Reconstruct waiting inside and outside the factory. |
+
+### Statistical decisions and counterfactuals
+
+| Case | Decision | Challenge |
+|---|---|---|
+| [26 · Geographic lift](projects/26-campaign-lift/) | Renew a regional campaign. | Stress synthetic controls with spillovers and placebos. |
+| [27 · Lead-time coverage](projects/27-lead-time-coverage/) | Promise a date when the order mix changes. | Test weighted and family-specific conformal bounds. |
+| [28 · Quote conversion](projects/28-quote-conversion/) | Reserve production slots for open quotes. | Separate cancellation from censoring with competing risks. |
+| [29 · Print routing](projects/29-print-routing/) | Price a routing policy before switching. | Compare doubly robust estimates under sparse exploration. |
+| [30 · Overflow risk](projects/30-buffer-overflow/) | Size a buffer for a rare-event target. | Check importance sampling against an exact recursion and clustered demand. |
+
+### Data systems and performance
+
+| Case | Decision | Challenge |
+|---|---|---|
+| [31 · Parquet layout](projects/31-parquet-layout/) | Decide when a rewrite pays for itself. | Price candidate bytes and rerun after a workload reversal. |
+| [32 · Join skew](projects/32-join-skew/) | Split busy keys within a replication budget. | Rotate the keys, measure imbalance and verify every pair. |
+| [33 · Tail latency](projects/33-tail-latency/) | Alert when the global p99 exceeds a fixed threshold. | Compare counts and mergeable histograms with exact ranks. |
+| [34 · Stream joins](projects/34-stream-joins/) | Declare a missing acknowledgment after a feed stalls. | Replay out-of-order events against a complete SQL join. |
+| [35 · Materialized views](projects/35-view-refresh/) | Refresh a report incrementally or rebuild. | Track simultaneous changes on both sides of a join. |
+
+### Experimental design and reliability
+
+| Case | Decision | Challenge |
+|---|---|---|
+| [36 · Batch trials](projects/36-split-plot/) | Change an oven setting. | Check restricted randomization with 4,096 assignments and Minitab. |
+| [37 · Incoming inspection](projects/37-receiving-risk/) | Reduce sampling without breaching two risk limits. | Derive finite-lot curves and solve for minimum detection sensitivity. |
+| [38 · Process drift](projects/38-serial-drift/) | Set a false alarm budget for correlated readings. | Compare calibrated CUSUM charts when serial dependence changes. |
+| [39 · Joint quality](projects/39-joint-conformance/) | Minimize press cost subject to two quality requirements. | Confirm response surfaces on fresh runs and change incoming material. |
+| [40 · Accelerated life](projects/40-accelerated-life/) | Assess a 700-hour durability promise. | Challenge censored Weibull projections below the tested stress range. |
+
 ## Reproduce the evidence
 
 Each case has a decision brief, source code, input assumptions, machine-readable results and an audit. Open a project above to inspect it directly. To repeat the computations, use Python 3.13 in a clean virtual environment at the repository root.
@@ -62,6 +116,7 @@ To follow the staffing decision from the warehouse simulation to the next-day fo
 | [Comparison tests](tests/test_reproduce.py) | Table headers, row widths, integer amounts and JSON types must match. Decimal measurements allow an absolute difference of 0.000000001. |
 | [Cross-checks](tests/test_case_links.py) | The three Power BI models match their source CSVs row by row. The next-day forecast uses the paired averages from the dispatch study, rounded to cents. |
 | [Staffing ties](tests/test_staffing.py) | Case 07 accepts different optimal staff assignments only after independently checking feasibility, pay, overtime, agency use and the solver bound for both rosters. Manual assignments remain fixed. |
+| [Decision checks](tests/test_decisions.py) | Independent calculations recover campaign returns, delivery coverage, bookings, policy value and buffer overflow risk from the published records for studies 26–30. |
 
 The automated checks cover data and selected generated files. Review chart layouts, report filters and DAX calculations separately. Instructions for native checks in Minitab, Spark, Tableau Hyper and Power BI are in the relevant project folders. To regenerate shared assets after changing an input, use [the charts](tools/figures.py), [Power BI builder](tools/build_reports.py) and [Spark notebook builder](tools/build_spark_notebook.py).
 

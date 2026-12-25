@@ -1,0 +1,3 @@
+method,truth_ppm,mean_ppm,sd_ppm,rmse_ppm,zero_runs
+ordinary,4.3780147,10.0,43.8085827,43.950048,95
+importance,4.3780147,4.388294,0.0731253,0.0734813,0

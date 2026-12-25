@@ -1,0 +1,4 @@
+family,source_share,target_share,calibration_n,pooled_h,weighted_h,family_h
+Standard,0.7,0.2,1073,3.6722809,9.3292807,2.7649692
+Custom,0.2,0.3,284,3.6722809,9.4353864,6.2015847
+Oversize,0.1,0.5,143,3.6722809,10.1562394,17.7555088

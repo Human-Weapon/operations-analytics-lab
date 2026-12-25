@@ -1,0 +1,9 @@
+log,method,bias_usd,rmse_usd
+base,matched_only,2.3240337,2.3284967
+base,direct,-2.3766684,2.3774877
+base,inverse,0.0263648,0.4620524
+base,doubly_robust,0.0051261,0.217796
+sparse,matched_only,3.3659409,3.3688454
+sparse,direct,-2.0423105,2.0664218
+sparse,inverse,-0.1593853,1.7329209
+sparse,doubly_robust,-0.0173769,0.7365524
