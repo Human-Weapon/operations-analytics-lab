@@ -1,0 +1,5 @@
+policy,unfilled_units,fill_pct,average_stock_usd,holding_usd,margin_lost_usd,total_penalty_usd
+Mean 90,1855,97.744,93412.0,24287.12,19082.8,43369.92
+Selected 80,3285,96.006,46616.27,12120.23,30991.2,43111.43
+Selected 90,1573,98.087,66318.44,17242.8,15913.6,33156.4
+Selected 95,899,98.907,85000.4,22100.1,9041.4,31141.5

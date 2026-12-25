@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "46c3009a4a45580c9f08",
+  "position": {
+    "x": 22,
+    "y": 536,
+    "width": 1276,
+    "height": 298,
+    "z": 804022,
+    "tabOrder": 804022
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "site"
+                }
+              },
+              "queryRef": "Inventory.site",
+              "nativeQueryRef": "site"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "sku"
+                }
+              },
+              "queryRef": "Inventory.sku",
+              "nativeQueryRef": "sku"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "family"
+                }
+              },
+              "queryRef": "Inventory.family",
+              "nativeQueryRef": "family"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "Inventory.action",
+              "nativeQueryRef": "action"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Counted units"
+                }
+              },
+              "queryRef": "Inventory.Counted units",
+              "nativeQueryRef": "Counted units"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Book units"
+                }
+              },
+              "queryRef": "Inventory.Book units",
+              "nativeQueryRef": "Book units"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Difference"
+                }
+              },
+              "queryRef": "Inventory.Difference",
+              "nativeQueryRef": "Difference"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Gross exposure"
+                }
+              },
+              "queryRef": "Inventory.Gross exposure",
+              "nativeQueryRef": "Gross exposure"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select a bar to filter the detail'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+# Operations & Data Analytics Lab
+
+**15 reproducible case studies in continuous improvement, operations research and data engineering.** Every business, device, worker, price and observation is simulated. The numbers below describe model outcomes under stated assumptions.
+
+## Three ways to explore the work
+
+| Area | Decision | Evidence |
+|---|---|---|
+| **Operational excellence** | Would one more packer pay for a shift? Under a 25% demand surge, modeled cost fell by **$689 per shift**. On a regular day the same hire added $136. | [Dispatch study](projects/01-dispatch/) · [A3 report](projects/01-dispatch/results/a3.pdf) |
+| **Industrial quality** | Can a precise gage still read high? A crossed study passed the precision screen. Reference measurements uncovered **23.92 µm of bias**. | [Minitab and Python](projects/06-pipe-quality/) · [Study chart](projects/06-pipe-quality/results/study.png) |
+| **Predictive analytics** | Which alerts give planners at least two days of warning? On unseen pumps the multisensor model flagged **74 of 104 failures**, versus 58 for the vibration rule. | [Out-of-time test](projects/13-predictive-maintenance/) · [Alert ledger](projects/13-predictive-maintenance/results/alert_audit.csv) |
+
+[![A3 decision report showing simulated warehouse flow, policy trade-offs and pilot design](projects/01-dispatch/results/a3.png)](projects/01-dispatch/results/a3.pdf)
+
+## Supply chain and workforce decisions
+
+| Case | Question | Methods |
+|---|---|---|
+| [Inventory reconciliation](projects/02-stock-ledger/) | Which count differences survive late postings? | SQL cutoff logic, Power BI, DAX |
+| [Supplier risk](projects/04-supplier-risk/) | How much should a buyer pay to reduce shortage risk? | Integer enumeration, CVaR, stress testing |
+| [Demand and inventory](projects/05-demand-inventory/) | How much working capital does a higher fill rate require? | Rolling forecasts, intermittent demand, policy replay |
+| [Shift scheduling](projects/07-staffing/) | How many agency shifts are necessary during absences? | OR-Tools CP-SAT, skill and rest constraints |
+| [Maintenance backlog](projects/08-maintenance-priority/) | Which jobs wait longer under a risk-based queue? | Paired simulation, bootstrap intervals |
+| [Purchase-to-pay](projects/10-process-mining/) | Which delays come from receipts and which from approvals? | Process mining, event sequencing, conformance checks |
+
+## Business intelligence and experiments
+
+| Case | Question | Methods |
+|---|---|---|
+| [Service performance](projects/03-service-levels/) | Which issue has the most breaches, and which has the highest rate? | SLA clocks, Tableau Hyper, [offline dashboard](projects/03-service-levels/results/dashboard.html) |
+| [Margin bridge](projects/11-margin-bridge/) | How did contribution fall while sales increased? | Price, volume and mix decomposition, Power BI |
+| [Delivery reminders](projects/12-delivery-experiment/) | Does a detectable reduction in failed deliveries justify rollout? | Matched randomization, power simulation, financial thresholds |
+
+## Data engineering and reliability
+
+| Case | Question | Methods |
+|---|---|---|
+| [Receipt pipeline](projects/09-incremental-pipeline/) | Does replaying a corrected batch double-count receipts? | DuckDB transactions, [Spark notebook](projects/09-incremental-pipeline/spark_receipts.ipynb) |
+| [Sensor stream](projects/14-sensor-stream/) | Can a closed hourly total recover from an outage? | Event time, checkpoints, SQLite, late corrections |
+| [Revenue history](projects/15-revenue-history/) | What was known at month-end, and what changed later? | Bitemporal SQL, SQLite and DuckDB |
+
+## Reproduce the evidence
+
+Each case has a decision brief, source code, input assumptions, machine-readable results and an audit. Open a project above to inspect it directly. To repeat the computations, use Python 3.13 in a clean virtual environment at the repository root.
+
+```bash
+python -m pip install -r requirements.txt
+python tools/reproduce.py --jobs 2
+```
+
+To check one area, pass its project numbers, for example `python tools/reproduce.py 1 6 13`. The runner uses temporary copies and compares each regenerated table to its published counterpart. Numerical tolerances are defined in [the comparison code](tools/reproduce.py). Keep Python assertions enabled.
+
+The default run uses the archived Minitab measurements for comparison. Optional native checks for Minitab, Spark, Tableau Hyper and Power BI are described in the relevant project folders. To regenerate shared assets after changing an input, use [the charts](tools/figures.py), [Power BI builder](tools/build_reports.py) and [Spark notebook builder](tools/build_spark_notebook.py).
+
+All data generators run locally. All monetary amounts are illustrative USD. Each study states what would require further evidence before an operational rollout.

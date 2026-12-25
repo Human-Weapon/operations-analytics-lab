@@ -1,0 +1,66 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "d8225b8087b854f3a394",
+  "position": {
+    "x": 22,
+    "y": 104,
+    "width": 1276,
+    "height": 115,
+    "z": 156022,
+    "tabOrder": 156022
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Positions"
+                }
+              },
+              "queryRef": "Inventory.Positions",
+              "nativeQueryRef": "Positions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Recount lines"
+                }
+              },
+              "queryRef": "Inventory.Recount lines",
+              "nativeQueryRef": "Recount lines"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Gross exposure"
+                }
+              },
+              "queryRef": "Inventory.Gross exposure",
+              "nativeQueryRef": "Gross exposure"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

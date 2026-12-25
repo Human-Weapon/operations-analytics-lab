@@ -1,0 +1,481 @@
+capacity,seed,policy,critical_days,downtime_hours,overdue_days,aged_routine_days,completed,open_at_end,max_routine_wait
+Reduced,8100,Oldest first,507,28824,1987,72,265,96,19
+Reduced,8100,Risk and age,224,19416,1920,166,267,94,19
+Reduced,8101,Oldest first,477,27720,2076,207,282,122,22
+Reduced,8101,Risk and age,285,20040,1983,250,283,121,22
+Reduced,8102,Oldest first,515,30144,1874,33,278,113,18
+Reduced,8102,Risk and age,201,18024,1775,182,278,113,18
+Reduced,8103,Oldest first,416,19200,1175,21,278,81,17
+Reduced,8103,Risk and age,90,7440,1116,104,281,78,18
+Reduced,8104,Oldest first,417,23688,1526,30,281,98,17
+Reduced,8104,Risk and age,76,12240,1548,138,278,101,18
+Reduced,8105,Oldest first,246,15144,698,0,277,57,14
+Reduced,8105,Risk and age,5,4032,654,22,279,55,17
+Reduced,8106,Oldest first,465,29568,1641,30,274,88,18
+Reduced,8106,Risk and age,155,19728,1715,179,273,89,19
+Reduced,8107,Oldest first,473,26208,1556,66,276,80,19
+Reduced,8107,Risk and age,107,14856,1488,183,276,80,19
+Reduced,8108,Oldest first,391,18576,922,0,287,54,13
+Reduced,8108,Risk and age,33,6432,841,53,289,52,17
+Reduced,8109,Oldest first,682,32640,2231,91,271,128,22
+Reduced,8109,Risk and age,306,21528,2143,229,275,124,22
+Reduced,8110,Oldest first,414,25128,1875,52,271,114,18
+Reduced,8110,Risk and age,131,15216,1811,188,274,111,19
+Reduced,8111,Oldest first,411,24240,1789,198,283,112,22
+Reduced,8111,Risk and age,85,11016,1675,281,284,111,22
+Reduced,8112,Oldest first,557,27744,1576,2,286,96,16
+Reduced,8112,Risk and age,113,14880,1552,160,289,93,18
+Reduced,8113,Oldest first,378,16464,1028,0,279,74,15
+Reduced,8113,Risk and age,30,4680,859,56,280,73,17
+Reduced,8114,Oldest first,365,21888,1208,0,276,69,15
+Reduced,8114,Risk and age,79,10920,1275,94,277,68,17
+Reduced,8115,Oldest first,459,29568,1810,25,270,90,18
+Reduced,8115,Risk and age,173,19800,1822,153,270,90,18
+Reduced,8116,Oldest first,407,22200,1259,11,277,80,17
+Reduced,8116,Risk and age,77,8376,1193,104,276,81,18
+Reduced,8117,Oldest first,464,25728,1751,13,275,119,16
+Reduced,8117,Risk and age,131,13752,1714,169,274,120,17
+Reduced,8118,Oldest first,494,24048,1571,34,280,79,18
+Reduced,8118,Risk and age,112,12648,1547,175,279,80,19
+Reduced,8119,Oldest first,583,29112,1788,63,277,103,18
+Reduced,8119,Risk and age,175,17184,1732,218,280,100,20
+Reduced,8120,Oldest first,542,28848,1556,2,275,97,15
+Reduced,8120,Risk and age,112,14280,1520,131,280,92,18
+Reduced,8121,Oldest first,372,20184,1023,0,282,75,14
+Reduced,8121,Risk and age,34,7584,981,76,282,75,17
+Reduced,8122,Oldest first,446,26352,1704,15,263,109,17
+Reduced,8122,Risk and age,137,15120,1687,166,266,106,18
+Reduced,8123,Oldest first,436,23832,1448,0,286,83,15
+Reduced,8123,Risk and age,85,11520,1375,115,288,81,17
+Reduced,8124,Oldest first,444,22728,1447,10,285,85,17
+Reduced,8124,Risk and age,111,10296,1421,103,286,84,17
+Reduced,8125,Oldest first,519,25320,1714,57,270,87,18
+Reduced,8125,Risk and age,117,13608,1643,193,272,85,19
+Reduced,8126,Oldest first,552,25560,1927,149,276,117,21
+Reduced,8126,Risk and age,255,16128,1972,284,275,118,22
+Reduced,8127,Oldest first,497,23280,1363,0,268,94,15
+Reduced,8127,Risk and age,94,11784,1271,133,267,95,18
+Reduced,8128,Oldest first,239,16176,817,0,286,44,14
+Reduced,8128,Risk and age,14,6288,797,59,283,47,17
+Reduced,8129,Oldest first,385,19752,1111,0,276,67,14
+Reduced,8129,Risk and age,27,6816,1083,99,275,68,17
+Reduced,8130,Oldest first,532,29400,1845,61,280,100,18
+Reduced,8130,Risk and age,138,17736,1804,168,283,97,18
+Reduced,8131,Oldest first,439,22776,1280,1,284,67,16
+Reduced,8131,Risk and age,73,10416,1188,81,285,66,17
+Reduced,8132,Oldest first,521,25752,1678,56,273,112,18
+Reduced,8132,Risk and age,199,14352,1634,154,274,111,18
+Reduced,8133,Oldest first,469,24984,1547,35,267,81,17
+Reduced,8133,Risk and age,148,13968,1394,101,271,77,18
+Reduced,8134,Oldest first,341,19608,1255,4,282,82,16
+Reduced,8134,Risk and age,110,8952,1193,76,282,82,18
+Reduced,8135,Oldest first,387,20592,1121,0,269,78,14
+Reduced,8135,Risk and age,43,9360,1034,74,273,74,17
+Reduced,8136,Oldest first,456,30072,1564,34,270,101,18
+Reduced,8136,Risk and age,67,15888,1461,182,275,96,19
+Reduced,8137,Oldest first,527,28440,1723,6,272,80,16
+Reduced,8137,Risk and age,150,17544,1696,166,270,82,18
+Reduced,8138,Oldest first,451,25656,1537,14,273,93,17
+Reduced,8138,Risk and age,82,13632,1412,141,277,89,17
+Reduced,8139,Oldest first,404,25896,1480,9,276,96,16
+Reduced,8139,Risk and age,72,13704,1496,107,276,96,17
+Reduced,8140,Oldest first,526,30504,1880,55,272,112,19
+Reduced,8140,Risk and age,199,20592,1841,212,272,112,19
+Reduced,8141,Oldest first,592,27960,1637,56,275,99,19
+Reduced,8141,Risk and age,112,14064,1583,211,276,98,20
+Reduced,8142,Oldest first,528,25176,1734,36,278,93,18
+Reduced,8142,Risk and age,118,14544,1701,162,280,91,18
+Reduced,8143,Oldest first,523,30144,1721,87,277,99,19
+Reduced,8143,Risk and age,147,18720,1721,201,278,98,19
+Reduced,8144,Oldest first,296,16752,840,0,293,56,13
+Reduced,8144,Risk and age,16,4032,791,11,298,51,16
+Reduced,8145,Oldest first,481,22440,1351,9,268,82,19
+Reduced,8145,Risk and age,154,12216,1328,90,267,83,19
+Reduced,8146,Oldest first,454,25776,1734,44,273,101,18
+Reduced,8146,Risk and age,163,15216,1669,152,277,97,19
+Reduced,8147,Oldest first,295,20424,1360,2,269,69,16
+Reduced,8147,Risk and age,56,10632,1357,104,269,69,17
+Reduced,8148,Oldest first,222,18288,980,0,274,56,14
+Reduced,8148,Risk and age,16,8040,1013,73,275,55,17
+Reduced,8149,Oldest first,547,33840,2272,132,282,123,20
+Reduced,8149,Risk and age,194,22632,2205,281,283,122,20
+Reduced,8150,Oldest first,546,31296,2142,188,268,123,22
+Reduced,8150,Risk and age,192,19872,1999,311,274,117,22
+Reduced,8151,Oldest first,492,26328,1596,37,265,99,18
+Reduced,8151,Risk and age,151,14952,1522,142,270,94,18
+Reduced,8152,Oldest first,540,28824,1975,68,266,114,18
+Reduced,8152,Risk and age,221,18216,1892,200,269,111,18
+Reduced,8153,Oldest first,424,22080,1221,0,278,68,14
+Reduced,8153,Risk and age,41,9000,1198,101,277,69,17
+Reduced,8154,Oldest first,453,21288,1285,0,271,80,15
+Reduced,8154,Risk and age,61,9240,1247,105,267,84,17
+Reduced,8155,Oldest first,418,21216,1338,7,281,75,17
+Reduced,8155,Risk and age,69,10440,1373,133,278,78,17
+Reduced,8156,Oldest first,398,22056,1635,77,275,90,20
+Reduced,8156,Risk and age,114,11040,1582,180,276,89,20
+Reduced,8157,Oldest first,383,23688,1348,1,274,72,16
+Reduced,8157,Risk and age,61,12432,1320,114,272,74,17
+Reduced,8158,Oldest first,501,27720,1846,57,282,123,18
+Reduced,8158,Risk and age,147,16392,1812,226,284,121,19
+Reduced,8159,Oldest first,397,24432,1509,56,282,101,18
+Reduced,8159,Risk and age,131,13752,1459,161,282,101,18
+Reduced,8160,Oldest first,514,27552,1389,8,270,81,17
+Reduced,8160,Risk and age,154,14880,1341,109,275,76,17
+Reduced,8161,Oldest first,521,26160,1741,17,271,94,17
+Reduced,8161,Risk and age,150,15432,1671,128,276,89,17
+Reduced,8162,Oldest first,485,24216,1412,0,287,90,15
+Reduced,8162,Risk and age,86,11856,1400,127,284,93,17
+Reduced,8163,Oldest first,621,26712,1640,34,281,108,18
+Reduced,8163,Risk and age,233,14376,1606,139,280,109,19
+Reduced,8164,Oldest first,401,25536,1708,92,266,113,20
+Reduced,8164,Risk and age,107,13800,1613,192,268,111,20
+Reduced,8165,Oldest first,464,28824,1555,0,268,90,15
+Reduced,8165,Risk and age,102,16800,1498,139,268,90,17
+Reduced,8166,Oldest first,474,25872,1420,1,285,103,16
+Reduced,8166,Risk and age,82,12096,1396,106,287,101,17
+Reduced,8167,Oldest first,329,17760,955,13,273,57,17
+Reduced,8167,Risk and age,60,7752,806,78,275,55,17
+Reduced,8168,Oldest first,421,24384,1289,0,284,57,15
+Reduced,8168,Risk and age,68,11952,1256,116,286,55,18
+Reduced,8169,Oldest first,388,23160,1235,0,282,93,14
+Reduced,8169,Risk and age,31,9648,1179,98,283,92,17
+Reduced,8170,Oldest first,454,30288,1764,35,276,99,18
+Reduced,8170,Risk and age,128,19008,1773,173,275,100,19
+Reduced,8171,Oldest first,502,25680,1682,83,275,78,21
+Reduced,8171,Risk and age,166,15648,1611,174,278,75,21
+Reduced,8172,Oldest first,458,27840,1567,1,275,85,15
+Reduced,8172,Risk and age,161,17928,1621,149,272,88,17
+Reduced,8173,Oldest first,514,29376,1758,21,290,101,18
+Reduced,8173,Risk and age,131,16248,1726,157,291,100,19
+Reduced,8174,Oldest first,611,28128,1847,90,263,106,20
+Reduced,8174,Risk and age,257,17376,1848,237,265,104,20
+Reduced,8175,Oldest first,371,20184,1094,0,278,66,15
+Reduced,8175,Risk and age,20,7392,1072,73,278,66,17
+Reduced,8176,Oldest first,417,28056,1630,27,267,92,17
+Reduced,8176,Risk and age,85,15696,1536,166,271,88,18
+Reduced,8177,Oldest first,384,19512,922,0,276,54,13
+Reduced,8177,Risk and age,48,7296,915,66,277,53,17
+Reduced,8178,Oldest first,367,17376,905,0,287,50,14
+Reduced,8178,Risk and age,15,5376,799,31,289,48,16
+Reduced,8179,Oldest first,359,23616,1513,41,277,76,18
+Reduced,8179,Risk and age,87,14376,1517,127,274,79,19
+Regular,8100,Oldest first,364,20472,1071,0,313,48,13
+Regular,8100,Risk and age,31,7536,976,64,317,44,17
+Regular,8101,Oldest first,353,19488,1268,1,331,73,15
+Regular,8101,Risk and age,94,10632,1260,102,331,73,17
+Regular,8102,Oldest first,357,20568,972,0,329,62,14
+Regular,8102,Risk and age,17,5112,797,50,330,61,17
+Regular,8103,Oldest first,277,12552,545,0,330,29,13
+Regular,8103,Risk and age,2,2016,393,5,331,28,16
+Regular,8104,Oldest first,279,15744,699,0,335,44,15
+Regular,8104,Risk and age,5,2856,559,12,334,45,17
+Regular,8105,Oldest first,129,7968,302,0,323,11,13
+Regular,8105,Risk and age,2,1440,205,5,326,8,16
+Regular,8106,Oldest first,319,20448,781,0,324,38,13
+Regular,8106,Risk and age,16,6408,730,19,326,36,17
+Regular,8107,Oldest first,298,17496,739,0,324,32,14
+Regular,8107,Risk and age,4,4512,596,16,327,29,16
+Regular,8108,Oldest first,199,9216,363,0,332,9,13
+Regular,8108,Risk and age,9,1656,199,4,333,8,16
+Regular,8109,Oldest first,498,23256,1298,0,326,73,15
+Regular,8109,Risk and age,83,9888,1193,71,326,73,17
+Regular,8110,Oldest first,296,17664,878,0,324,61,14
+Regular,8110,Risk and age,11,5256,857,33,324,61,17
+Regular,8111,Oldest first,266,15864,1060,35,329,66,18
+Regular,8111,Risk and age,42,6048,923,91,332,63,19
+Regular,8112,Oldest first,377,18384,761,0,336,46,13
+Regular,8112,Risk and age,24,4344,625,12,337,45,16
+Regular,8113,Oldest first,207,8976,445,0,327,26,15
+Regular,8113,Risk and age,15,1488,262,13,329,24,17
+Regular,8114,Oldest first,220,13296,546,0,324,21,14
+Regular,8114,Risk and age,5,3600,407,7,327,18,16
+Regular,8115,Oldest first,287,19728,863,0,329,31,13
+Regular,8115,Risk and age,19,8136,788,25,325,35,17
+Regular,8116,Oldest first,261,13848,581,0,327,30,14
+Regular,8116,Risk and age,14,2376,389,14,327,30,16
+Regular,8117,Oldest first,319,17784,853,0,324,70,13
+Regular,8117,Risk and age,8,3144,720,20,329,65,17
+Regular,8118,Oldest first,344,16608,761,0,324,35,13
+Regular,8118,Risk and age,14,3312,644,18,326,33,16
+Regular,8119,Oldest first,392,19824,875,0,332,48,15
+Regular,8119,Risk and age,19,4584,748,15,331,49,16
+Regular,8120,Oldest first,337,18480,704,0,334,38,12
+Regular,8120,Risk and age,8,3504,542,6,332,40,16
+Regular,8121,Oldest first,235,12072,457,0,330,27,13
+Regular,8121,Risk and age,9,1656,207,6,335,22,16
+Regular,8122,Oldest first,290,18000,779,0,320,52,14
+Regular,8122,Risk and age,8,5112,727,46,319,53,17
+Regular,8123,Oldest first,270,14304,637,0,342,27,13
+Regular,8123,Risk and age,4,2664,483,11,340,29,16
+Regular,8124,Oldest first,299,14496,674,0,339,31,14
+Regular,8124,Risk and age,12,3120,572,27,338,32,17
+Regular,8125,Oldest first,345,17256,821,0,321,36,14
+Regular,8125,Risk and age,12,4200,682,26,323,34,17
+Regular,8126,Oldest first,402,18168,1061,0,325,68,15
+Regular,8126,Risk and age,76,6720,1005,67,326,67,17
+Regular,8127,Oldest first,299,14352,602,0,321,41,13
+Regular,8127,Risk and age,8,3048,392,9,319,43,16
+Regular,8128,Oldest first,132,8544,331,0,326,4,13
+Regular,8128,Risk and age,6,1728,258,6,326,4,16
+Regular,8129,Oldest first,221,11496,488,0,327,16,14
+Regular,8129,Risk and age,1,1800,368,6,323,20,16
+Regular,8130,Oldest first,363,20520,893,0,331,49,13
+Regular,8130,Risk and age,15,6072,842,35,330,50,17
+Regular,8131,Oldest first,261,13656,614,0,339,12,14
+Regular,8131,Risk and age,24,4464,452,18,341,10,16
+Regular,8132,Oldest first,357,17040,860,0,325,60,15
+Regular,8132,Risk and age,24,4872,706,61,326,59,17
+Regular,8133,Oldest first,302,16344,718,0,324,24,13
+Regular,8133,Risk and age,9,3696,621,28,319,29,16
+Regular,8134,Oldest first,219,12624,576,0,331,33,13
+Regular,8134,Risk and age,3,2256,429,7,330,34,16
+Regular,8135,Oldest first,230,13008,525,0,317,30,14
+Regular,8135,Risk and age,5,2568,318,12,320,27,16
+Regular,8136,Oldest first,314,20040,718,0,328,43,13
+Regular,8136,Risk and age,10,5496,554,9,330,41,16
+Regular,8137,Oldest first,348,19056,828,0,323,29,13
+Regular,8137,Risk and age,13,5064,662,26,325,27,16
+Regular,8138,Oldest first,286,15792,652,0,325,41,14
+Regular,8138,Risk and age,5,3768,592,14,321,45,17
+Regular,8139,Oldest first,273,16776,690,0,331,41,13
+Regular,8139,Risk and age,2,2640,561,1,331,41,16
+Regular,8140,Oldest first,365,22488,961,0,319,65,15
+Regular,8140,Risk and age,24,7584,905,48,317,67,17
+Regular,8141,Oldest first,394,19008,824,0,328,46,14
+Regular,8141,Risk and age,18,5304,686,42,328,46,17
+Regular,8142,Oldest first,360,17184,847,0,329,42,13
+Regular,8142,Risk and age,8,4584,771,23,323,48,16
+Regular,8143,Oldest first,363,20736,830,0,329,47,13
+Regular,8143,Risk and age,15,6024,733,32,329,47,17
+Regular,8144,Oldest first,153,8376,331,0,344,5,13
+Regular,8144,Risk and age,11,1104,195,2,343,6,16
+Regular,8145,Oldest first,333,14904,690,0,321,29,13
+Regular,8145,Risk and age,32,4752,571,43,320,30,17
+Regular,8146,Oldest first,316,17832,858,0,325,49,14
+Regular,8146,Risk and age,13,4704,755,29,330,44,17
+Regular,8147,Oldest first,175,12432,540,0,323,15,13
+Regular,8147,Risk and age,6,2784,416,11,324,14,16
+Regular,8148,Oldest first,129,10776,398,0,311,19,13
+Regular,8148,Risk and age,5,1992,323,0,311,19,15
+Regular,8149,Oldest first,419,25584,1199,0,333,72,13
+Regular,8149,Risk and age,36,8904,1182,68,333,72,17
+Regular,8150,Oldest first,391,23328,1175,3,319,72,16
+Regular,8150,Risk and age,48,9480,1138,93,320,71,17
+Regular,8151,Oldest first,342,17400,768,0,321,43,15
+Regular,8151,Risk and age,42,5376,639,22,321,43,17
+Regular,8152,Oldest first,376,20544,948,0,320,60,14
+Regular,8152,Risk and age,17,5952,877,37,322,58,17
+Regular,8153,Oldest first,232,12576,505,0,330,16,13
+Regular,8153,Risk and age,5,2376,343,2,332,14,16
+Regular,8154,Oldest first,292,13128,594,0,316,35,13
+Regular,8154,Risk and age,23,2304,424,11,324,27,16
+Regular,8155,Oldest first,264,13056,577,0,329,27,13
+Regular,8155,Risk and age,12,2688,469,13,329,27,17
+Regular,8156,Oldest first,257,15072,862,0,327,38,15
+Regular,8156,Risk and age,17,3984,754,51,328,37,17
+Regular,8157,Oldest first,230,14304,562,0,327,19,13
+Regular,8157,Risk and age,17,4920,465,17,322,24,16
+Regular,8158,Oldest first,364,19848,894,0,333,72,13
+Regular,8158,Risk and age,22,5040,836,11,334,71,16
+Regular,8159,Oldest first,254,16800,746,0,333,50,13
+Regular,8159,Risk and age,5,4824,642,25,333,50,16
+Regular,8160,Oldest first,332,18432,689,0,318,33,14
+Regular,8160,Risk and age,8,5664,578,34,319,32,17
+Regular,8161,Oldest first,358,17904,835,0,325,40,13
+Regular,8161,Risk and age,37,5352,740,26,329,36,17
+Regular,8162,Oldest first,313,15384,648,0,339,38,13
+Regular,8162,Risk and age,18,3360,480,22,341,36,17
+Regular,8163,Oldest first,405,17088,787,0,333,56,13
+Regular,8163,Risk and age,11,3168,670,8,339,50,16
+Regular,8164,Oldest first,263,16368,781,0,325,54,13
+Regular,8164,Risk and age,14,3696,666,34,324,55,17
+Regular,8165,Oldest first,318,19368,741,0,321,37,13
+Regular,8165,Risk and age,16,4704,564,22,322,36,17
+Regular,8166,Oldest first,304,16608,639,0,340,48,13
+Regular,8166,Risk and age,7,3096,452,10,341,47,16
+Regular,8167,Oldest first,179,9960,411,0,315,15,13
+Regular,8167,Risk and age,13,3744,322,15,316,14,17
+Regular,8168,Oldest first,246,14328,554,0,327,14,14
+Regular,8168,Risk and age,5,3024,481,8,328,13,16
+Regular,8169,Oldest first,242,14928,581,0,330,45,14
+Regular,8169,Risk and age,8,2808,402,12,330,45,16
+Regular,8170,Oldest first,305,20616,861,0,327,48,13
+Regular,8170,Risk and age,26,6552,742,39,329,46,17
+Regular,8171,Oldest first,333,17016,922,0,320,33,15
+Regular,8171,Risk and age,47,7896,834,65,320,33,17
+Regular,8172,Oldest first,321,18864,727,0,322,38,14
+Regular,8172,Risk and age,34,5256,653,23,323,37,16
+Regular,8173,Oldest first,345,20064,859,0,343,48,14
+Regular,8173,Risk and age,5,3384,776,21,342,49,17
+Regular,8174,Oldest first,430,20016,1010,2,320,49,16
+Regular,8174,Risk and age,66,6456,897,81,319,50,18
+Regular,8175,Oldest first,229,12744,488,0,328,16,14
+Regular,8175,Risk and age,10,2664,319,13,328,16,16
+Regular,8176,Oldest first,269,18096,733,0,323,36,14
+Regular,8176,Risk and age,9,5232,598,16,324,35,17
+Regular,8177,Oldest first,196,9960,384,0,326,4,13
+Regular,8177,Risk and age,14,2112,276,3,326,4,16
+Regular,8178,Oldest first,179,8952,365,0,329,8,13
+Regular,8178,Risk and age,6,1848,227,5,329,8,16
+Regular,8179,Oldest first,245,15744,717,0,328,25,14
+Regular,8179,Risk and age,12,4872,600,31,326,27,17
+Expanded,8100,Oldest first,231,12528,518,0,358,3,13
+Expanded,8100,Risk and age,7,2880,421,9,360,1,16
+Expanded,8101,Oldest first,255,13824,683,0,363,41,14
+Expanded,8101,Risk and age,14,3936,621,11,364,40,16
+Expanded,8102,Oldest first,199,11256,401,0,379,12,13
+Expanded,8102,Risk and age,3,912,252,2,380,11,16
+Expanded,8103,Oldest first,137,6576,266,0,358,1,13
+Expanded,8103,Risk and age,1,1032,147,0,358,1,15
+Expanded,8104,Oldest first,152,8472,314,0,377,2,14
+Expanded,8104,Risk and age,2,1128,159,5,376,3,16
+Expanded,8105,Oldest first,69,4056,159,0,332,2,13
+Expanded,8105,Risk and age,1,792,111,2,331,3,16
+Expanded,8106,Oldest first,181,11688,357,0,362,0,13
+Expanded,8106,Risk and age,11,2520,189,4,362,0,16
+Expanded,8107,Oldest first,173,10080,345,0,353,3,14
+Expanded,8107,Risk and age,3,1680,179,5,353,3,16
+Expanded,8108,Oldest first,105,4632,184,0,338,3,13
+Expanded,8108,Risk and age,7,1104,130,0,338,3,15
+Expanded,8109,Oldest first,282,13800,612,0,374,25,13
+Expanded,8109,Risk and age,24,3744,546,23,373,26,17
+Expanded,8110,Oldest first,176,10248,409,0,375,10,13
+Expanded,8110,Risk and age,4,1680,213,2,375,10,16
+Expanded,8111,Oldest first,181,10560,564,0,352,43,13
+Expanded,8111,Risk and age,4,2112,514,12,356,39,16
+Expanded,8112,Oldest first,208,9408,331,0,381,1,13
+Expanded,8112,Risk and age,17,1584,214,4,381,1,16
+Expanded,8113,Oldest first,108,4440,249,0,347,6,14
+Expanded,8113,Risk and age,9,792,183,4,344,9,16
+Expanded,8114,Oldest first,109,7152,275,0,342,3,13
+Expanded,8114,Risk and age,4,1992,202,4,341,4,16
+Expanded,8115,Oldest first,161,12096,456,0,357,3,13
+Expanded,8115,Risk and age,10,4320,365,13,356,4,16
+Expanded,8116,Oldest first,128,6576,258,0,357,0,14
+Expanded,8116,Risk and age,6,1224,186,9,357,0,16
+Expanded,8117,Oldest first,172,9936,372,0,370,24,13
+Expanded,8117,Risk and age,4,1152,169,2,369,25,16
+Expanded,8118,Oldest first,195,9672,377,0,350,9,13
+Expanded,8118,Risk and age,7,1440,195,4,350,9,16
+Expanded,8119,Oldest first,226,11496,419,0,369,11,14
+Expanded,8119,Risk and age,17,1800,234,8,370,10,16
+Expanded,8120,Oldest first,171,9840,299,0,372,0,12
+Expanded,8120,Risk and age,5,1752,173,1,372,0,16
+Expanded,8121,Oldest first,101,5256,183,0,357,0,13
+Expanded,8121,Risk and age,6,1032,120,6,357,0,16
+Expanded,8122,Oldest first,151,10224,370,0,358,14,14
+Expanded,8122,Risk and age,2,2064,302,3,354,18,16
+Expanded,8123,Oldest first,148,7440,279,0,368,1,13
+Expanded,8123,Risk and age,3,672,169,2,368,1,16
+Expanded,8124,Oldest first,182,8784,356,0,364,6,13
+Expanded,8124,Risk and age,7,1368,196,6,366,4,16
+Expanded,8125,Oldest first,208,10080,383,0,357,0,14
+Expanded,8125,Risk and age,6,1296,224,15,357,0,16
+Expanded,8126,Oldest first,248,10992,510,0,367,26,13
+Expanded,8126,Risk and age,3,1560,372,1,366,27,16
+Expanded,8127,Oldest first,144,7488,256,0,354,8,13
+Expanded,8127,Risk and age,4,1368,163,6,354,8,16
+Expanded,8128,Oldest first,78,4944,165,0,330,0,13
+Expanded,8128,Risk and age,4,1128,111,3,330,0,16
+Expanded,8129,Oldest first,113,6336,260,0,343,0,13
+Expanded,8129,Risk and age,0,840,156,1,343,0,16
+Expanded,8130,Oldest first,236,12552,458,0,375,5,13
+Expanded,8130,Risk and age,8,2160,309,5,377,3,16
+Expanded,8131,Oldest first,152,7944,351,0,351,0,13
+Expanded,8131,Risk and age,11,2856,269,11,351,0,16
+Expanded,8132,Oldest first,208,10296,445,0,370,15,14
+Expanded,8132,Risk and age,12,2544,300,20,369,16,17
+Expanded,8133,Oldest first,165,8808,348,0,344,4,13
+Expanded,8133,Risk and age,2,1464,240,0,344,4,15
+Expanded,8134,Oldest first,86,5928,238,0,363,1,14
+Expanded,8134,Risk and age,3,984,148,3,363,1,16
+Expanded,8135,Oldest first,108,5952,221,0,346,1,14
+Expanded,8135,Risk and age,3,1488,129,6,346,1,16
+Expanded,8136,Oldest first,170,11088,331,0,370,1,12
+Expanded,8136,Risk and age,8,2880,204,2,370,1,16
+Expanded,8137,Oldest first,187,10344,386,0,350,2,13
+Expanded,8137,Risk and age,7,1896,265,6,350,2,16
+Expanded,8138,Oldest first,179,8904,344,0,351,15,14
+Expanded,8138,Risk and age,2,912,168,2,352,14,16
+Expanded,8139,Oldest first,128,7656,263,0,371,1,13
+Expanded,8139,Risk and age,2,528,152,0,371,1,15
+Expanded,8140,Oldest first,228,13728,484,0,370,14,14
+Expanded,8140,Risk and age,11,2472,263,11,373,11,16
+Expanded,8141,Oldest first,237,11520,407,0,356,18,14
+Expanded,8141,Risk and age,4,1752,233,3,359,15,16
+Expanded,8142,Oldest first,223,9936,410,0,371,0,13
+Expanded,8142,Risk and age,3,1296,227,3,371,0,16
+Expanded,8143,Oldest first,220,12144,392,0,374,2,13
+Expanded,8143,Risk and age,10,2064,215,2,374,2,16
+Expanded,8144,Oldest first,70,3912,171,0,349,0,13
+Expanded,8144,Risk and age,7,696,109,3,349,0,16
+Expanded,8145,Oldest first,183,8400,365,0,346,4,13
+Expanded,8145,Risk and age,7,1656,248,10,342,8,16
+Expanded,8146,Oldest first,172,9768,386,0,369,5,14
+Expanded,8146,Risk and age,4,1944,247,6,367,7,16
+Expanded,8147,Oldest first,98,7584,265,0,335,3,13
+Expanded,8147,Risk and age,3,1320,214,0,336,2,15
+Expanded,8148,Oldest first,67,5352,178,0,327,3,13
+Expanded,8148,Risk and age,4,792,114,0,326,4,15
+Expanded,8149,Oldest first,275,16368,585,0,386,19,13
+Expanded,8149,Risk and age,14,2832,340,4,385,20,16
+Expanded,8150,Oldest first,261,15624,551,0,368,23,13
+Expanded,8150,Risk and age,4,2976,423,2,371,20,16
+Expanded,8151,Oldest first,185,9168,363,0,363,1,14
+Expanded,8151,Risk and age,27,2976,267,11,363,1,16
+Expanded,8152,Oldest first,217,12648,475,0,368,12,14
+Expanded,8152,Risk and age,8,2400,243,9,371,9,16
+Expanded,8153,Oldest first,115,6288,243,0,343,3,13
+Expanded,8153,Risk and age,3,1176,163,0,344,2,15
+Expanded,8154,Oldest first,178,7344,292,0,347,4,13
+Expanded,8154,Risk and age,17,1128,189,3,347,4,16
+Expanded,8155,Oldest first,151,7632,316,0,354,2,13
+Expanded,8155,Risk and age,7,1272,213,3,354,2,16
+Expanded,8156,Oldest first,151,9000,398,0,355,10,13
+Expanded,8156,Risk and age,8,1320,327,9,354,11,16
+Expanded,8157,Oldest first,131,7944,295,0,345,1,13
+Expanded,8157,Risk and age,9,2688,216,8,345,1,16
+Expanded,8158,Oldest first,227,12048,403,0,390,15,13
+Expanded,8158,Risk and age,14,2040,177,3,389,16,16
+Expanded,8159,Oldest first,154,9720,340,0,374,9,13
+Expanded,8159,Risk and age,2,1752,210,1,374,9,16
+Expanded,8160,Oldest first,176,10680,361,0,346,5,14
+Expanded,8160,Risk and age,0,2064,204,2,346,5,16
+Expanded,8161,Oldest first,220,10464,392,0,364,1,13
+Expanded,8161,Risk and age,23,2784,263,6,364,1,16
+Expanded,8162,Oldest first,188,8568,332,0,371,6,13
+Expanded,8162,Risk and age,11,1704,201,9,371,6,16
+Expanded,8163,Oldest first,231,9792,388,0,376,13,13
+Expanded,8163,Risk and age,8,1104,231,0,379,10,15
+Expanded,8164,Oldest first,148,9432,336,0,363,16,13
+Expanded,8164,Risk and age,6,1272,186,2,365,14,16
+Expanded,8165,Oldest first,177,10296,358,0,357,1,13
+Expanded,8165,Risk and age,7,1680,249,3,356,2,16
+Expanded,8166,Oldest first,140,8064,260,0,381,7,13
+Expanded,8166,Risk and age,2,1296,140,5,382,6,16
+Expanded,8167,Oldest first,111,6456,252,0,329,1,13
+Expanded,8167,Risk and age,10,2352,173,9,329,1,17
+Expanded,8168,Oldest first,138,7728,271,0,338,3,13
+Expanded,8168,Risk and age,5,1200,183,3,338,3,16
+Expanded,8169,Oldest first,106,6528,248,0,371,4,13
+Expanded,8169,Risk and age,4,1488,177,8,369,6,16
+Expanded,8170,Oldest first,179,12456,445,0,359,16,13
+Expanded,8170,Risk and age,16,2400,276,2,361,14,16
+Expanded,8171,Oldest first,227,11640,508,0,342,11,14
+Expanded,8171,Risk and age,10,3528,441,15,340,13,16
+Expanded,8172,Oldest first,198,10488,348,0,358,2,14
+Expanded,8172,Risk and age,16,1920,220,9,359,1,16
+Expanded,8173,Oldest first,194,11304,435,0,384,7,14
+Expanded,8173,Risk and age,0,1104,213,10,383,8,16
+Expanded,8174,Oldest first,251,11640,492,0,357,12,14
+Expanded,8174,Risk and age,7,2160,411,9,356,13,16
+Expanded,8175,Oldest first,138,7392,260,0,342,2,14
+Expanded,8175,Risk and age,6,1488,151,5,342,2,16
+Expanded,8176,Oldest first,156,9864,339,0,355,4,13
+Expanded,8176,Risk and age,7,1728,192,6,355,4,16
+Expanded,8177,Oldest first,109,5448,197,0,329,1,13
+Expanded,8177,Risk and age,11,1176,136,1,329,1,16
+Expanded,8178,Oldest first,94,4968,216,0,335,2,13
+Expanded,8178,Risk and age,5,1296,139,0,335,2,15
+Expanded,8179,Oldest first,151,9552,354,0,353,0,13
+Expanded,8179,Risk and age,8,1848,258,4,353,0,16

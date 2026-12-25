@@ -1,0 +1,11 @@
+metric,value
+delivered,15943
+unique,15360
+id_conflict,44
+redelivery,539
+late_closed_hour,623
+reconciled_pump_hours,768
+visible_p50_s,64.0
+visible_p95_s,94.0
+visible_p99_s,14956.3
+max_s,21964

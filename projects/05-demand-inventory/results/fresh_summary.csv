@@ -1,0 +1,5 @@
+policy,paths,mean_wape_pct,mean_fill_pct,mean_stock_usd,mean_penalty_usd,mean_savings_vs_mean90_usd,paired_ci025_usd,paired_ci975_usd,lowest_cost_paths,paths_at_or_under_70000_usd
+Mean 90,20,24.972,98.091,100692.02,41858.86,0.00,0.0,0.0,0,0
+Selected 80,20,14.913,95.957,45932.48,43924.19,-2065.32,-3421.5,-799.89,0,20
+Selected 90,20,14.913,97.856,63425.63,33554.27,8304.59,7046.9,9597.13,0,18
+Selected 95,20,14.913,98.858,81047.46,30150.02,11708.85,10528.68,12984.74,20,4

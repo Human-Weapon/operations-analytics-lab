@@ -1,0 +1,7 @@
+case,method,posts,cost_usd,overtime_hours,agency_shifts,status,bound_usd,relative_gap_pct
+Regular,Manual,76,13876,16,0,Heuristic,,
+Regular,CP-SAT,76,13812,8,0,OPTIMAL,13812.0,0.0
+Absences,Manual,76,14475,24,3,Heuristic,,
+Absences,CP-SAT,76,14121,24,1,OPTIMAL,14121.0,0.0
+Surge + absences,Manual,82,16552,32,8,Heuristic,,
+Surge + absences,CP-SAT,82,16311,24,7,OPTIMAL,16311.0,0.0

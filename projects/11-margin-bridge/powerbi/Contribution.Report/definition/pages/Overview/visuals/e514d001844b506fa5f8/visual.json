@@ -1,0 +1,134 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "e514d001844b506fa5f8",
+  "position": {
+    "x": 668,
+    "y": 238,
+    "width": 628,
+    "height": 280,
+    "z": 357668,
+    "tabOrder": 357668
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "family"
+                }
+              },
+              "queryRef": "Contribution.family",
+              "nativeQueryRef": "family"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Volume effect"
+                }
+              },
+              "queryRef": "Contribution.Volume effect",
+              "nativeQueryRef": "Volume effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Mix effect"
+                }
+              },
+              "queryRef": "Contribution.Mix effect",
+              "nativeQueryRef": "Mix effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Price effect"
+                }
+              },
+              "queryRef": "Contribution.Price effect",
+              "nativeQueryRef": "Price effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Cost effect"
+                }
+              },
+              "queryRef": "Contribution.Cost effect",
+              "nativeQueryRef": "Cost effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Return effect"
+                }
+              },
+              "queryRef": "Contribution.Return effect",
+              "nativeQueryRef": "Return effect"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Components of change'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

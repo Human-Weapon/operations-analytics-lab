@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+*.log
+*.tmp
+.pbi/
+*.pbix
+.DS_Store
+Thumbs.db
+spark-warehouse/
+metastore_db/

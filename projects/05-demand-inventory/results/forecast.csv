@@ -1,0 +1,21 @@
+method,segment,wape_pct,bias_pct
+8-week mean,All,24.662,-0.389
+8-week mean,Steady,8.055,-0.498
+8-week mean,Seasonal,32.359,-0.223
+8-week mean,Intermittent,94.244,-0.68
+Seasonal naive,All,17.004,-3.625
+Seasonal naive,Steady,10.673,-4.084
+Seasonal naive,Seasonal,10.431,-4.45
+Seasonal naive,Intermittent,104.754,4.981
+Croston SBA,All,27.066,-7.565
+Croston SBA,Steady,10.263,-8.084
+Croston SBA,Seasonal,36.709,-8.005
+Croston SBA,Intermittent,85.523,-0.999
+Seasonal blend,All,16.423,-0.942
+Seasonal blend,Steady,10.209,-1.377
+Seasonal blend,Seasonal,10.455,-1.413
+Seasonal blend,Intermittent,99.444,5.209
+Selected by SKU,All,14.96,-1.694
+Selected by SKU,Steady,8.53,-1.512
+Selected by SKU,Seasonal,10.609,-2.518
+Selected by SKU,Intermittent,89.118,2.304

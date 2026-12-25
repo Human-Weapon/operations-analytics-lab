@@ -1,0 +1,4 @@
+policy,A,B,C,D,E,expected_usd,cvar90_usd,expected_unfilled,max_unfilled
+Price first,24,16,0,0,0,124364.22,264820.4,267.86,1782
+Expected cost,6,10,16,8,0,114861.68,169947.6,71.4,830
+Risk adjusted,6,11,5,11,7,116532.97,145367.8,62.25,300

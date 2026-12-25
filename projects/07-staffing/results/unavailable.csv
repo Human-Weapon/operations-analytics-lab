@@ -1,0 +1,31 @@
+case,staff_code,day
+Regular,W02,Sun
+Regular,W06,Mon
+Regular,W12,Fri
+Regular,W14,Sat
+Absences,W01,Wed
+Absences,W01,Thu
+Absences,W01,Fri
+Absences,W02,Sun
+Absences,W06,Mon
+Absences,W08,Wed
+Absences,W08,Thu
+Absences,W08,Fri
+Absences,W10,Wed
+Absences,W10,Thu
+Absences,W10,Fri
+Absences,W12,Fri
+Absences,W14,Sat
+Surge + absences,W01,Wed
+Surge + absences,W01,Thu
+Surge + absences,W01,Fri
+Surge + absences,W02,Sun
+Surge + absences,W06,Mon
+Surge + absences,W08,Wed
+Surge + absences,W08,Thu
+Surge + absences,W08,Fri
+Surge + absences,W10,Wed
+Surge + absences,W10,Thu
+Surge + absences,W10,Fri
+Surge + absences,W12,Fri
+Surge + absences,W14,Sat

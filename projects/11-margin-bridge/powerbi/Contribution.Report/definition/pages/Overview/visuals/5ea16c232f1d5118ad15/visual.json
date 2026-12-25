@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "5ea16c232f1d5118ad15",
+  "position": {
+    "x": 22,
+    "y": 238,
+    "width": 628,
+    "height": 280,
+    "z": 357022,
+    "tabOrder": 357022
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "family"
+                }
+              },
+              "queryRef": "Contribution.family",
+              "nativeQueryRef": "family"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Net impact"
+                }
+              },
+              "queryRef": "Contribution.Net impact",
+              "nativeQueryRef": "Net impact"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Net change by family'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

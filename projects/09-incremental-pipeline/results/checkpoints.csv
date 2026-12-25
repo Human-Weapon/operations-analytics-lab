@@ -1,0 +1,5 @@
+batch,raw,accepted,total_cents,idempotent
+1,941,941,5700913,True
+2,1872,1872,11084696,True
+3,2926,2737,16393498,True
+4,3719,2737,16595483,True

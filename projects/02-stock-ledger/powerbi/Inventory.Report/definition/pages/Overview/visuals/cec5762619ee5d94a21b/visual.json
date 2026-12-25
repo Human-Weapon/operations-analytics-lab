@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "cec5762619ee5d94a21b",
+  "position": {
+    "x": 22,
+    "y": 238,
+    "width": 628,
+    "height": 280,
+    "z": 357022,
+    "tabOrder": 357022
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "site"
+                }
+              },
+              "queryRef": "Inventory.site",
+              "nativeQueryRef": "site"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Gross exposure"
+                }
+              },
+              "queryRef": "Inventory.Gross exposure",
+              "nativeQueryRef": "Gross exposure"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gross exposure by site'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

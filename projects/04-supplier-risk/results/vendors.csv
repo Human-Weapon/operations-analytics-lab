@@ -1,0 +1,6 @@
+supplier,price_usd,order_fee_usd,minimum_lots,capacity_lots
+A,23,240,4,24
+B,24,300,6,21
+C,26,270,4,17
+D,27,190,4,16
+E,29,350,5,15

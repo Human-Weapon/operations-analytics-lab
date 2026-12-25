@@ -1,0 +1,19 @@
+policy,state,accepted,rescue,unfilled,total_usd
+Price first,Normal,3920,80,0,96188
+Price first,A offline,1568,650,1782,276734
+Price first,B delayed,2992,650,358,143374
+Price first,C and E blocked,3920,80,0,96188
+Price first,A and B delayed,1880,650,1470,246950
+Price first,D quality hold,3920,80,0,96188
+Expected cost,Normal,3944,56,0,103356
+Expected cost,A offline,3356,644,0,118644
+Expected cost,B delayed,3364,636,0,117856
+Expected cost,C and E blocked,2520,650,830,191718
+Expected cost,A and B delayed,3146,650,204,137292
+Expected cost,D quality hold,3296,650,54,121230
+Risk adjusted,Normal,3943,57,0,105909
+Risk adjusted,A offline,3355,645,0,121197
+Risk adjusted,B delayed,3305,650,45,124874
+Risk adjusted,C and E blocked,3050,650,300,145204
+Risk adjusted,A and B delayed,3097,650,253,144328
+Risk adjusted,D quality hold,3052,650,298,145477

@@ -1,0 +1,7 @@
+scenario,probability,accepted_per_lot_A,accepted_per_lot_B,accepted_per_lot_C,accepted_per_lot_D,accepted_per_lot_E
+Normal,0.65,98,98,99,99,99
+A offline,0.06,0,98,99,99,99
+B delayed,0.08,98,40,99,99,99
+C and E blocked,0.06,98,98,10,99,35
+A and B delayed,0.09,45,50,99,99,99
+D quality hold,0.06,98,98,99,18,99

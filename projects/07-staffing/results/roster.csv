@@ -1,0 +1,469 @@
+case,method,day,shift,role,staff_code
+Regular,Manual,Mon,Early,Dispatch,W10
+Regular,Manual,Mon,Early,Pick,W11
+Regular,Manual,Mon,Early,Pick,W12
+Regular,Manual,Mon,Early,Pick,W13
+Regular,Manual,Mon,Early,Receive,W05
+Regular,Manual,Mon,Early,Receive,W09
+Regular,Manual,Mon,Late,Dispatch,W04
+Regular,Manual,Mon,Late,Dispatch,W08
+Regular,Manual,Mon,Late,Pick,W07
+Regular,Manual,Mon,Late,Pick,W14
+Regular,Manual,Mon,Late,Pick,W15
+Regular,Manual,Mon,Late,Receive,W03
+Regular,Manual,Tue,Early,Dispatch,W10
+Regular,Manual,Tue,Early,Pick,W02
+Regular,Manual,Tue,Early,Pick,W11
+Regular,Manual,Tue,Early,Pick,W12
+Regular,Manual,Tue,Early,Receive,W01
+Regular,Manual,Tue,Early,Receive,W06
+Regular,Manual,Tue,Late,Dispatch,W07
+Regular,Manual,Tue,Late,Dispatch,W08
+Regular,Manual,Tue,Late,Pick,W13
+Regular,Manual,Tue,Late,Pick,W14
+Regular,Manual,Tue,Late,Receive,W09
+Regular,Manual,Wed,Early,Dispatch,W03
+Regular,Manual,Wed,Early,Pick,W01
+Regular,Manual,Wed,Early,Pick,W02
+Regular,Manual,Wed,Early,Pick,W15
+Regular,Manual,Wed,Early,Receive,W05
+Regular,Manual,Wed,Early,Receive,W06
+Regular,Manual,Wed,Late,Dispatch,W07
+Regular,Manual,Wed,Late,Dispatch,W10
+Regular,Manual,Wed,Late,Pick,W11
+Regular,Manual,Wed,Late,Pick,W12
+Regular,Manual,Wed,Late,Pick,W13
+Regular,Manual,Wed,Late,Receive,W04
+Regular,Manual,Thu,Early,Dispatch,W08
+Regular,Manual,Thu,Early,Pick,W06
+Regular,Manual,Thu,Early,Pick,W14
+Regular,Manual,Thu,Early,Pick,W15
+Regular,Manual,Thu,Early,Receive,W05
+Regular,Manual,Thu,Early,Receive,W09
+Regular,Manual,Thu,Late,Dispatch,W04
+Regular,Manual,Thu,Late,Dispatch,W10
+Regular,Manual,Thu,Late,Pick,W01
+Regular,Manual,Thu,Late,Pick,W02
+Regular,Manual,Thu,Late,Pick,W11
+Regular,Manual,Thu,Late,Receive,W03
+Regular,Manual,Fri,Early,Dispatch,W07
+Regular,Manual,Fri,Early,Pick,W13
+Regular,Manual,Fri,Early,Pick,W14
+Regular,Manual,Fri,Early,Pick,W15
+Regular,Manual,Fri,Early,Receive,W05
+Regular,Manual,Fri,Early,Receive,W09
+Regular,Manual,Fri,Late,Dispatch,W03
+Regular,Manual,Fri,Late,Dispatch,W04
+Regular,Manual,Fri,Late,Pick,W01
+Regular,Manual,Fri,Late,Pick,W02
+Regular,Manual,Fri,Late,Pick,W08
+Regular,Manual,Fri,Late,Receive,W06
+Regular,Manual,Sat,Early,Dispatch,W10
+Regular,Manual,Sat,Early,Pick,W11
+Regular,Manual,Sat,Early,Pick,W12
+Regular,Manual,Sat,Early,Pick,W13
+Regular,Manual,Sat,Early,Receive,W09
+Regular,Manual,Sat,Late,Dispatch,W07
+Regular,Manual,Sat,Late,Pick,W06
+Regular,Manual,Sat,Late,Pick,W15
+Regular,Manual,Sat,Late,Receive,W05
+Regular,Manual,Sun,Early,Dispatch,W08
+Regular,Manual,Sun,Early,Pick,W12
+Regular,Manual,Sun,Early,Pick,W14
+Regular,Manual,Sun,Early,Receive,W03
+Regular,Manual,Sun,Late,Dispatch,W10
+Regular,Manual,Sun,Late,Pick,W01
+Regular,Manual,Sun,Late,Pick,W11
+Regular,Manual,Sun,Late,Receive,W04
+Regular,CP-SAT,Mon,Early,Dispatch,W07
+Regular,CP-SAT,Mon,Early,Pick,W02
+Regular,CP-SAT,Mon,Early,Pick,W13
+Regular,CP-SAT,Mon,Early,Pick,W15
+Regular,CP-SAT,Mon,Early,Receive,W01
+Regular,CP-SAT,Mon,Early,Receive,W03
+Regular,CP-SAT,Mon,Late,Dispatch,W04
+Regular,CP-SAT,Mon,Late,Dispatch,W08
+Regular,CP-SAT,Mon,Late,Pick,W05
+Regular,CP-SAT,Mon,Late,Pick,W12
+Regular,CP-SAT,Mon,Late,Pick,W14
+Regular,CP-SAT,Mon,Late,Receive,W09
+Regular,CP-SAT,Tue,Early,Dispatch,W10
+Regular,CP-SAT,Tue,Early,Pick,W02
+Regular,CP-SAT,Tue,Early,Pick,W11
+Regular,CP-SAT,Tue,Early,Pick,W15
+Regular,CP-SAT,Tue,Early,Receive,W03
+Regular,CP-SAT,Tue,Early,Receive,W06
+Regular,CP-SAT,Tue,Late,Dispatch,W04
+Regular,CP-SAT,Tue,Late,Dispatch,W07
+Regular,CP-SAT,Tue,Late,Pick,W12
+Regular,CP-SAT,Tue,Late,Pick,W13
+Regular,CP-SAT,Tue,Late,Receive,W01
+Regular,CP-SAT,Wed,Early,Dispatch,W02
+Regular,CP-SAT,Wed,Early,Pick,W11
+Regular,CP-SAT,Wed,Early,Pick,W14
+Regular,CP-SAT,Wed,Early,Pick,W15
+Regular,CP-SAT,Wed,Early,Receive,W03
+Regular,CP-SAT,Wed,Early,Receive,W06
+Regular,CP-SAT,Wed,Late,Dispatch,W04
+Regular,CP-SAT,Wed,Late,Dispatch,W10
+Regular,CP-SAT,Wed,Late,Pick,W08
+Regular,CP-SAT,Wed,Late,Pick,W12
+Regular,CP-SAT,Wed,Late,Pick,W13
+Regular,CP-SAT,Wed,Late,Receive,W09
+Regular,CP-SAT,Thu,Early,Dispatch,W07
+Regular,CP-SAT,Thu,Early,Pick,W06
+Regular,CP-SAT,Thu,Early,Pick,W11
+Regular,CP-SAT,Thu,Early,Pick,W15
+Regular,CP-SAT,Thu,Early,Receive,W02
+Regular,CP-SAT,Thu,Early,Receive,W05
+Regular,CP-SAT,Thu,Late,Dispatch,W04
+Regular,CP-SAT,Thu,Late,Dispatch,W08
+Regular,CP-SAT,Thu,Late,Pick,W01
+Regular,CP-SAT,Thu,Late,Pick,W13
+Regular,CP-SAT,Thu,Late,Pick,W14
+Regular,CP-SAT,Thu,Late,Receive,W09
+Regular,CP-SAT,Fri,Early,Dispatch,W10
+Regular,CP-SAT,Fri,Early,Pick,W06
+Regular,CP-SAT,Fri,Early,Pick,W11
+Regular,CP-SAT,Fri,Early,Pick,W15
+Regular,CP-SAT,Fri,Early,Receive,W03
+Regular,CP-SAT,Fri,Early,Receive,W05
+Regular,CP-SAT,Fri,Late,Dispatch,W04
+Regular,CP-SAT,Fri,Late,Dispatch,W08
+Regular,CP-SAT,Fri,Late,Pick,W01
+Regular,CP-SAT,Fri,Late,Pick,W07
+Regular,CP-SAT,Fri,Late,Pick,W14
+Regular,CP-SAT,Fri,Late,Receive,W09
+Regular,CP-SAT,Sat,Early,Dispatch,W10
+Regular,CP-SAT,Sat,Early,Pick,W11
+Regular,CP-SAT,Sat,Early,Pick,W12
+Regular,CP-SAT,Sat,Early,Pick,W15
+Regular,CP-SAT,Sat,Early,Receive,W06
+Regular,CP-SAT,Sat,Late,Dispatch,W02
+Regular,CP-SAT,Sat,Late,Pick,W07
+Regular,CP-SAT,Sat,Late,Pick,W13
+Regular,CP-SAT,Sat,Late,Receive,W05
+Regular,CP-SAT,Sun,Early,Dispatch,W03
+Regular,CP-SAT,Sun,Early,Pick,W01
+Regular,CP-SAT,Sun,Early,Pick,W14
+Regular,CP-SAT,Sun,Early,Receive,W09
+Regular,CP-SAT,Sun,Late,Dispatch,W10
+Regular,CP-SAT,Sun,Late,Pick,W08
+Regular,CP-SAT,Sun,Late,Pick,W12
+Regular,CP-SAT,Sun,Late,Receive,W05
+Absences,Manual,Mon,Early,Dispatch,W10
+Absences,Manual,Mon,Early,Pick,W11
+Absences,Manual,Mon,Early,Pick,W12
+Absences,Manual,Mon,Early,Pick,W13
+Absences,Manual,Mon,Early,Receive,W05
+Absences,Manual,Mon,Early,Receive,W09
+Absences,Manual,Mon,Late,Dispatch,W04
+Absences,Manual,Mon,Late,Dispatch,W08
+Absences,Manual,Mon,Late,Pick,W07
+Absences,Manual,Mon,Late,Pick,W14
+Absences,Manual,Mon,Late,Pick,W15
+Absences,Manual,Mon,Late,Receive,W03
+Absences,Manual,Tue,Early,Dispatch,W10
+Absences,Manual,Tue,Early,Pick,W02
+Absences,Manual,Tue,Early,Pick,W11
+Absences,Manual,Tue,Early,Pick,W12
+Absences,Manual,Tue,Early,Receive,W01
+Absences,Manual,Tue,Early,Receive,W06
+Absences,Manual,Tue,Late,Dispatch,W07
+Absences,Manual,Tue,Late,Dispatch,W08
+Absences,Manual,Tue,Late,Pick,W13
+Absences,Manual,Tue,Late,Pick,W14
+Absences,Manual,Tue,Late,Receive,W09
+Absences,Manual,Wed,Early,Dispatch,W03
+Absences,Manual,Wed,Early,Pick,W02
+Absences,Manual,Wed,Early,Pick,W11
+Absences,Manual,Wed,Early,Pick,W15
+Absences,Manual,Wed,Early,Receive,W05
+Absences,Manual,Wed,Early,Receive,W06
+Absences,Manual,Wed,Late,Dispatch,Agency
+Absences,Manual,Wed,Late,Dispatch,W07
+Absences,Manual,Wed,Late,Pick,W12
+Absences,Manual,Wed,Late,Pick,W13
+Absences,Manual,Wed,Late,Pick,W14
+Absences,Manual,Wed,Late,Receive,W04
+Absences,Manual,Thu,Early,Dispatch,W03
+Absences,Manual,Thu,Early,Pick,W02
+Absences,Manual,Thu,Early,Pick,W06
+Absences,Manual,Thu,Early,Pick,W15
+Absences,Manual,Thu,Early,Receive,W05
+Absences,Manual,Thu,Early,Receive,W09
+Absences,Manual,Thu,Late,Dispatch,Agency
+Absences,Manual,Thu,Late,Dispatch,W07
+Absences,Manual,Thu,Late,Pick,W11
+Absences,Manual,Thu,Late,Pick,W12
+Absences,Manual,Thu,Late,Pick,W13
+Absences,Manual,Thu,Late,Receive,W04
+Absences,Manual,Fri,Early,Dispatch,W03
+Absences,Manual,Fri,Early,Pick,W06
+Absences,Manual,Fri,Early,Pick,W14
+Absences,Manual,Fri,Early,Pick,W15
+Absences,Manual,Fri,Early,Receive,W05
+Absences,Manual,Fri,Early,Receive,W09
+Absences,Manual,Fri,Late,Dispatch,Agency
+Absences,Manual,Fri,Late,Dispatch,W07
+Absences,Manual,Fri,Late,Pick,W02
+Absences,Manual,Fri,Late,Pick,W11
+Absences,Manual,Fri,Late,Pick,W13
+Absences,Manual,Fri,Late,Receive,W04
+Absences,Manual,Sat,Early,Dispatch,W10
+Absences,Manual,Sat,Early,Pick,W08
+Absences,Manual,Sat,Early,Pick,W12
+Absences,Manual,Sat,Early,Pick,W15
+Absences,Manual,Sat,Early,Receive,W01
+Absences,Manual,Sat,Late,Dispatch,W03
+Absences,Manual,Sat,Late,Pick,W05
+Absences,Manual,Sat,Late,Pick,W06
+Absences,Manual,Sat,Late,Receive,W09
+Absences,Manual,Sun,Early,Dispatch,W10
+Absences,Manual,Sun,Early,Pick,W08
+Absences,Manual,Sun,Early,Pick,W14
+Absences,Manual,Sun,Early,Receive,W01
+Absences,Manual,Sun,Late,Dispatch,W07
+Absences,Manual,Sun,Late,Pick,W11
+Absences,Manual,Sun,Late,Pick,W12
+Absences,Manual,Sun,Late,Receive,W04
+Absences,CP-SAT,Mon,Early,Dispatch,W10
+Absences,CP-SAT,Mon,Early,Pick,W11
+Absences,CP-SAT,Mon,Early,Pick,W12
+Absences,CP-SAT,Mon,Early,Pick,W15
+Absences,CP-SAT,Mon,Early,Receive,W04
+Absences,CP-SAT,Mon,Early,Receive,W05
+Absences,CP-SAT,Mon,Late,Dispatch,W07
+Absences,CP-SAT,Mon,Late,Dispatch,W08
+Absences,CP-SAT,Mon,Late,Pick,W01
+Absences,CP-SAT,Mon,Late,Pick,W02
+Absences,CP-SAT,Mon,Late,Pick,W14
+Absences,CP-SAT,Mon,Late,Receive,W09
+Absences,CP-SAT,Tue,Early,Dispatch,W10
+Absences,CP-SAT,Tue,Early,Pick,W12
+Absences,CP-SAT,Tue,Early,Pick,W13
+Absences,CP-SAT,Tue,Early,Pick,W15
+Absences,CP-SAT,Tue,Early,Receive,W05
+Absences,CP-SAT,Tue,Early,Receive,W06
+Absences,CP-SAT,Tue,Late,Dispatch,W01
+Absences,CP-SAT,Tue,Late,Dispatch,W03
+Absences,CP-SAT,Tue,Late,Pick,W08
+Absences,CP-SAT,Tue,Late,Pick,W14
+Absences,CP-SAT,Tue,Late,Receive,W09
+Absences,CP-SAT,Wed,Early,Dispatch,W07
+Absences,CP-SAT,Wed,Early,Pick,W06
+Absences,CP-SAT,Wed,Early,Pick,W11
+Absences,CP-SAT,Wed,Early,Pick,W15
+Absences,CP-SAT,Wed,Early,Receive,W04
+Absences,CP-SAT,Wed,Early,Receive,W05
+Absences,CP-SAT,Wed,Late,Dispatch,W02
+Absences,CP-SAT,Wed,Late,Dispatch,W03
+Absences,CP-SAT,Wed,Late,Pick,W12
+Absences,CP-SAT,Wed,Late,Pick,W13
+Absences,CP-SAT,Wed,Late,Pick,W14
+Absences,CP-SAT,Wed,Late,Receive,W09
+Absences,CP-SAT,Thu,Early,Dispatch,W07
+Absences,CP-SAT,Thu,Early,Pick,W06
+Absences,CP-SAT,Thu,Early,Pick,W11
+Absences,CP-SAT,Thu,Early,Pick,W15
+Absences,CP-SAT,Thu,Early,Receive,W04
+Absences,CP-SAT,Thu,Early,Receive,W05
+Absences,CP-SAT,Thu,Late,Dispatch,W02
+Absences,CP-SAT,Thu,Late,Dispatch,W03
+Absences,CP-SAT,Thu,Late,Pick,W12
+Absences,CP-SAT,Thu,Late,Pick,W13
+Absences,CP-SAT,Thu,Late,Pick,W14
+Absences,CP-SAT,Thu,Late,Receive,W09
+Absences,CP-SAT,Fri,Early,Dispatch,Agency
+Absences,CP-SAT,Fri,Early,Pick,W07
+Absences,CP-SAT,Fri,Early,Pick,W11
+Absences,CP-SAT,Fri,Early,Pick,W15
+Absences,CP-SAT,Fri,Early,Receive,W05
+Absences,CP-SAT,Fri,Early,Receive,W06
+Absences,CP-SAT,Fri,Late,Dispatch,W03
+Absences,CP-SAT,Fri,Late,Dispatch,W04
+Absences,CP-SAT,Fri,Late,Pick,W02
+Absences,CP-SAT,Fri,Late,Pick,W13
+Absences,CP-SAT,Fri,Late,Pick,W14
+Absences,CP-SAT,Fri,Late,Receive,W09
+Absences,CP-SAT,Sat,Early,Dispatch,W10
+Absences,CP-SAT,Sat,Early,Pick,W08
+Absences,CP-SAT,Sat,Early,Pick,W11
+Absences,CP-SAT,Sat,Early,Pick,W12
+Absences,CP-SAT,Sat,Early,Receive,W01
+Absences,CP-SAT,Sat,Late,Dispatch,W02
+Absences,CP-SAT,Sat,Late,Pick,W13
+Absences,CP-SAT,Sat,Late,Pick,W15
+Absences,CP-SAT,Sat,Late,Receive,W04
+Absences,CP-SAT,Sun,Early,Dispatch,W10
+Absences,CP-SAT,Sun,Early,Pick,W12
+Absences,CP-SAT,Sun,Early,Pick,W14
+Absences,CP-SAT,Sun,Early,Receive,W03
+Absences,CP-SAT,Sun,Late,Dispatch,W01
+Absences,CP-SAT,Sun,Late,Pick,W07
+Absences,CP-SAT,Sun,Late,Pick,W08
+Absences,CP-SAT,Sun,Late,Receive,W06
+Surge + absences,Manual,Mon,Early,Dispatch,W10
+Surge + absences,Manual,Mon,Early,Pick,W11
+Surge + absences,Manual,Mon,Early,Pick,W12
+Surge + absences,Manual,Mon,Early,Pick,W13
+Surge + absences,Manual,Mon,Early,Receive,W05
+Surge + absences,Manual,Mon,Early,Receive,W09
+Surge + absences,Manual,Mon,Late,Dispatch,W04
+Surge + absences,Manual,Mon,Late,Dispatch,W08
+Surge + absences,Manual,Mon,Late,Pick,W07
+Surge + absences,Manual,Mon,Late,Pick,W14
+Surge + absences,Manual,Mon,Late,Pick,W15
+Surge + absences,Manual,Mon,Late,Receive,W03
+Surge + absences,Manual,Tue,Early,Dispatch,W10
+Surge + absences,Manual,Tue,Early,Pick,W02
+Surge + absences,Manual,Tue,Early,Pick,W11
+Surge + absences,Manual,Tue,Early,Pick,W12
+Surge + absences,Manual,Tue,Early,Receive,W01
+Surge + absences,Manual,Tue,Early,Receive,W06
+Surge + absences,Manual,Tue,Late,Dispatch,W07
+Surge + absences,Manual,Tue,Late,Dispatch,W08
+Surge + absences,Manual,Tue,Late,Pick,W13
+Surge + absences,Manual,Tue,Late,Pick,W14
+Surge + absences,Manual,Tue,Late,Receive,W09
+Surge + absences,Manual,Wed,Early,Dispatch,W03
+Surge + absences,Manual,Wed,Early,Pick,W02
+Surge + absences,Manual,Wed,Early,Pick,W11
+Surge + absences,Manual,Wed,Early,Pick,W12
+Surge + absences,Manual,Wed,Early,Pick,W15
+Surge + absences,Manual,Wed,Early,Receive,W05
+Surge + absences,Manual,Wed,Early,Receive,W06
+Surge + absences,Manual,Wed,Late,Dispatch,Agency
+Surge + absences,Manual,Wed,Late,Dispatch,Agency
+Surge + absences,Manual,Wed,Late,Pick,Agency
+Surge + absences,Manual,Wed,Late,Pick,W07
+Surge + absences,Manual,Wed,Late,Pick,W13
+Surge + absences,Manual,Wed,Late,Pick,W14
+Surge + absences,Manual,Wed,Late,Receive,W04
+Surge + absences,Manual,Thu,Early,Dispatch,W03
+Surge + absences,Manual,Thu,Early,Pick,W02
+Surge + absences,Manual,Thu,Early,Pick,W06
+Surge + absences,Manual,Thu,Early,Pick,W11
+Surge + absences,Manual,Thu,Early,Pick,W15
+Surge + absences,Manual,Thu,Early,Receive,W05
+Surge + absences,Manual,Thu,Early,Receive,W09
+Surge + absences,Manual,Thu,Late,Dispatch,Agency
+Surge + absences,Manual,Thu,Late,Dispatch,Agency
+Surge + absences,Manual,Thu,Late,Pick,W07
+Surge + absences,Manual,Thu,Late,Pick,W12
+Surge + absences,Manual,Thu,Late,Pick,W13
+Surge + absences,Manual,Thu,Late,Pick,W14
+Surge + absences,Manual,Thu,Late,Receive,W04
+Surge + absences,Manual,Fri,Early,Dispatch,W03
+Surge + absences,Manual,Fri,Early,Pick,W02
+Surge + absences,Manual,Fri,Early,Pick,W06
+Surge + absences,Manual,Fri,Early,Pick,W11
+Surge + absences,Manual,Fri,Early,Pick,W15
+Surge + absences,Manual,Fri,Early,Receive,W05
+Surge + absences,Manual,Fri,Early,Receive,W09
+Surge + absences,Manual,Fri,Late,Dispatch,Agency
+Surge + absences,Manual,Fri,Late,Dispatch,Agency
+Surge + absences,Manual,Fri,Late,Pick,Agency
+Surge + absences,Manual,Fri,Late,Pick,W07
+Surge + absences,Manual,Fri,Late,Pick,W13
+Surge + absences,Manual,Fri,Late,Pick,W14
+Surge + absences,Manual,Fri,Late,Receive,W04
+Surge + absences,Manual,Sat,Early,Dispatch,W10
+Surge + absences,Manual,Sat,Early,Pick,W08
+Surge + absences,Manual,Sat,Early,Pick,W12
+Surge + absences,Manual,Sat,Early,Pick,W15
+Surge + absences,Manual,Sat,Early,Receive,W01
+Surge + absences,Manual,Sat,Late,Dispatch,W03
+Surge + absences,Manual,Sat,Late,Pick,W05
+Surge + absences,Manual,Sat,Late,Pick,W06
+Surge + absences,Manual,Sat,Late,Receive,W09
+Surge + absences,Manual,Sun,Early,Dispatch,W10
+Surge + absences,Manual,Sun,Early,Pick,W08
+Surge + absences,Manual,Sun,Early,Pick,W11
+Surge + absences,Manual,Sun,Early,Receive,W01
+Surge + absences,Manual,Sun,Late,Dispatch,W07
+Surge + absences,Manual,Sun,Late,Pick,W12
+Surge + absences,Manual,Sun,Late,Pick,W13
+Surge + absences,Manual,Sun,Late,Receive,W04
+Surge + absences,CP-SAT,Mon,Early,Dispatch,W01
+Surge + absences,CP-SAT,Mon,Early,Pick,W08
+Surge + absences,CP-SAT,Mon,Early,Pick,W13
+Surge + absences,CP-SAT,Mon,Early,Pick,W14
+Surge + absences,CP-SAT,Mon,Early,Receive,W02
+Surge + absences,CP-SAT,Mon,Early,Receive,W03
+Surge + absences,CP-SAT,Mon,Late,Dispatch,W04
+Surge + absences,CP-SAT,Mon,Late,Dispatch,W10
+Surge + absences,CP-SAT,Mon,Late,Pick,W07
+Surge + absences,CP-SAT,Mon,Late,Pick,W11
+Surge + absences,CP-SAT,Mon,Late,Pick,W12
+Surge + absences,CP-SAT,Mon,Late,Receive,W09
+Surge + absences,CP-SAT,Tue,Early,Dispatch,W08
+Surge + absences,CP-SAT,Tue,Early,Pick,W01
+Surge + absences,CP-SAT,Tue,Early,Pick,W13
+Surge + absences,CP-SAT,Tue,Early,Pick,W14
+Surge + absences,CP-SAT,Tue,Early,Receive,W02
+Surge + absences,CP-SAT,Tue,Early,Receive,W05
+Surge + absences,CP-SAT,Tue,Late,Dispatch,W04
+Surge + absences,CP-SAT,Tue,Late,Dispatch,W10
+Surge + absences,CP-SAT,Tue,Late,Pick,W12
+Surge + absences,CP-SAT,Tue,Late,Pick,W15
+Surge + absences,CP-SAT,Tue,Late,Receive,W03
+Surge + absences,CP-SAT,Wed,Early,Dispatch,W07
+Surge + absences,CP-SAT,Wed,Early,Pick,W05
+Surge + absences,CP-SAT,Wed,Early,Pick,W06
+Surge + absences,CP-SAT,Wed,Early,Pick,W13
+Surge + absences,CP-SAT,Wed,Early,Pick,W14
+Surge + absences,CP-SAT,Wed,Early,Receive,W02
+Surge + absences,CP-SAT,Wed,Early,Receive,W09
+Surge + absences,CP-SAT,Wed,Late,Dispatch,W03
+Surge + absences,CP-SAT,Wed,Late,Dispatch,W04
+Surge + absences,CP-SAT,Wed,Late,Pick,Agency
+Surge + absences,CP-SAT,Wed,Late,Pick,W11
+Surge + absences,CP-SAT,Wed,Late,Pick,W12
+Surge + absences,CP-SAT,Wed,Late,Pick,W15
+Surge + absences,CP-SAT,Wed,Late,Receive,Agency
+Surge + absences,CP-SAT,Thu,Early,Dispatch,W02
+Surge + absences,CP-SAT,Thu,Early,Pick,W05
+Surge + absences,CP-SAT,Thu,Early,Pick,W07
+Surge + absences,CP-SAT,Thu,Early,Pick,W13
+Surge + absences,CP-SAT,Thu,Early,Pick,W14
+Surge + absences,CP-SAT,Thu,Early,Receive,Agency
+Surge + absences,CP-SAT,Thu,Early,Receive,W06
+Surge + absences,CP-SAT,Thu,Late,Dispatch,W03
+Surge + absences,CP-SAT,Thu,Late,Dispatch,W04
+Surge + absences,CP-SAT,Thu,Late,Pick,Agency
+Surge + absences,CP-SAT,Thu,Late,Pick,W11
+Surge + absences,CP-SAT,Thu,Late,Pick,W12
+Surge + absences,CP-SAT,Thu,Late,Pick,W15
+Surge + absences,CP-SAT,Thu,Late,Receive,W09
+Surge + absences,CP-SAT,Fri,Early,Dispatch,W07
+Surge + absences,CP-SAT,Fri,Early,Pick,W02
+Surge + absences,CP-SAT,Fri,Early,Pick,W05
+Surge + absences,CP-SAT,Fri,Early,Pick,W13
+Surge + absences,CP-SAT,Fri,Early,Pick,W14
+Surge + absences,CP-SAT,Fri,Early,Receive,Agency
+Surge + absences,CP-SAT,Fri,Early,Receive,W06
+Surge + absences,CP-SAT,Fri,Late,Dispatch,W03
+Surge + absences,CP-SAT,Fri,Late,Dispatch,W04
+Surge + absences,CP-SAT,Fri,Late,Pick,Agency
+Surge + absences,CP-SAT,Fri,Late,Pick,Agency
+Surge + absences,CP-SAT,Fri,Late,Pick,W11
+Surge + absences,CP-SAT,Fri,Late,Pick,W15
+Surge + absences,CP-SAT,Fri,Late,Receive,W09
+Surge + absences,CP-SAT,Sat,Early,Dispatch,W10
+Surge + absences,CP-SAT,Sat,Early,Pick,W05
+Surge + absences,CP-SAT,Sat,Early,Pick,W08
+Surge + absences,CP-SAT,Sat,Early,Pick,W12
+Surge + absences,CP-SAT,Sat,Early,Receive,W01
+Surge + absences,CP-SAT,Sat,Late,Dispatch,W07
+Surge + absences,CP-SAT,Sat,Late,Pick,W13
+Surge + absences,CP-SAT,Sat,Late,Pick,W15
+Surge + absences,CP-SAT,Sat,Late,Receive,W06
+Surge + absences,CP-SAT,Sun,Early,Dispatch,W01
+Surge + absences,CP-SAT,Sun,Early,Pick,W08
+Surge + absences,CP-SAT,Sun,Early,Pick,W14
+Surge + absences,CP-SAT,Sun,Early,Receive,W09
+Surge + absences,CP-SAT,Sun,Late,Dispatch,W10
+Surge + absences,CP-SAT,Sun,Late,Pick,W11
+Surge + absences,CP-SAT,Sun,Late,Pick,W12
+Surge + absences,CP-SAT,Sun,Late,Receive,W06

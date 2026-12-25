@@ -1,0 +1,66 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "2845dc03967d556d8cd6",
+  "position": {
+    "x": 22,
+    "y": 104,
+    "width": 1276,
+    "height": 115,
+    "z": 156022,
+    "tabOrder": 156022
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Q1 contribution"
+                }
+              },
+              "queryRef": "Contribution.Q1 contribution",
+              "nativeQueryRef": "Q1 contribution"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Q2 contribution"
+                }
+              },
+              "queryRef": "Contribution.Q2 contribution",
+              "nativeQueryRef": "Q2 contribution"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Net impact"
+                }
+              },
+              "queryRef": "Contribution.Net impact",
+              "nativeQueryRef": "Net impact"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

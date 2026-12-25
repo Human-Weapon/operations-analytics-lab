@@ -1,0 +1,127 @@
+case,day,shift,role,required
+Regular,Mon,Early,Receive,2
+Regular,Mon,Early,Pick,3
+Regular,Mon,Early,Dispatch,1
+Regular,Mon,Late,Receive,1
+Regular,Mon,Late,Pick,3
+Regular,Mon,Late,Dispatch,2
+Regular,Tue,Early,Receive,2
+Regular,Tue,Early,Pick,3
+Regular,Tue,Early,Dispatch,1
+Regular,Tue,Late,Receive,1
+Regular,Tue,Late,Pick,2
+Regular,Tue,Late,Dispatch,2
+Regular,Wed,Early,Receive,2
+Regular,Wed,Early,Pick,3
+Regular,Wed,Early,Dispatch,1
+Regular,Wed,Late,Receive,1
+Regular,Wed,Late,Pick,3
+Regular,Wed,Late,Dispatch,2
+Regular,Thu,Early,Receive,2
+Regular,Thu,Early,Pick,3
+Regular,Thu,Early,Dispatch,1
+Regular,Thu,Late,Receive,1
+Regular,Thu,Late,Pick,3
+Regular,Thu,Late,Dispatch,2
+Regular,Fri,Early,Receive,2
+Regular,Fri,Early,Pick,3
+Regular,Fri,Early,Dispatch,1
+Regular,Fri,Late,Receive,1
+Regular,Fri,Late,Pick,3
+Regular,Fri,Late,Dispatch,2
+Regular,Sat,Early,Receive,1
+Regular,Sat,Early,Pick,3
+Regular,Sat,Early,Dispatch,1
+Regular,Sat,Late,Receive,1
+Regular,Sat,Late,Pick,2
+Regular,Sat,Late,Dispatch,1
+Regular,Sun,Early,Receive,1
+Regular,Sun,Early,Pick,2
+Regular,Sun,Early,Dispatch,1
+Regular,Sun,Late,Receive,1
+Regular,Sun,Late,Pick,2
+Regular,Sun,Late,Dispatch,1
+Absences,Mon,Early,Receive,2
+Absences,Mon,Early,Pick,3
+Absences,Mon,Early,Dispatch,1
+Absences,Mon,Late,Receive,1
+Absences,Mon,Late,Pick,3
+Absences,Mon,Late,Dispatch,2
+Absences,Tue,Early,Receive,2
+Absences,Tue,Early,Pick,3
+Absences,Tue,Early,Dispatch,1
+Absences,Tue,Late,Receive,1
+Absences,Tue,Late,Pick,2
+Absences,Tue,Late,Dispatch,2
+Absences,Wed,Early,Receive,2
+Absences,Wed,Early,Pick,3
+Absences,Wed,Early,Dispatch,1
+Absences,Wed,Late,Receive,1
+Absences,Wed,Late,Pick,3
+Absences,Wed,Late,Dispatch,2
+Absences,Thu,Early,Receive,2
+Absences,Thu,Early,Pick,3
+Absences,Thu,Early,Dispatch,1
+Absences,Thu,Late,Receive,1
+Absences,Thu,Late,Pick,3
+Absences,Thu,Late,Dispatch,2
+Absences,Fri,Early,Receive,2
+Absences,Fri,Early,Pick,3
+Absences,Fri,Early,Dispatch,1
+Absences,Fri,Late,Receive,1
+Absences,Fri,Late,Pick,3
+Absences,Fri,Late,Dispatch,2
+Absences,Sat,Early,Receive,1
+Absences,Sat,Early,Pick,3
+Absences,Sat,Early,Dispatch,1
+Absences,Sat,Late,Receive,1
+Absences,Sat,Late,Pick,2
+Absences,Sat,Late,Dispatch,1
+Absences,Sun,Early,Receive,1
+Absences,Sun,Early,Pick,2
+Absences,Sun,Early,Dispatch,1
+Absences,Sun,Late,Receive,1
+Absences,Sun,Late,Pick,2
+Absences,Sun,Late,Dispatch,1
+Surge + absences,Mon,Early,Receive,2
+Surge + absences,Mon,Early,Pick,3
+Surge + absences,Mon,Early,Dispatch,1
+Surge + absences,Mon,Late,Receive,1
+Surge + absences,Mon,Late,Pick,3
+Surge + absences,Mon,Late,Dispatch,2
+Surge + absences,Tue,Early,Receive,2
+Surge + absences,Tue,Early,Pick,3
+Surge + absences,Tue,Early,Dispatch,1
+Surge + absences,Tue,Late,Receive,1
+Surge + absences,Tue,Late,Pick,2
+Surge + absences,Tue,Late,Dispatch,2
+Surge + absences,Wed,Early,Receive,2
+Surge + absences,Wed,Early,Pick,4
+Surge + absences,Wed,Early,Dispatch,1
+Surge + absences,Wed,Late,Receive,1
+Surge + absences,Wed,Late,Pick,4
+Surge + absences,Wed,Late,Dispatch,2
+Surge + absences,Thu,Early,Receive,2
+Surge + absences,Thu,Early,Pick,4
+Surge + absences,Thu,Early,Dispatch,1
+Surge + absences,Thu,Late,Receive,1
+Surge + absences,Thu,Late,Pick,4
+Surge + absences,Thu,Late,Dispatch,2
+Surge + absences,Fri,Early,Receive,2
+Surge + absences,Fri,Early,Pick,4
+Surge + absences,Fri,Early,Dispatch,1
+Surge + absences,Fri,Late,Receive,1
+Surge + absences,Fri,Late,Pick,4
+Surge + absences,Fri,Late,Dispatch,2
+Surge + absences,Sat,Early,Receive,1
+Surge + absences,Sat,Early,Pick,3
+Surge + absences,Sat,Early,Dispatch,1
+Surge + absences,Sat,Late,Receive,1
+Surge + absences,Sat,Late,Pick,2
+Surge + absences,Sat,Late,Dispatch,1
+Surge + absences,Sun,Early,Receive,1
+Surge + absences,Sun,Early,Pick,2
+Surge + absences,Sun,Early,Dispatch,1
+Surge + absences,Sun,Late,Receive,1
+Surge + absences,Sun,Late,Pick,2
+Surge + absences,Sun,Late,Dispatch,1

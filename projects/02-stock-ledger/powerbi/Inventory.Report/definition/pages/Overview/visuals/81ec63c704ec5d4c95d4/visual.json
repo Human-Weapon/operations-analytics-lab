@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "81ec63c704ec5d4c95d4",
+  "position": {
+    "x": 668,
+    "y": 238,
+    "width": 628,
+    "height": 280,
+    "z": 357668,
+    "tabOrder": 357668
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "Inventory.action",
+              "nativeQueryRef": "action"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Positions"
+                }
+              },
+              "queryRef": "Inventory.Positions",
+              "nativeQueryRef": "Positions"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Posting and count disposition'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

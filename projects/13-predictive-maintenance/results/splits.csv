@@ -1,0 +1,4 @@
+split,first_score,last_score,pumps,scores,positive_scores,failures
+train,2024-01-06T00:00:00Z,2024-05-16T00:00:00Z,48,6336,334,167
+validation,2024-05-25T00:00:00Z,2024-10-03T00:00:00Z,20,2640,136,68
+test,2024-10-12T00:00:00Z,2025-02-20T00:00:00Z,32,4224,208,104

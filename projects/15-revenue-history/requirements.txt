@@ -1,0 +1,2 @@
+matplotlib>=3.9,<4
+duckdb>=1.4.3,<2

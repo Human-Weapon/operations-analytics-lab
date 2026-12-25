@@ -1,0 +1,241 @@
+sku,site,family,first_book,final_book,available,hold,counted,late_entries,initial_gap,residual,cost_cents,exposure_cents,action
+S025,East,Packing,75,75,7,68,80,0,5,5,8346,41730,Recount
+S045,Central,Packing,153,163,144,19,168,1,15,5,7352,36760,Recount
+S069,West,Packing,19,19,15,4,24,0,5,5,6572,32860,Recount
+S040,East,Bearings,47,47,15,32,44,0,-3,-3,8308,24924,Recount
+S023,Central,Seals,113,113,100,13,110,0,-3,-3,7010,21030,Recount
+S020,West,Bearings,79,79,0,79,76,0,-3,-3,6872,20616,Recount
+S051,Central,Seals,158,159,143,16,164,1,6,5,3248,16240,Recount
+S024,Central,Bearings,128,119,57,62,121,1,-7,2,7296,14592,Recount
+S018,East,Motors,148,148,132,16,150,0,2,2,6794,13588,Recount
+S077,Central,Packing,125,125,111,14,127,0,2,2,6408,12816,Recount
+S006,West,Motors,67,67,7,60,69,0,2,2,6115,12230,Recount
+S055,East,Seals,70,70,58,12,75,0,5,5,2402,12010,Recount
+S060,East,Bearings,90,99,76,23,101,1,11,2,5681,11362,Recount
+S063,East,Seals,197,192,150,42,191,1,-6,-1,8485,8485,Recount
+S025,West,Packing,98,106,68,38,105,3,7,-1,8346,8346,Recount
+S003,East,Seals,29,34,0,34,36,1,7,2,4054,8108,Recount
+S004,East,Bearings,50,50,2,48,49,0,-1,-1,8010,8010,Recount
+S069,East,Packing,170,170,149,21,169,2,-1,-1,6572,6572,Recount
+S034,East,Motors,108,123,120,3,122,2,14,-1,6245,6245,Recount
+S006,East,Motors,134,134,113,21,133,0,-1,-1,6115,6115,Recount
+S026,Central,Motors,188,194,166,28,196,1,8,2,1966,3932,Recount
+S028,Central,Bearings,55,45,24,21,47,3,-8,2,1675,3350,Recount
+S001,Central,Packing,66,66,9,57,66,0,0,0,3511,0,Clear
+S001,East,Packing,52,58,43,15,58,1,6,0,3511,0,Posting lag
+S001,West,Packing,151,145,141,4,145,1,-6,0,3511,0,Posting lag
+S002,Central,Motors,89,89,68,21,89,0,0,0,8056,0,Clear
+S002,East,Motors,230,230,182,48,230,0,0,0,8056,0,Clear
+S002,West,Motors,104,105,71,34,105,1,1,0,8056,0,Posting lag
+S003,Central,Seals,120,125,103,22,125,1,5,0,4054,0,Posting lag
+S003,West,Seals,131,126,97,29,126,1,-5,0,4054,0,Posting lag
+S004,Central,Bearings,13,13,0,13,13,0,0,0,8010,0,Clear
+S004,West,Bearings,43,43,28,15,43,0,0,0,8010,0,Clear
+S005,Central,Packing,106,104,55,49,104,1,-2,0,1528,0,Posting lag
+S005,East,Packing,102,102,59,43,102,0,0,0,1528,0,Clear
+S005,West,Packing,138,118,109,9,118,2,-20,0,1528,0,Posting lag
+S006,Central,Motors,60,51,0,51,51,1,-9,0,6115,0,Posting lag
+S007,Central,Seals,124,124,86,38,124,0,0,0,7632,0,Clear
+S007,East,Seals,140,140,132,8,140,0,0,0,7632,0,Clear
+S007,West,Seals,138,133,101,32,133,1,-5,0,7632,0,Posting lag
+S008,Central,Bearings,148,148,54,94,148,0,0,0,5172,0,Clear
+S008,East,Bearings,141,145,89,56,145,1,4,0,5172,0,Posting lag
+S008,West,Bearings,83,83,37,46,83,0,0,0,5172,0,Clear
+S009,Central,Packing,26,26,3,23,26,0,0,0,1158,0,Clear
+S009,East,Packing,144,142,112,30,142,1,-2,0,1158,0,Posting lag
+S009,West,Packing,129,129,108,21,129,0,0,0,1158,0,Clear
+S010,Central,Motors,116,111,77,34,111,1,-5,0,749,0,Posting lag
+S010,East,Motors,69,74,41,33,74,1,5,0,749,0,Posting lag
+S010,West,Motors,84,84,59,25,84,0,0,0,749,0,Clear
+S011,Central,Seals,155,157,145,12,157,1,2,0,3135,0,Posting lag
+S011,East,Seals,119,119,87,32,119,0,0,0,3135,0,Clear
+S011,West,Seals,71,71,6,65,71,0,0,0,3135,0,Clear
+S012,Central,Bearings,58,58,19,39,58,0,0,0,201,0,Clear
+S012,East,Bearings,48,41,0,41,41,1,-7,0,201,0,Posting lag
+S012,West,Bearings,40,40,15,25,40,2,0,0,201,0,Clear
+S013,Central,Packing,65,65,38,27,65,2,0,0,6939,0,Clear
+S013,East,Packing,41,44,39,5,44,1,3,0,6939,0,Posting lag
+S013,West,Packing,86,85,49,36,85,2,-1,0,6939,0,Posting lag
+S014,Central,Motors,102,101,53,48,101,1,-1,0,827,0,Posting lag
+S014,East,Motors,103,103,58,45,103,0,0,0,827,0,Clear
+S014,West,Motors,91,87,50,37,87,1,-4,0,827,0,Posting lag
+S015,Central,Seals,65,65,44,21,65,0,0,0,5474,0,Clear
+S015,East,Seals,183,179,131,48,179,1,-4,0,5474,0,Posting lag
+S015,West,Seals,71,57,57,0,57,2,-14,0,5474,0,Posting lag
+S016,Central,Bearings,101,101,55,46,101,0,0,0,5156,0,Clear
+S016,East,Bearings,181,181,145,36,181,0,0,0,5156,0,Clear
+S016,West,Bearings,156,156,104,52,156,0,0,0,5156,0,Clear
+S017,Central,Packing,103,103,84,19,103,0,0,0,3263,0,Clear
+S017,East,Packing,68,68,43,25,68,0,0,0,3263,0,Clear
+S017,West,Packing,14,10,0,10,10,1,-4,0,3263,0,Posting lag
+S018,Central,Motors,78,77,58,19,77,1,-1,0,6794,0,Posting lag
+S018,West,Motors,52,46,14,32,46,3,-6,0,6794,0,Posting lag
+S019,Central,Seals,50,51,0,51,51,2,1,0,998,0,Posting lag
+S019,East,Seals,93,93,50,43,93,0,0,0,998,0,Clear
+S019,West,Seals,30,30,18,12,30,0,0,0,998,0,Clear
+S020,Central,Bearings,163,168,146,22,168,2,5,0,6872,0,Posting lag
+S020,East,Bearings,115,112,84,28,112,1,-3,0,6872,0,Posting lag
+S021,Central,Packing,112,112,90,22,112,0,0,0,3416,0,Clear
+S021,East,Packing,82,82,19,63,82,0,0,0,3416,0,Clear
+S021,West,Packing,130,123,115,8,123,2,-7,0,3416,0,Posting lag
+S022,Central,Motors,127,124,124,0,124,3,-3,0,2058,0,Posting lag
+S022,East,Motors,159,159,149,10,159,0,0,0,2058,0,Clear
+S022,West,Motors,13,13,0,13,13,0,0,0,2058,0,Clear
+S023,East,Seals,33,35,0,35,35,1,2,0,7010,0,Posting lag
+S023,West,Seals,105,110,78,32,110,1,5,0,7010,0,Posting lag
+S024,East,Bearings,124,134,113,21,134,1,10,0,7296,0,Posting lag
+S024,West,Bearings,110,110,85,25,110,0,0,0,7296,0,Clear
+S025,Central,Packing,160,162,122,40,162,2,2,0,8346,0,Posting lag
+S026,East,Motors,181,181,161,20,181,0,0,0,1966,0,Clear
+S026,West,Motors,30,30,3,27,30,0,0,0,1966,0,Clear
+S027,Central,Seals,184,184,161,23,184,0,0,0,7448,0,Clear
+S027,East,Seals,31,31,0,31,31,0,0,0,7448,0,Clear
+S027,West,Seals,63,63,0,63,63,0,0,0,7448,0,Clear
+S028,East,Bearings,164,164,136,28,164,0,0,0,1675,0,Clear
+S028,West,Bearings,67,67,5,62,67,0,0,0,1675,0,Clear
+S029,Central,Packing,91,91,58,33,91,0,0,0,7330,0,Clear
+S029,East,Packing,69,69,46,23,69,2,0,0,7330,0,Clear
+S029,West,Packing,105,105,31,74,105,0,0,0,7330,0,Clear
+S030,Central,Motors,80,82,71,11,82,1,2,0,5447,0,Posting lag
+S030,East,Motors,139,132,104,28,132,1,-7,0,5447,0,Posting lag
+S030,West,Motors,109,109,104,5,109,0,0,0,5447,0,Clear
+S031,Central,Seals,86,84,23,61,84,1,-2,0,2966,0,Posting lag
+S031,East,Seals,108,108,94,14,108,0,0,0,2966,0,Clear
+S031,West,Seals,65,64,20,44,64,2,-1,0,2966,0,Posting lag
+S032,Central,Bearings,81,81,52,29,81,0,0,0,2636,0,Clear
+S032,East,Bearings,66,66,56,10,66,0,0,0,2636,0,Clear
+S032,West,Bearings,129,125,104,21,125,1,-4,0,2636,0,Posting lag
+S033,Central,Packing,140,140,112,28,140,2,0,0,5943,0,Clear
+S033,East,Packing,49,49,20,29,49,0,0,0,5943,0,Clear
+S033,West,Packing,55,55,53,2,55,0,0,0,5943,0,Clear
+S034,Central,Motors,136,126,56,70,126,1,-10,0,6245,0,Posting lag
+S034,West,Motors,85,94,72,22,94,1,9,0,6245,0,Posting lag
+S035,Central,Seals,60,60,50,10,60,0,0,0,6201,0,Clear
+S035,East,Seals,69,69,54,15,69,2,0,0,6201,0,Clear
+S035,West,Seals,70,70,60,10,70,0,0,0,6201,0,Clear
+S036,Central,Bearings,109,98,82,16,98,3,-11,0,956,0,Posting lag
+S036,East,Bearings,160,178,118,60,178,3,18,0,956,0,Posting lag
+S036,West,Bearings,31,31,0,31,31,0,0,0,956,0,Clear
+S037,Central,Packing,64,64,14,50,64,2,0,0,8188,0,Clear
+S037,East,Packing,48,46,32,14,46,1,-2,0,8188,0,Posting lag
+S037,West,Packing,70,70,46,24,70,0,0,0,8188,0,Clear
+S038,Central,Motors,57,57,40,17,57,2,0,0,3423,0,Clear
+S038,East,Motors,37,37,15,22,37,0,0,0,3423,0,Clear
+S038,West,Motors,154,154,105,49,154,0,0,0,3423,0,Clear
+S039,Central,Seals,191,191,190,1,191,0,0,0,7160,0,Clear
+S039,East,Seals,54,54,5,49,54,0,0,0,7160,0,Clear
+S039,West,Seals,20,20,0,20,20,0,0,0,7160,0,Clear
+S040,Central,Bearings,124,120,88,32,120,1,-4,0,8308,0,Posting lag
+S040,West,Bearings,38,38,22,16,38,0,0,0,8308,0,Clear
+S041,Central,Packing,103,103,57,46,103,0,0,0,1492,0,Clear
+S041,East,Packing,77,84,68,16,84,1,7,0,1492,0,Posting lag
+S041,West,Packing,119,119,66,53,119,0,0,0,1492,0,Clear
+S042,Central,Motors,131,124,116,8,124,1,-7,0,2503,0,Posting lag
+S042,East,Motors,74,74,36,38,74,0,0,0,2503,0,Clear
+S042,West,Motors,79,86,45,41,86,1,7,0,2503,0,Posting lag
+S043,Central,Seals,34,34,3,31,34,0,0,0,2152,0,Clear
+S043,East,Seals,29,25,8,17,25,2,-4,0,2152,0,Posting lag
+S043,West,Seals,58,58,8,50,58,4,0,0,2152,0,Clear
+S044,Central,Bearings,104,104,84,20,104,0,0,0,3745,0,Clear
+S044,East,Bearings,121,127,76,51,127,4,6,0,3745,0,Posting lag
+S044,West,Bearings,101,101,70,31,101,0,0,0,3745,0,Clear
+S045,East,Packing,145,147,82,65,147,1,2,0,7352,0,Posting lag
+S045,West,Packing,96,86,45,41,86,1,-10,0,7352,0,Posting lag
+S046,Central,Motors,120,120,103,17,120,0,0,0,4121,0,Clear
+S046,East,Motors,196,196,159,37,196,0,0,0,4121,0,Clear
+S046,West,Motors,54,54,34,20,54,0,0,0,4121,0,Clear
+S047,Central,Seals,132,132,87,45,132,0,0,0,5024,0,Clear
+S047,East,Seals,38,38,15,23,38,0,0,0,5024,0,Clear
+S047,West,Seals,56,56,21,35,56,0,0,0,5024,0,Clear
+S048,Central,Bearings,104,100,60,40,100,2,-4,0,4796,0,Posting lag
+S048,East,Bearings,24,24,7,17,24,0,0,0,4796,0,Clear
+S048,West,Bearings,153,168,121,47,168,2,15,0,4796,0,Posting lag
+S049,Central,Packing,69,61,47,14,61,1,-8,0,279,0,Posting lag
+S049,East,Packing,161,160,152,8,160,2,-1,0,279,0,Posting lag
+S049,West,Packing,14,23,11,12,23,1,9,0,279,0,Posting lag
+S050,Central,Motors,94,97,82,15,97,1,3,0,7576,0,Posting lag
+S050,East,Motors,65,57,29,28,57,1,-8,0,7576,0,Posting lag
+S050,West,Motors,16,16,0,16,16,2,0,0,7576,0,Clear
+S051,East,Seals,39,33,7,26,33,1,-6,0,3248,0,Posting lag
+S051,West,Seals,118,118,81,37,118,0,0,0,3248,0,Clear
+S052,Central,Bearings,70,70,53,17,70,0,0,0,4078,0,Clear
+S052,East,Bearings,68,68,50,18,68,0,0,0,4078,0,Clear
+S052,West,Bearings,176,176,131,45,176,0,0,0,4078,0,Clear
+S053,Central,Packing,181,174,158,16,174,1,-7,0,7145,0,Posting lag
+S053,East,Packing,41,42,22,20,42,1,1,0,7145,0,Posting lag
+S053,West,Packing,67,67,8,59,67,0,0,0,7145,0,Clear
+S054,Central,Motors,155,165,145,20,165,1,10,0,4386,0,Posting lag
+S054,East,Motors,70,62,57,5,62,1,-8,0,4386,0,Posting lag
+S054,West,Motors,7,4,0,4,4,1,-3,0,4386,0,Posting lag
+S055,Central,Seals,74,74,52,22,74,2,0,0,2402,0,Clear
+S055,West,Seals,190,190,181,9,190,0,0,0,2402,0,Clear
+S056,Central,Bearings,45,45,19,26,45,0,0,0,5067,0,Clear
+S056,East,Bearings,89,91,50,41,91,1,2,0,5067,0,Posting lag
+S056,West,Bearings,177,177,157,20,177,0,0,0,5067,0,Clear
+S057,Central,Packing,176,176,144,32,176,0,0,0,847,0,Clear
+S057,East,Packing,150,150,131,19,150,0,0,0,847,0,Clear
+S057,West,Packing,70,70,54,16,70,0,0,0,847,0,Clear
+S058,Central,Motors,102,101,84,17,101,1,-1,0,7322,0,Posting lag
+S058,East,Motors,99,92,52,40,92,1,-7,0,7322,0,Posting lag
+S058,West,Motors,51,60,24,36,60,1,9,0,7322,0,Posting lag
+S059,Central,Seals,97,85,75,10,85,2,-12,0,5983,0,Posting lag
+S059,East,Seals,85,85,46,39,85,0,0,0,5983,0,Clear
+S059,West,Seals,234,234,199,35,234,0,0,0,5983,0,Clear
+S060,Central,Bearings,60,60,50,10,60,0,0,0,5681,0,Clear
+S060,West,Bearings,137,128,114,14,128,1,-9,0,5681,0,Posting lag
+S061,Central,Packing,198,205,163,42,205,1,7,0,2411,0,Posting lag
+S061,East,Packing,13,13,0,13,13,0,0,0,2411,0,Clear
+S061,West,Packing,26,23,22,1,23,3,-3,0,2411,0,Posting lag
+S062,Central,Motors,92,92,72,20,92,0,0,0,1943,0,Clear
+S062,East,Motors,107,107,73,34,107,2,0,0,1943,0,Clear
+S062,West,Motors,120,120,82,38,120,0,0,0,1943,0,Clear
+S063,Central,Seals,78,78,50,28,78,0,0,0,8485,0,Clear
+S063,West,Seals,34,34,13,21,34,0,0,0,8485,0,Clear
+S064,Central,Bearings,69,77,17,60,77,1,8,0,6700,0,Posting lag
+S064,East,Bearings,73,79,79,0,79,1,6,0,6700,0,Posting lag
+S064,West,Bearings,63,57,47,10,57,1,-6,0,6700,0,Posting lag
+S065,Central,Packing,59,59,11,48,59,0,0,0,415,0,Clear
+S065,East,Packing,103,106,99,7,106,3,3,0,415,0,Posting lag
+S065,West,Packing,107,107,95,12,107,0,0,0,415,0,Clear
+S066,Central,Motors,129,129,106,23,129,0,0,0,1743,0,Clear
+S066,East,Motors,116,110,95,15,110,1,-6,0,1743,0,Posting lag
+S066,West,Motors,58,58,4,54,58,0,0,0,1743,0,Clear
+S067,Central,Seals,118,118,83,35,118,0,0,0,5684,0,Clear
+S067,East,Seals,10,10,0,10,10,0,0,0,5684,0,Clear
+S067,West,Seals,61,61,57,4,61,0,0,0,5684,0,Clear
+S068,Central,Bearings,83,83,36,47,83,0,0,0,6569,0,Clear
+S068,East,Bearings,12,12,0,12,12,0,0,0,6569,0,Clear
+S068,West,Bearings,125,121,109,12,121,1,-4,0,6569,0,Posting lag
+S069,Central,Packing,121,125,96,29,125,4,4,0,6572,0,Posting lag
+S070,Central,Motors,38,38,6,32,38,0,0,0,1113,0,Clear
+S070,East,Motors,138,138,132,6,138,0,0,0,1113,0,Clear
+S070,West,Motors,59,65,39,26,65,1,6,0,1113,0,Posting lag
+S071,Central,Seals,132,132,74,58,132,4,0,0,1465,0,Clear
+S071,East,Seals,60,60,45,15,60,0,0,0,1465,0,Clear
+S071,West,Seals,124,124,83,41,124,0,0,0,1465,0,Clear
+S072,Central,Bearings,90,90,27,63,90,0,0,0,5439,0,Clear
+S072,East,Bearings,155,155,119,36,155,0,0,0,5439,0,Clear
+S072,West,Bearings,130,130,95,35,130,0,0,0,5439,0,Clear
+S073,Central,Packing,74,74,16,58,74,0,0,0,3024,0,Clear
+S073,East,Packing,32,38,27,11,38,1,6,0,3024,0,Posting lag
+S073,West,Packing,43,47,0,47,47,1,4,0,3024,0,Posting lag
+S074,Central,Motors,5,5,0,5,5,0,0,0,653,0,Clear
+S074,East,Motors,82,82,50,32,82,0,0,0,653,0,Clear
+S074,West,Motors,104,104,75,29,104,0,0,0,653,0,Clear
+S075,Central,Seals,118,118,97,21,118,0,0,0,8310,0,Clear
+S075,East,Seals,128,129,118,11,129,1,1,0,8310,0,Posting lag
+S075,West,Seals,98,98,89,9,98,0,0,0,8310,0,Clear
+S076,Central,Bearings,142,142,116,26,142,0,0,0,2644,0,Clear
+S076,East,Bearings,99,99,85,14,99,0,0,0,2644,0,Clear
+S076,West,Bearings,113,123,76,47,123,3,10,0,2644,0,Posting lag
+S077,East,Packing,93,93,60,33,93,0,0,0,6408,0,Clear
+S077,West,Packing,72,72,63,9,72,2,0,0,6408,0,Clear
+S078,Central,Motors,158,158,72,86,158,0,0,0,1658,0,Clear
+S078,East,Motors,110,106,87,19,106,1,-4,0,1658,0,Posting lag
+S078,West,Motors,48,48,36,12,48,0,0,0,1658,0,Clear
+S079,Central,Seals,76,72,44,28,72,1,-4,0,7756,0,Posting lag
+S079,East,Seals,136,121,99,22,121,2,-15,0,7756,0,Posting lag
+S079,West,Seals,159,159,145,14,159,0,0,0,7756,0,Clear
+S080,Central,Bearings,141,138,74,64,138,1,-3,0,4659,0,Posting lag
+S080,East,Bearings,115,118,77,41,118,1,3,0,4659,0,Posting lag
+S080,West,Bearings,84,84,40,44,84,0,0,0,4659,0,Clear

@@ -1,0 +1,16 @@
+staff_code,hourly_usd,roles
+W01,25,Receive|Pick|Dispatch
+W02,25,Receive|Pick|Dispatch
+W03,24,Receive|Dispatch
+W04,24,Receive|Dispatch
+W05,23,Receive|Pick
+W06,23,Receive|Pick
+W07,23,Pick|Dispatch
+W08,23,Pick|Dispatch
+W09,22,Receive
+W10,22,Dispatch
+W11,21,Pick
+W12,21,Pick
+W13,21,Pick
+W14,21,Pick
+W15,21,Pick

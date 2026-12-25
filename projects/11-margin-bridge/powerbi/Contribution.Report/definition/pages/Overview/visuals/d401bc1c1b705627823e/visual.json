@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "d401bc1c1b705627823e",
+  "position": {
+    "x": 22,
+    "y": 536,
+    "width": 1276,
+    "height": 298,
+    "z": 804022,
+    "tabOrder": 804022
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "family"
+                }
+              },
+              "queryRef": "Contribution.family",
+              "nativeQueryRef": "family"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "sku"
+                }
+              },
+              "queryRef": "Contribution.sku",
+              "nativeQueryRef": "sku"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Net impact"
+                }
+              },
+              "queryRef": "Contribution.Net impact",
+              "nativeQueryRef": "Net impact"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Volume effect"
+                }
+              },
+              "queryRef": "Contribution.Volume effect",
+              "nativeQueryRef": "Volume effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Mix effect"
+                }
+              },
+              "queryRef": "Contribution.Mix effect",
+              "nativeQueryRef": "Mix effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Price effect"
+                }
+              },
+              "queryRef": "Contribution.Price effect",
+              "nativeQueryRef": "Price effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Cost effect"
+                }
+              },
+              "queryRef": "Contribution.Cost effect",
+              "nativeQueryRef": "Cost effect"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contribution"
+                    }
+                  },
+                  "Property": "Return effect"
+                }
+              },
+              "queryRef": "Contribution.Return effect",
+              "nativeQueryRef": "Return effect"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select a bar to filter the detail'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

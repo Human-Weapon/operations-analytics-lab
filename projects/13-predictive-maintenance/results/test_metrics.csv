@@ -1,0 +1,3 @@
+policy,threshold,failures,warned,unmatched_visits,missed,visits,recall,precision,cost_usd
+vibration,2.76111626,104,58,375,46,433,0.5577,0.1339,1196850
+multisensor,0.08443255,104,74,157,30,231,0.7115,0.3203,652350

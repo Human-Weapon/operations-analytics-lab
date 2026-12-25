@@ -1,0 +1,74 @@
+{
+  "gates": {
+    "precision": true,
+    "reference_bias": true,
+    "stability": true,
+    "normal_screen": true
+  },
+  "shapiro_p": 0.3022273314281855,
+  "monitor_alarms": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "baseline": {
+    "cp": {
+      "estimate": 1.5438580176378316,
+      "interval_95": [
+        1.3858269377994406,
+        1.7514138653340436
+      ]
+    },
+    "cpk": {
+      "estimate": 1.2777533813022754,
+      "interval_95": [
+        1.1463357080283323,
+        1.4460538912509884
+      ]
+    },
+    "pp": {
+      "estimate": 1.5583258579745551,
+      "interval_95": [
+        1.4112353323988325,
+        1.7600395400999456
+      ]
+    },
+    "ppk": {
+      "estimate": 1.2897274953070559,
+      "interval_95": [
+        1.1709803461551211,
+        1.4435326758172677
+      ]
+    }
+  },
+  "monitor": null,
+  "seed": 651806,
+  "gage": {
+    "interaction_p": 8.061337751580681e-10,
+    "repeatability_variance": 5.138730000001775e-06,
+    "operator_variance": 1.7550885626145687e-06,
+    "interaction_variance": 5.292014400353469e-06,
+    "part_variance": 0.0016083501797796698,
+    "gage_variance": 1.2185832962969811e-05,
+    "pct_study": 8.671580638553827,
+    "pct_tolerance": 5.236231867161853,
+    "distinct_categories": 16
+  },
+  "correction_mm": 0.02391663,
+  "mean_limits_mm": [
+    49.97656193348581,
+    50.0344726825,
+    50.09238343151419
+  ],
+  "s_limits_mm": [
+    0.0,
+    0.04057365494494479,
+    0.08475827870253023
+  ]
+}

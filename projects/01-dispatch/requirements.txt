@@ -1,0 +1,4 @@
+numpy==2.1.3
+pandas==2.2.3
+simpy==4.1.1
+matplotlib==3.9.2

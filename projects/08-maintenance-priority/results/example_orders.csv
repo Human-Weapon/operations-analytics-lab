@@ -1,0 +1,723 @@
+policy,order,arrival_day,skill,hours,priority,outage,target_days,completion_day
+Oldest first,J0000,-12,Mechanical,5,Routine,False,10,0
+Oldest first,J0001,-12,Mechanical,5,Routine,False,10,0
+Oldest first,J0002,-12,Electrical,4,Routine,False,10,0
+Oldest first,J0003,-12,Electrical,2,Routine,False,10,0
+Oldest first,J0004,-11,Electrical,2,High,True,4,0
+Oldest first,J0005,-11,Electrical,2,Routine,False,10,0
+Oldest first,J0006,-11,Mechanical,6,Routine,False,10,0
+Oldest first,J0007,-11,Electrical,2,High,False,4,0
+Oldest first,J0008,-11,Mechanical,4,Critical,False,1,1
+Oldest first,J0009,-11,Mechanical,6,High,True,4,1
+Oldest first,J0010,-10,Electrical,4,Critical,True,1,1
+Oldest first,J0011,-10,Electrical,4,Routine,False,10,1
+Oldest first,J0012,-10,Mechanical,5,Routine,False,10,1
+Oldest first,J0013,-10,Mechanical,6,Routine,False,10,2
+Oldest first,J0014,-10,Electrical,3,High,True,4,1
+Oldest first,J0015,-9,Mechanical,4,Critical,True,1,2
+Oldest first,J0016,-9,Electrical,5,Routine,False,10,2
+Oldest first,J0017,-9,Electrical,3,Critical,True,1,1
+Oldest first,J0018,-8,Electrical,6,Routine,False,10,2
+Oldest first,J0019,-8,Electrical,6,Critical,True,1,3
+Oldest first,J0020,-8,Electrical,2,Routine,False,10,0
+Oldest first,J0021,-8,Mechanical,5,Critical,True,1,2
+Oldest first,J0022,-8,Mechanical,5,High,False,4,3
+Oldest first,J0023,-8,Mechanical,5,High,False,4,3
+Oldest first,J0024,-8,Mechanical,4,Routine,False,10,3
+Oldest first,J0025,-8,Electrical,3,Routine,False,10,2
+Oldest first,J0026,-8,Mechanical,5,Routine,True,10,4
+Oldest first,J0027,-7,Mechanical,4,Critical,True,1,3
+Oldest first,J0028,-7,Mechanical,6,Routine,False,10,4
+Oldest first,J0029,-7,Mechanical,6,Routine,False,10,4
+Oldest first,J0030,-7,Electrical,6,Routine,False,10,3
+Oldest first,J0031,-7,Mechanical,4,High,True,4,5
+Oldest first,J0032,-7,Mechanical,5,High,True,4,5
+Oldest first,J0033,-6,Mechanical,2,High,True,4,0
+Oldest first,J0034,-6,Mechanical,5,Routine,False,10,5
+Oldest first,J0035,-6,Electrical,6,High,True,4,4
+Oldest first,J0036,-6,Electrical,3,Routine,False,10,4
+Oldest first,J0037,-5,Electrical,3,Routine,False,10,4
+Oldest first,J0038,-5,Mechanical,4,High,False,4,5
+Oldest first,J0039,-5,Mechanical,6,Critical,True,1,6
+Oldest first,J0040,-5,Mechanical,5,Routine,False,10,6
+Oldest first,J0041,-5,Electrical,2,Routine,False,10,3
+Oldest first,J0042,-5,Electrical,5,Routine,False,10,5
+Oldest first,J0043,-4,Mechanical,3,Routine,False,10,1
+Oldest first,J0044,-4,Mechanical,4,Routine,False,10,6
+Oldest first,J0045,-4,Mechanical,6,Routine,False,10,7
+Oldest first,J0046,-4,Mechanical,3,Routine,False,10,2
+Oldest first,J0047,-4,Mechanical,2,Routine,False,10,6
+Oldest first,J0048,-4,Mechanical,2,Routine,False,10,7
+Oldest first,J0049,-4,Mechanical,5,Routine,True,10,7
+Oldest first,J0050,-3,Mechanical,6,Routine,False,10,8
+Oldest first,J0051,-3,Mechanical,2,Critical,False,1,7
+Oldest first,J0052,-3,Electrical,6,Routine,False,10,5
+Oldest first,J0053,-3,Electrical,2,Routine,False,10,4
+Oldest first,J0054,-2,Mechanical,5,Routine,False,10,8
+Oldest first,J0055,-2,Mechanical,2,High,True,4,7
+Oldest first,J0056,-2,Mechanical,6,Routine,False,10,8
+Oldest first,J0057,-2,Mechanical,4,Critical,True,1,9
+Oldest first,J0058,-2,Mechanical,4,Routine,False,10,9
+Oldest first,J0059,-1,Mechanical,3,High,False,4,9
+Oldest first,J0060,-1,Mechanical,5,Routine,False,10,9
+Oldest first,J0061,-1,Mechanical,5,Routine,False,10,10
+Oldest first,J0062,-1,Electrical,5,High,False,4,6
+Oldest first,J0063,-1,Mechanical,2,Critical,True,1,9
+Oldest first,J0064,0,Electrical,3,Critical,False,1,5
+Oldest first,J0065,0,Mechanical,2,Routine,False,10,10
+Oldest first,J0066,0,Electrical,3,Routine,False,10,6
+Oldest first,J0067,0,Electrical,5,High,True,4,6
+Oldest first,J0068,0,Mechanical,2,Routine,False,10,10
+Oldest first,J0069,0,Electrical,6,High,True,4,7
+Oldest first,J0070,1,Mechanical,5,Critical,True,1,10
+Oldest first,J0071,1,Electrical,3,Routine,False,10,7
+Oldest first,J0072,1,Mechanical,3,Routine,False,10,10
+Oldest first,J0073,1,Electrical,2,Routine,False,10,7
+Oldest first,J0074,1,Mechanical,4,Routine,False,10,11
+Oldest first,J0075,1,Mechanical,6,High,True,4,11
+Oldest first,J0076,1,Mechanical,2,Critical,True,1,11
+Oldest first,J0077,1,Mechanical,6,High,False,4,11
+Oldest first,J0078,1,Electrical,3,High,True,4,7
+Oldest first,J0079,1,Electrical,5,Routine,False,10,8
+Oldest first,J0080,2,Electrical,6,Routine,False,10,8
+Oldest first,J0081,2,Mechanical,2,Routine,False,10,12
+Oldest first,J0082,2,Electrical,4,Routine,False,10,9
+Oldest first,J0083,2,Mechanical,6,High,True,4,12
+Oldest first,J0084,2,Mechanical,3,Critical,True,1,12
+Oldest first,J0085,2,Mechanical,4,Routine,True,10,12
+Oldest first,J0086,2,Mechanical,4,Critical,True,1,13
+Oldest first,J0087,2,Electrical,4,High,False,4,9
+Oldest first,J0088,2,Mechanical,4,Routine,False,10,13
+Oldest first,J0089,2,Mechanical,6,High,True,4,13
+Oldest first,J0090,2,Electrical,3,Routine,True,10,8
+Oldest first,J0091,2,Mechanical,6,Routine,False,10,14
+Oldest first,J0092,3,Mechanical,5,High,False,4,14
+Oldest first,J0093,3,Electrical,2,Routine,False,10,9
+Oldest first,J0094,3,Electrical,4,High,False,4,9
+Oldest first,J0095,3,Electrical,5,Critical,True,1,10
+Oldest first,J0096,3,Electrical,6,Routine,False,10,10
+Oldest first,J0097,3,Electrical,4,Routine,False,10,11
+Oldest first,J0098,4,Mechanical,4,High,False,4,13
+Oldest first,J0099,4,Electrical,6,High,True,4,11
+Oldest first,J0100,4,Electrical,2,Critical,True,1,10
+Oldest first,J0101,4,Mechanical,6,Routine,False,10,14
+Oldest first,J0102,4,Electrical,6,Critical,True,1,12
+Oldest first,J0103,4,Mechanical,6,Routine,False,10,15
+Oldest first,J0104,4,Electrical,5,Routine,False,10,12
+Oldest first,J0105,4,Electrical,5,Routine,False,10,13
+Oldest first,J0106,4,Mechanical,5,Routine,False,10,15
+Oldest first,J0107,4,Mechanical,3,Routine,False,10,12
+Oldest first,J0108,4,Electrical,3,Routine,False,10,11
+Oldest first,J0109,4,Mechanical,5,High,True,4,15
+Oldest first,J0110,4,Mechanical,4,Routine,False,10,16
+Oldest first,J0111,5,Electrical,4,Critical,True,1,13
+Oldest first,J0112,5,Mechanical,5,Critical,True,1,16
+Oldest first,J0113,5,Mechanical,6,Routine,False,10,16
+Oldest first,J0114,5,Electrical,3,Critical,True,1,12
+Oldest first,J0115,5,Mechanical,4,High,True,4,17
+Oldest first,J0116,5,Electrical,2,High,True,4,13
+Oldest first,J0117,5,Mechanical,5,Routine,True,10,17
+Oldest first,J0118,5,Electrical,4,Routine,False,10,14
+Oldest first,J0119,5,Mechanical,6,Critical,True,1,17
+Oldest first,J0120,6,Electrical,6,Routine,False,10,14
+Oldest first,J0121,6,Mechanical,4,High,True,4,18
+Oldest first,J0122,6,Mechanical,3,High,False,4,16
+Oldest first,J0123,6,Mechanical,3,Routine,False,10,17
+Oldest first,J0124,6,Mechanical,3,Routine,False,10,18
+Oldest first,J0125,6,Mechanical,2,Routine,False,10,15
+Oldest first,J0126,6,Electrical,3,Routine,False,10,13
+Oldest first,J0127,7,Mechanical,3,Routine,False,10,18
+Oldest first,J0128,7,Electrical,3,Routine,False,10,14
+Oldest first,J0129,7,Mechanical,3,Routine,False,10,18
+Oldest first,J0130,7,Mechanical,4,High,False,4,18
+Oldest first,J0131,7,Mechanical,2,Routine,False,10,19
+Oldest first,J0132,8,Mechanical,2,Routine,False,10,19
+Oldest first,J0133,8,Mechanical,5,High,False,4,19
+Oldest first,J0134,8,Mechanical,4,Routine,False,10,19
+Oldest first,J0135,8,Electrical,6,Routine,False,10,15
+Oldest first,J0136,8,Electrical,6,Routine,False,10,15
+Oldest first,J0137,9,Electrical,2,High,True,4,15
+Oldest first,J0138,9,Mechanical,6,High,True,4,20
+Oldest first,J0139,9,Mechanical,2,High,True,4,19
+Oldest first,J0140,9,Electrical,3,Routine,False,10,16
+Oldest first,J0141,9,Electrical,3,High,False,4,16
+Oldest first,J0142,9,Mechanical,5,Routine,False,10,20
+Oldest first,J0143,9,Mechanical,5,Critical,True,1,20
+Oldest first,J0144,9,Electrical,5,Routine,False,10,16
+Oldest first,J0145,9,Mechanical,2,High,False,4,19
+Oldest first,J0146,10,Mechanical,4,Routine,False,10,21
+Oldest first,J0147,10,Electrical,2,Routine,False,10,16
+Oldest first,J0148,10,Electrical,3,High,False,4,17
+Oldest first,J0149,10,Mechanical,5,Routine,False,10,21
+Oldest first,J0150,10,Electrical,2,Routine,False,10,17
+Oldest first,J0151,10,Mechanical,6,Routine,False,10,21
+Oldest first,J0152,10,Electrical,4,Routine,False,10,17
+Oldest first,J0153,10,Mechanical,6,Critical,True,1,22
+Oldest first,J0154,10,Electrical,3,High,False,4,17
+Oldest first,J0155,10,Mechanical,6,High,False,4,22
+Oldest first,J0156,11,Mechanical,3,High,True,4,21
+Oldest first,J0157,11,Electrical,5,Routine,False,10,18
+Oldest first,J0158,11,Electrical,5,High,True,4,18
+Oldest first,J0159,11,Mechanical,5,High,False,4,22
+Oldest first,J0160,11,Mechanical,3,High,True,4,23
+Oldest first,J0161,12,Mechanical,5,High,True,4,23
+Oldest first,J0162,12,Mechanical,5,High,True,4,23
+Oldest first,J0163,12,Mechanical,6,High,False,4,24
+Oldest first,J0164,12,Electrical,4,Routine,False,10,18
+Oldest first,J0165,13,Mechanical,6,High,False,4,24
+Oldest first,J0166,13,Electrical,2,High,True,4,17
+Oldest first,J0167,13,Mechanical,5,Critical,True,1,23
+Oldest first,J0168,13,Mechanical,5,Routine,False,10,24
+Oldest first,J0169,14,Mechanical,6,Routine,True,10,25
+Oldest first,J0170,14,Electrical,6,Routine,False,10,19
+Oldest first,J0171,14,Mechanical,3,Routine,False,10,25
+Oldest first,J0172,14,Electrical,2,Critical,True,1,19
+Oldest first,J0173,14,Electrical,5,Routine,False,10,19
+Oldest first,J0174,14,Electrical,2,Routine,False,10,20
+Oldest first,J0175,14,Mechanical,5,Routine,False,10,25
+Oldest first,J0176,14,Mechanical,3,Routine,False,10,25
+Oldest first,J0177,14,Mechanical,2,Routine,False,10,20
+Oldest first,J0178,14,Electrical,6,Routine,False,10,20
+Oldest first,J0179,14,Electrical,2,Routine,False,10,20
+Oldest first,J0180,14,Electrical,3,Critical,True,1,20
+Oldest first,J0181,14,Mechanical,2,Routine,True,10,26
+Oldest first,J0182,14,Electrical,3,Routine,True,10,21
+Oldest first,J0183,14,Electrical,6,Routine,False,10,21
+Oldest first,J0184,14,Mechanical,3,Routine,False,10,26
+Oldest first,J0185,14,Electrical,3,Routine,False,10,21
+Oldest first,J0186,15,Electrical,5,Routine,False,10,22
+Oldest first,J0187,15,Mechanical,6,Critical,True,1,26
+Oldest first,J0188,15,Mechanical,6,High,True,4,26
+Oldest first,J0189,15,Electrical,5,Critical,False,1,22
+Oldest first,J0190,15,Mechanical,6,High,True,4,27
+Oldest first,J0191,15,Electrical,6,Routine,False,10,23
+Oldest first,J0192,15,Electrical,2,High,True,4,21
+Oldest first,J0193,16,Mechanical,6,Routine,False,10,27
+Oldest first,J0194,16,Electrical,5,Routine,False,10,23
+Oldest first,J0195,16,Mechanical,3,Routine,False,10,27
+Oldest first,J0196,16,Mechanical,4,Routine,False,10,28
+Oldest first,J0197,16,Electrical,6,Routine,False,10,24
+Oldest first,J0198,17,Mechanical,6,Routine,False,10,28
+Oldest first,J0199,17,Electrical,6,Critical,False,1,24
+Oldest first,J0200,17,Mechanical,5,Critical,True,1,28
+Oldest first,J0201,17,Mechanical,5,High,False,4,29
+Oldest first,J0202,17,Electrical,6,High,False,4,25
+Oldest first,J0203,17,Mechanical,2,Critical,True,1,27
+Oldest first,J0204,17,Electrical,4,High,False,4,22
+Oldest first,J0205,17,Mechanical,3,Routine,False,10,28
+Oldest first,J0206,17,Electrical,2,Routine,False,10,23
+Oldest first,J0207,17,Electrical,6,Routine,False,10,25
+Oldest first,J0208,17,Mechanical,3,Routine,False,10,29
+Oldest first,J0209,18,Mechanical,5,Critical,True,1,29
+Oldest first,J0210,18,Mechanical,2,Routine,False,10,29
+Oldest first,J0211,18,Electrical,5,Routine,False,10,26
+Oldest first,J0212,18,Mechanical,2,Critical,True,1,29
+Oldest first,J0213,18,Mechanical,5,High,False,4,30
+Oldest first,J0214,18,Mechanical,5,High,True,4,30
+Oldest first,J0215,19,Mechanical,6,High,False,4,30
+Oldest first,J0216,19,Electrical,2,Routine,False,10,24
+Oldest first,J0217,19,Electrical,5,Routine,False,10,26
+Oldest first,J0218,19,Mechanical,3,Routine,False,10,31
+Oldest first,J0219,19,Electrical,2,Routine,False,10,25
+Oldest first,J0220,19,Electrical,6,Routine,False,10,27
+Oldest first,J0221,19,Electrical,3,High,True,4,26
+Oldest first,J0222,19,Electrical,5,High,True,4,27
+Oldest first,J0223,20,Electrical,5,Routine,False,10,28
+Oldest first,J0224,20,Electrical,4,High,True,4,28
+Oldest first,J0225,20,Mechanical,6,Routine,False,10,31
+Oldest first,J0226,20,Mechanical,2,High,False,4,30
+Oldest first,J0227,20,Mechanical,6,High,False,4,31
+Oldest first,J0228,20,Mechanical,6,High,True,4,32
+Oldest first,J0229,20,Electrical,6,Routine,False,10,29
+Oldest first,J0230,20,Mechanical,6,High,False,4,32
+Oldest first,J0231,21,Electrical,2,Routine,True,10,27
+Oldest first,J0232,21,Electrical,5,Critical,True,1,28
+Oldest first,J0233,21,Electrical,5,Routine,False,10,29
+Oldest first,J0234,21,Mechanical,3,Routine,False,10,31
+Oldest first,J0235,21,Electrical,4,Routine,False,10,30
+Oldest first,J0236,22,Electrical,5,Routine,False,10,30
+Oldest first,J0237,22,Electrical,2,Routine,False,10,29
+Oldest first,J0238,22,Mechanical,6,Routine,False,10,32
+Oldest first,J0239,22,Mechanical,4,Routine,False,10,33
+Oldest first,J0240,22,Mechanical,5,High,False,4,33
+Oldest first,J0241,22,Mechanical,4,Critical,True,1,33
+Oldest first,J0242,22,Mechanical,5,Critical,True,1,33
+Oldest first,J0243,22,Mechanical,2,Routine,False,10,34
+Oldest first,J0244,23,Mechanical,6,Critical,False,1,34
+Oldest first,J0245,23,Electrical,5,Routine,False,10,30
+Oldest first,J0246,23,Electrical,2,Routine,False,10,31
+Oldest first,J0247,24,Mechanical,3,Routine,False,10,34
+Oldest first,J0248,24,Mechanical,4,High,False,4,34
+Oldest first,J0249,24,Mechanical,2,Routine,False,10,34
+Oldest first,J0250,24,Electrical,6,Routine,False,10,31
+Oldest first,J0251,24,Mechanical,5,High,False,4,35
+Oldest first,J0252,25,Mechanical,6,High,True,4,35
+Oldest first,J0253,25,Mechanical,4,High,False,4,35
+Oldest first,J0254,25,Mechanical,4,Routine,False,10,36
+Oldest first,J0255,25,Mechanical,2,High,True,4,35
+Oldest first,J0256,25,Electrical,2,High,True,4,31
+Oldest first,J0257,25,Mechanical,5,High,True,4,36
+Oldest first,J0258,25,Electrical,3,Routine,False,10,31
+Oldest first,J0259,25,Electrical,4,Routine,False,10,32
+Oldest first,J0260,26,Electrical,3,Routine,False,10,32
+Oldest first,J0261,26,Mechanical,6,High,False,4,36
+Oldest first,J0262,26,Mechanical,5,High,True,4,37
+Oldest first,J0263,27,Electrical,6,High,True,4,32
+Oldest first,J0264,27,Mechanical,2,High,True,4,36
+Oldest first,J0265,27,Mechanical,2,Routine,False,10,37
+Oldest first,J0266,27,Mechanical,6,Routine,False,10,37
+Oldest first,J0267,27,Mechanical,2,Routine,False,10,37
+Oldest first,J0268,27,Mechanical,6,Routine,False,10,38
+Oldest first,J0269,27,Electrical,6,Routine,False,10,33
+Oldest first,J0270,28,Mechanical,6,High,True,4,38
+Oldest first,J0271,28,Electrical,3,High,True,4,33
+Oldest first,J0272,28,Mechanical,4,High,False,4,38
+Oldest first,J0273,28,Mechanical,5,Routine,False,10,39
+Oldest first,J0274,28,Mechanical,2,Routine,False,10,37
+Oldest first,J0275,28,Mechanical,3,Routine,False,10,39
+Oldest first,J0276,29,Mechanical,2,High,False,4,38
+Oldest first,J0277,29,Electrical,4,Critical,True,1,33
+Oldest first,J0278,29,Mechanical,5,Routine,False,10,39
+Oldest first,J0279,29,Mechanical,6,Routine,False,10,40
+Oldest first,J0280,29,Electrical,6,Routine,True,10,34
+Oldest first,J0281,29,Mechanical,6,High,False,4,40
+Oldest first,J0282,29,Mechanical,2,High,False,4,39
+Oldest first,J0283,29,Mechanical,2,Critical,True,1,39
+Oldest first,J0284,30,Mechanical,2,High,True,4,40
+Oldest first,J0285,30,Mechanical,6,High,True,4,41
+Oldest first,J0286,30,Electrical,4,High,True,4,34
+Oldest first,J0287,30,Mechanical,3,High,True,4,40
+Oldest first,J0288,30,Electrical,6,High,True,4,35
+Oldest first,J0289,30,Mechanical,2,Routine,False,10,41
+Oldest first,J0290,31,Mechanical,6,Routine,False,10,41
+Oldest first,J0291,31,Electrical,5,High,False,4,35
+Oldest first,J0292,31,Electrical,2,Routine,False,10,34
+Oldest first,J0293,31,Electrical,3,Routine,False,10,35
+Oldest first,J0294,31,Mechanical,4,Routine,True,10,41
+Oldest first,J0295,31,Mechanical,2,Routine,False,10,open
+Oldest first,J0296,31,Electrical,6,High,True,4,36
+Oldest first,J0297,32,Electrical,4,Routine,False,10,36
+Oldest first,J0298,32,Mechanical,6,Routine,False,10,open
+Oldest first,J0299,32,Electrical,5,Routine,False,10,37
+Oldest first,J0300,32,Mechanical,5,Routine,False,10,open
+Oldest first,J0301,32,Mechanical,2,Routine,False,10,open
+Oldest first,J0302,32,Mechanical,2,Routine,False,10,open
+Oldest first,J0303,32,Electrical,5,High,False,4,37
+Oldest first,J0304,32,Electrical,4,High,False,4,36
+Oldest first,J0305,32,Mechanical,6,Routine,False,10,open
+Oldest first,J0306,32,Electrical,3,Routine,False,10,37
+Oldest first,J0307,32,Electrical,5,Critical,True,1,38
+Oldest first,J0308,32,Mechanical,3,Routine,False,10,open
+Oldest first,J0309,32,Electrical,6,High,True,4,38
+Oldest first,J0310,33,Electrical,6,Routine,False,10,39
+Oldest first,J0311,33,Mechanical,5,Routine,False,10,open
+Oldest first,J0312,33,Mechanical,2,Routine,False,10,open
+Oldest first,J0313,33,Electrical,5,Routine,False,10,39
+Oldest first,J0314,33,Electrical,4,Routine,False,10,40
+Oldest first,J0315,33,Electrical,3,Critical,True,1,38
+Oldest first,J0316,33,Mechanical,6,High,False,4,open
+Oldest first,J0317,34,Electrical,6,Critical,True,1,40
+Oldest first,J0318,34,Mechanical,3,Routine,False,10,open
+Oldest first,J0319,34,Mechanical,2,Routine,False,10,open
+Oldest first,J0320,34,Electrical,6,Routine,False,10,41
+Oldest first,J0321,35,Mechanical,5,High,True,4,open
+Oldest first,J0322,35,Mechanical,3,Routine,False,10,open
+Oldest first,J0323,35,Electrical,5,Routine,True,10,41
+Oldest first,J0324,35,Electrical,3,Critical,True,1,39
+Oldest first,J0325,35,Electrical,4,High,False,4,40
+Oldest first,J0326,36,Mechanical,5,High,False,4,open
+Oldest first,J0327,36,Mechanical,6,Routine,False,10,open
+Oldest first,J0328,36,Electrical,6,Critical,True,1,open
+Oldest first,J0329,36,Mechanical,2,Routine,True,10,open
+Oldest first,J0330,36,Electrical,5,Routine,False,10,open
+Oldest first,J0331,37,Mechanical,2,High,True,4,open
+Oldest first,J0332,37,Mechanical,3,Critical,True,1,open
+Oldest first,J0333,37,Mechanical,2,Critical,True,1,open
+Oldest first,J0334,37,Mechanical,2,Critical,True,1,open
+Oldest first,J0335,37,Mechanical,2,Routine,False,10,open
+Oldest first,J0336,38,Mechanical,3,Routine,False,10,open
+Oldest first,J0337,38,Electrical,4,High,False,4,open
+Oldest first,J0338,38,Electrical,4,High,False,4,open
+Oldest first,J0339,38,Mechanical,3,Critical,True,1,open
+Oldest first,J0340,38,Mechanical,3,Routine,False,10,open
+Oldest first,J0341,39,Electrical,4,Routine,False,10,open
+Oldest first,J0342,39,Electrical,3,Routine,False,10,41
+Oldest first,J0343,39,Mechanical,5,Routine,False,10,open
+Oldest first,J0344,39,Electrical,5,Routine,False,10,open
+Oldest first,J0345,40,Electrical,6,High,False,4,open
+Oldest first,J0346,40,Mechanical,6,Routine,False,10,open
+Oldest first,J0347,40,Mechanical,3,Critical,True,1,open
+Oldest first,J0348,40,Electrical,6,High,True,4,open
+Oldest first,J0349,40,Mechanical,4,Routine,False,10,open
+Oldest first,J0350,40,Mechanical,6,High,True,4,open
+Oldest first,J0351,40,Mechanical,6,Routine,False,10,open
+Oldest first,J0352,40,Mechanical,6,High,False,4,open
+Oldest first,J0353,40,Mechanical,2,Routine,False,10,open
+Oldest first,J0354,41,Electrical,5,Routine,False,10,open
+Oldest first,J0355,41,Electrical,5,Routine,False,10,open
+Oldest first,J0356,41,Mechanical,3,Routine,False,10,open
+Oldest first,J0357,41,Electrical,2,High,False,4,open
+Oldest first,J0358,41,Electrical,5,Critical,True,1,open
+Oldest first,J0359,41,Mechanical,3,Critical,True,1,open
+Oldest first,J0360,41,Mechanical,3,Routine,False,10,open
+Risk and age,J0000,-12,Mechanical,5,Routine,False,10,3
+Risk and age,J0001,-12,Mechanical,5,Routine,False,10,3
+Risk and age,J0002,-12,Electrical,4,Routine,False,10,2
+Risk and age,J0003,-12,Electrical,2,Routine,False,10,2
+Risk and age,J0004,-11,Electrical,2,High,True,4,1
+Risk and age,J0005,-11,Electrical,2,Routine,False,10,3
+Risk and age,J0006,-11,Mechanical,6,Routine,False,10,4
+Risk and age,J0007,-11,Electrical,2,High,False,4,1
+Risk and age,J0008,-11,Mechanical,4,Critical,False,1,0
+Risk and age,J0009,-11,Mechanical,6,High,True,4,1
+Risk and age,J0010,-10,Electrical,4,Critical,True,1,0
+Risk and age,J0011,-10,Electrical,4,Routine,False,10,4
+Risk and age,J0012,-10,Mechanical,5,Routine,False,10,5
+Risk and age,J0013,-10,Mechanical,6,Routine,False,10,5
+Risk and age,J0014,-10,Electrical,3,High,True,4,1
+Risk and age,J0015,-9,Mechanical,4,Critical,True,1,0
+Risk and age,J0016,-9,Electrical,5,Routine,False,10,6
+Risk and age,J0017,-9,Electrical,3,Critical,True,1,0
+Risk and age,J0018,-8,Electrical,6,Routine,False,10,6
+Risk and age,J0019,-8,Electrical,6,Critical,True,1,0
+Risk and age,J0020,-8,Electrical,2,Routine,False,10,4
+Risk and age,J0021,-8,Mechanical,5,Critical,True,1,0
+Risk and age,J0022,-8,Mechanical,5,High,False,4,4
+Risk and age,J0023,-8,Mechanical,5,High,False,4,5
+Risk and age,J0024,-8,Mechanical,4,Routine,False,10,7
+Risk and age,J0025,-8,Electrical,3,Routine,False,10,5
+Risk and age,J0026,-8,Mechanical,5,Routine,True,10,6
+Risk and age,J0027,-7,Mechanical,4,Critical,True,1,0
+Risk and age,J0028,-7,Mechanical,6,Routine,False,10,8
+Risk and age,J0029,-7,Mechanical,6,Routine,False,10,8
+Risk and age,J0030,-7,Electrical,6,Routine,False,10,7
+Risk and age,J0031,-7,Mechanical,4,High,True,4,2
+Risk and age,J0032,-7,Mechanical,5,High,True,4,2
+Risk and age,J0033,-6,Mechanical,2,High,True,4,2
+Risk and age,J0034,-6,Mechanical,5,Routine,False,10,9
+Risk and age,J0035,-6,Electrical,6,High,True,4,1
+Risk and age,J0036,-6,Electrical,3,Routine,False,10,7
+Risk and age,J0037,-5,Electrical,3,Routine,False,10,8
+Risk and age,J0038,-5,Mechanical,4,High,False,4,7
+Risk and age,J0039,-5,Mechanical,6,Critical,True,1,1
+Risk and age,J0040,-5,Mechanical,5,Routine,False,10,10
+Risk and age,J0041,-5,Electrical,2,Routine,False,10,8
+Risk and age,J0042,-5,Electrical,5,Routine,False,10,9
+Risk and age,J0043,-4,Mechanical,3,Routine,False,10,11
+Risk and age,J0044,-4,Mechanical,4,Routine,False,10,11
+Risk and age,J0045,-4,Mechanical,6,Routine,False,10,11
+Risk and age,J0046,-4,Mechanical,3,Routine,False,10,11
+Risk and age,J0047,-4,Mechanical,2,Routine,False,10,5
+Risk and age,J0048,-4,Mechanical,2,Routine,False,10,6
+Risk and age,J0049,-4,Mechanical,5,Routine,True,10,10
+Risk and age,J0050,-3,Mechanical,6,Routine,False,10,12
+Risk and age,J0051,-3,Mechanical,2,Critical,False,1,3
+Risk and age,J0052,-3,Electrical,6,Routine,False,10,10
+Risk and age,J0053,-3,Electrical,2,Routine,False,10,10
+Risk and age,J0054,-2,Mechanical,5,Routine,False,10,13
+Risk and age,J0055,-2,Mechanical,2,High,True,4,3
+Risk and age,J0056,-2,Mechanical,6,Routine,False,10,13
+Risk and age,J0057,-2,Mechanical,4,Critical,True,1,1
+Risk and age,J0058,-2,Mechanical,4,Routine,False,10,13
+Risk and age,J0059,-1,Mechanical,3,High,False,4,4
+Risk and age,J0060,-1,Mechanical,5,Routine,False,10,14
+Risk and age,J0061,-1,Mechanical,5,Routine,False,10,14
+Risk and age,J0062,-1,Electrical,5,High,False,4,7
+Risk and age,J0063,-1,Mechanical,2,Critical,True,1,1
+Risk and age,J0064,0,Electrical,3,Critical,False,1,2
+Risk and age,J0065,0,Mechanical,2,Routine,False,10,10
+Risk and age,J0066,0,Electrical,3,Routine,False,10,10
+Risk and age,J0067,0,Electrical,5,High,True,4,2
+Risk and age,J0068,0,Mechanical,2,Routine,False,10,11
+Risk and age,J0069,0,Electrical,6,High,True,4,3
+Risk and age,J0070,1,Mechanical,5,Critical,True,1,2
+Risk and age,J0071,1,Electrical,3,Routine,False,10,11
+Risk and age,J0072,1,Mechanical,3,Routine,False,10,16
+Risk and age,J0073,1,Electrical,2,Routine,False,10,11
+Risk and age,J0074,1,Mechanical,4,Routine,False,10,16
+Risk and age,J0075,1,Mechanical,6,High,True,4,7
+Risk and age,J0076,1,Mechanical,2,Critical,True,1,2
+Risk and age,J0077,1,Mechanical,6,High,False,4,12
+Risk and age,J0078,1,Electrical,3,High,True,4,5
+Risk and age,J0079,1,Electrical,5,Routine,False,10,12
+Risk and age,J0080,2,Electrical,6,Routine,False,10,12
+Risk and age,J0081,2,Mechanical,2,Routine,False,10,15
+Risk and age,J0082,2,Electrical,4,Routine,False,10,11
+Risk and age,J0083,2,Mechanical,6,High,True,4,8
+Risk and age,J0084,2,Mechanical,3,Critical,True,1,3
+Risk and age,J0085,2,Mechanical,4,Routine,True,10,16
+Risk and age,J0086,2,Mechanical,4,Critical,True,1,4
+Risk and age,J0087,2,Electrical,4,High,False,4,9
+Risk and age,J0088,2,Mechanical,4,Routine,False,10,17
+Risk and age,J0089,2,Mechanical,6,High,True,4,9
+Risk and age,J0090,2,Electrical,3,Routine,True,10,8
+Risk and age,J0091,2,Mechanical,6,Routine,False,10,17
+Risk and age,J0092,3,Mechanical,5,High,False,4,15
+Risk and age,J0093,3,Electrical,2,Routine,False,10,13
+Risk and age,J0094,3,Electrical,4,High,False,4,9
+Risk and age,J0095,3,Electrical,5,Critical,True,1,3
+Risk and age,J0096,3,Electrical,6,Routine,False,10,13
+Risk and age,J0097,3,Electrical,4,Routine,False,10,13
+Risk and age,J0098,4,Mechanical,4,High,False,4,14
+Risk and age,J0099,4,Electrical,6,High,True,4,8
+Risk and age,J0100,4,Electrical,2,Critical,True,1,4
+Risk and age,J0101,4,Mechanical,6,Routine,False,10,19
+Risk and age,J0102,4,Electrical,6,Critical,True,1,4
+Risk and age,J0103,4,Mechanical,6,Routine,False,10,19
+Risk and age,J0104,4,Electrical,5,Routine,False,10,15
+Risk and age,J0105,4,Electrical,5,Routine,False,10,16
+Risk and age,J0106,4,Mechanical,5,Routine,False,10,19
+Risk and age,J0107,4,Mechanical,3,Routine,False,10,20
+Risk and age,J0108,4,Electrical,3,Routine,False,10,14
+Risk and age,J0109,4,Mechanical,5,High,True,4,12
+Risk and age,J0110,4,Mechanical,4,Routine,False,10,20
+Risk and age,J0111,5,Electrical,4,Critical,True,1,5
+Risk and age,J0112,5,Mechanical,5,Critical,True,1,6
+Risk and age,J0113,5,Mechanical,6,Routine,False,10,20
+Risk and age,J0114,5,Electrical,3,Critical,True,1,5
+Risk and age,J0115,5,Mechanical,4,High,True,4,7
+Risk and age,J0116,5,Electrical,2,High,True,4,6
+Risk and age,J0117,5,Mechanical,5,Routine,True,10,20
+Risk and age,J0118,5,Electrical,4,Routine,False,10,16
+Risk and age,J0119,5,Mechanical,6,Critical,True,1,6
+Risk and age,J0120,6,Electrical,6,Routine,False,10,17
+Risk and age,J0121,6,Mechanical,4,High,True,4,14
+Risk and age,J0122,6,Mechanical,3,High,False,4,13
+Risk and age,J0123,6,Mechanical,3,Routine,False,10,21
+Risk and age,J0124,6,Mechanical,3,Routine,False,10,21
+Risk and age,J0125,6,Mechanical,2,Routine,False,10,21
+Risk and age,J0126,6,Electrical,3,Routine,False,10,16
+Risk and age,J0127,7,Mechanical,3,Routine,False,10,22
+Risk and age,J0128,7,Electrical,3,Routine,False,10,18
+Risk and age,J0129,7,Mechanical,3,Routine,False,10,22
+Risk and age,J0130,7,Mechanical,4,High,False,4,18
+Risk and age,J0131,7,Mechanical,2,Routine,False,10,22
+Risk and age,J0132,8,Mechanical,2,Routine,False,10,22
+Risk and age,J0133,8,Mechanical,5,High,False,4,22
+Risk and age,J0134,8,Mechanical,4,Routine,False,10,23
+Risk and age,J0135,8,Electrical,6,Routine,False,10,18
+Risk and age,J0136,8,Electrical,6,Routine,False,10,19
+Risk and age,J0137,9,Electrical,2,High,True,4,10
+Risk and age,J0138,9,Mechanical,6,High,True,4,16
+Risk and age,J0139,9,Mechanical,2,High,True,4,9
+Risk and age,J0140,9,Electrical,3,Routine,False,10,20
+Risk and age,J0141,9,Electrical,3,High,False,4,12
+Risk and age,J0142,9,Mechanical,5,Routine,False,10,24
+Risk and age,J0143,9,Mechanical,5,Critical,True,1,9
+Risk and age,J0144,9,Electrical,5,Routine,False,10,20
+Risk and age,J0145,9,Mechanical,2,High,False,4,22
+Risk and age,J0146,10,Mechanical,4,Routine,False,10,25
+Risk and age,J0147,10,Electrical,2,Routine,False,10,15
+Risk and age,J0148,10,Electrical,3,High,False,4,14
+Risk and age,J0149,10,Mechanical,5,Routine,False,10,25
+Risk and age,J0150,10,Electrical,2,Routine,False,10,16
+Risk and age,J0151,10,Mechanical,6,Routine,False,10,25
+Risk and age,J0152,10,Electrical,4,Routine,False,10,21
+Risk and age,J0153,10,Mechanical,6,Critical,True,1,10
+Risk and age,J0154,10,Electrical,3,High,False,4,14
+Risk and age,J0155,10,Mechanical,6,High,False,4,23
+Risk and age,J0156,11,Mechanical,3,High,True,4,18
+Risk and age,J0157,11,Electrical,5,Routine,False,10,22
+Risk and age,J0158,11,Electrical,5,High,True,4,11
+Risk and age,J0159,11,Mechanical,5,High,False,4,24
+Risk and age,J0160,11,Mechanical,3,High,True,4,18
+Risk and age,J0161,12,Mechanical,5,High,True,4,21
+Risk and age,J0162,12,Mechanical,5,High,True,4,21
+Risk and age,J0163,12,Mechanical,6,High,False,4,26
+Risk and age,J0164,12,Electrical,4,Routine,False,10,23
+Risk and age,J0165,13,Mechanical,6,High,False,4,27
+Risk and age,J0166,13,Electrical,2,High,True,4,13
+Risk and age,J0167,13,Mechanical,5,Critical,True,1,15
+Risk and age,J0168,13,Mechanical,5,Routine,False,10,28
+Risk and age,J0169,14,Mechanical,6,Routine,True,10,28
+Risk and age,J0170,14,Electrical,6,Routine,False,10,23
+Risk and age,J0171,14,Mechanical,3,Routine,False,10,26
+Risk and age,J0172,14,Electrical,2,Critical,True,1,14
+Risk and age,J0173,14,Electrical,5,Routine,False,10,24
+Risk and age,J0174,14,Electrical,2,Routine,False,10,17
+Risk and age,J0175,14,Mechanical,5,Routine,False,10,29
+Risk and age,J0176,14,Mechanical,3,Routine,False,10,29
+Risk and age,J0177,14,Mechanical,2,Routine,False,10,29
+Risk and age,J0178,14,Electrical,6,Routine,False,10,24
+Risk and age,J0179,14,Electrical,2,Routine,False,10,18
+Risk and age,J0180,14,Electrical,3,Critical,True,1,14
+Risk and age,J0181,14,Mechanical,2,Routine,True,10,23
+Risk and age,J0182,14,Electrical,3,Routine,True,10,18
+Risk and age,J0183,14,Electrical,6,Routine,False,10,25
+Risk and age,J0184,14,Mechanical,3,Routine,False,10,29
+Risk and age,J0185,14,Electrical,3,Routine,False,10,23
+Risk and age,J0186,15,Electrical,5,Routine,False,10,25
+Risk and age,J0187,15,Mechanical,6,Critical,True,1,15
+Risk and age,J0188,15,Mechanical,6,High,True,4,23
+Risk and age,J0189,15,Electrical,5,Critical,False,1,15
+Risk and age,J0190,15,Mechanical,6,High,True,4,24
+Risk and age,J0191,15,Electrical,6,Routine,False,10,26
+Risk and age,J0192,15,Electrical,2,High,True,4,15
+Risk and age,J0193,16,Mechanical,6,Routine,False,10,31
+Risk and age,J0194,16,Electrical,5,Routine,False,10,26
+Risk and age,J0195,16,Mechanical,3,Routine,False,10,31
+Risk and age,J0196,16,Mechanical,4,Routine,False,10,31
+Risk and age,J0197,16,Electrical,6,Routine,False,10,27
+Risk and age,J0198,17,Mechanical,6,Routine,False,10,32
+Risk and age,J0199,17,Electrical,6,Critical,False,1,17
+Risk and age,J0200,17,Mechanical,5,Critical,True,1,17
+Risk and age,J0201,17,Mechanical,5,High,False,4,29
+Risk and age,J0202,17,Electrical,6,High,False,4,22
+Risk and age,J0203,17,Mechanical,2,Critical,True,1,17
+Risk and age,J0204,17,Electrical,4,High,False,4,21
+Risk and age,J0205,17,Mechanical,3,Routine,False,10,32
+Risk and age,J0206,17,Electrical,2,Routine,False,10,20
+Risk and age,J0207,17,Electrical,6,Routine,False,10,28
+Risk and age,J0208,17,Mechanical,3,Routine,False,10,32
+Risk and age,J0209,18,Mechanical,5,Critical,True,1,18
+Risk and age,J0210,18,Mechanical,2,Routine,False,10,33
+Risk and age,J0211,18,Electrical,5,Routine,False,10,28
+Risk and age,J0212,18,Mechanical,2,Critical,True,1,18
+Risk and age,J0213,18,Mechanical,5,High,False,4,30
+Risk and age,J0214,18,Mechanical,5,High,True,4,27
+Risk and age,J0215,19,Mechanical,6,High,False,4,30
+Risk and age,J0216,19,Electrical,2,Routine,False,10,24
+Risk and age,J0217,19,Electrical,5,Routine,False,10,29
+Risk and age,J0218,19,Mechanical,3,Routine,False,10,34
+Risk and age,J0219,19,Electrical,2,Routine,False,10,26
+Risk and age,J0220,19,Electrical,6,Routine,False,10,31
+Risk and age,J0221,19,Electrical,3,High,True,4,19
+Risk and age,J0222,19,Electrical,5,High,True,4,19
+Risk and age,J0223,20,Electrical,5,Routine,False,10,29
+Risk and age,J0224,20,Electrical,4,High,True,4,20
+Risk and age,J0225,20,Mechanical,6,Routine,False,10,35
+Risk and age,J0226,20,Mechanical,2,High,False,4,24
+Risk and age,J0227,20,Mechanical,6,High,False,4,32
+Risk and age,J0228,20,Mechanical,6,High,True,4,27
+Risk and age,J0229,20,Electrical,6,Routine,False,10,33
+Risk and age,J0230,20,Mechanical,6,High,False,4,33
+Risk and age,J0231,21,Electrical,2,Routine,True,10,22
+Risk and age,J0232,21,Electrical,5,Critical,True,1,21
+Risk and age,J0233,21,Electrical,5,Routine,False,10,33
+Risk and age,J0234,21,Mechanical,3,Routine,False,10,36
+Risk and age,J0235,21,Electrical,4,Routine,False,10,30
+Risk and age,J0236,22,Electrical,5,Routine,False,10,34
+Risk and age,J0237,22,Electrical,2,Routine,False,10,27
+Risk and age,J0238,22,Mechanical,6,Routine,False,10,37
+Risk and age,J0239,22,Mechanical,4,Routine,False,10,37
+Risk and age,J0240,22,Mechanical,5,High,False,4,34
+Risk and age,J0241,22,Mechanical,4,Critical,True,1,26
+Risk and age,J0242,22,Mechanical,5,Critical,True,1,26
+Risk and age,J0243,22,Mechanical,2,Routine,False,10,36
+Risk and age,J0244,23,Mechanical,6,Critical,False,1,28
+Risk and age,J0245,23,Electrical,5,Routine,False,10,35
+Risk and age,J0246,23,Electrical,2,Routine,False,10,31
+Risk and age,J0247,24,Mechanical,3,Routine,False,10,39
+Risk and age,J0248,24,Mechanical,4,High,False,4,34
+Risk and age,J0249,24,Mechanical,2,Routine,False,10,39
+Risk and age,J0250,24,Electrical,6,Routine,False,10,36
+Risk and age,J0251,24,Mechanical,5,High,False,4,35
+Risk and age,J0252,25,Mechanical,6,High,True,4,33
+Risk and age,J0253,25,Mechanical,4,High,False,4,35
+Risk and age,J0254,25,Mechanical,4,Routine,False,10,39
+Risk and age,J0255,25,Mechanical,2,High,True,4,25
+Risk and age,J0256,25,Electrical,2,High,True,4,25
+Risk and age,J0257,25,Mechanical,5,High,True,4,30
+Risk and age,J0258,25,Electrical,3,Routine,False,10,32
+Risk and age,J0259,25,Electrical,4,Routine,False,10,37
+Risk and age,J0260,26,Electrical,3,Routine,False,10,34
+Risk and age,J0261,26,Mechanical,6,High,False,4,36
+Risk and age,J0262,26,Mechanical,5,High,True,4,31
+Risk and age,J0263,27,Electrical,6,High,True,4,27
+Risk and age,J0264,27,Mechanical,2,High,True,4,33
+Risk and age,J0265,27,Mechanical,2,Routine,False,10,39
+Risk and age,J0266,27,Mechanical,6,Routine,False,10,41
+Risk and age,J0267,27,Mechanical,2,Routine,False,10,40
+Risk and age,J0268,27,Mechanical,6,Routine,False,10,41
+Risk and age,J0269,27,Electrical,6,Routine,False,10,38
+Risk and age,J0270,28,Mechanical,6,High,True,4,34
+Risk and age,J0271,28,Electrical,3,High,True,4,28
+Risk and age,J0272,28,Mechanical,4,High,False,4,38
+Risk and age,J0273,28,Mechanical,5,Routine,False,10,open
+Risk and age,J0274,28,Mechanical,2,Routine,False,10,40
+Risk and age,J0275,28,Mechanical,3,Routine,False,10,41
+Risk and age,J0276,29,Mechanical,2,High,False,4,38
+Risk and age,J0277,29,Electrical,4,Critical,True,1,29
+Risk and age,J0278,29,Mechanical,5,Routine,False,10,open
+Risk and age,J0279,29,Mechanical,6,Routine,False,10,open
+Risk and age,J0280,29,Electrical,6,Routine,True,10,35
+Risk and age,J0281,29,Mechanical,6,High,False,4,38
+Risk and age,J0282,29,Mechanical,2,High,False,4,38
+Risk and age,J0283,29,Mechanical,2,Critical,True,1,30
+Risk and age,J0284,30,Mechanical,2,High,True,4,33
+Risk and age,J0285,30,Mechanical,6,High,True,4,36
+Risk and age,J0286,30,Electrical,4,High,True,4,30
+Risk and age,J0287,30,Mechanical,3,High,True,4,35
+Risk and age,J0288,30,Electrical,6,High,True,4,30
+Risk and age,J0289,30,Mechanical,2,Routine,False,10,open
+Risk and age,J0290,31,Mechanical,6,Routine,False,10,open
+Risk and age,J0291,31,Electrical,5,High,False,4,37
+Risk and age,J0292,31,Electrical,2,Routine,False,10,36
+Risk and age,J0293,31,Electrical,3,Routine,False,10,39
+Risk and age,J0294,31,Mechanical,4,Routine,True,10,40
+Risk and age,J0295,31,Mechanical,2,Routine,False,10,open
+Risk and age,J0296,31,Electrical,6,High,True,4,31
+Risk and age,J0297,32,Electrical,4,Routine,False,10,40
+Risk and age,J0298,32,Mechanical,6,Routine,False,10,open
+Risk and age,J0299,32,Electrical,5,Routine,False,10,41
+Risk and age,J0300,32,Mechanical,5,Routine,False,10,open
+Risk and age,J0301,32,Mechanical,2,Routine,False,10,open
+Risk and age,J0302,32,Mechanical,2,Routine,False,10,open
+Risk and age,J0303,32,Electrical,5,High,False,4,37
+Risk and age,J0304,32,Electrical,4,High,False,4,38
+Risk and age,J0305,32,Mechanical,6,Routine,False,10,open
+Risk and age,J0306,32,Electrical,3,Routine,False,10,41
+Risk and age,J0307,32,Electrical,5,Critical,True,1,32
+Risk and age,J0308,32,Mechanical,3,Routine,False,10,open
+Risk and age,J0309,32,Electrical,6,High,True,4,32
+Risk and age,J0310,33,Electrical,6,Routine,False,10,open
+Risk and age,J0311,33,Mechanical,5,Routine,False,10,open
+Risk and age,J0312,33,Mechanical,2,Routine,False,10,open
+Risk and age,J0313,33,Electrical,5,Routine,False,10,open
+Risk and age,J0314,33,Electrical,4,Routine,False,10,open
+Risk and age,J0315,33,Electrical,3,Critical,True,1,33
+Risk and age,J0316,33,Mechanical,6,High,False,4,40
+Risk and age,J0317,34,Electrical,6,Critical,True,1,34
+Risk and age,J0318,34,Mechanical,3,Routine,False,10,open
+Risk and age,J0319,34,Mechanical,2,Routine,False,10,open
+Risk and age,J0320,34,Electrical,6,Routine,False,10,open
+Risk and age,J0321,35,Mechanical,5,High,True,4,39
+Risk and age,J0322,35,Mechanical,3,Routine,False,10,open
+Risk and age,J0323,35,Electrical,5,Routine,True,10,39
+Risk and age,J0324,35,Electrical,3,Critical,True,1,35
+Risk and age,J0325,35,Electrical,4,High,False,4,38
+Risk and age,J0326,36,Mechanical,5,High,False,4,open
+Risk and age,J0327,36,Mechanical,6,Routine,False,10,open
+Risk and age,J0328,36,Electrical,6,Critical,True,1,36
+Risk and age,J0329,36,Mechanical,2,Routine,True,10,open
+Risk and age,J0330,36,Electrical,5,Routine,False,10,open
+Risk and age,J0331,37,Mechanical,2,High,True,4,39
+Risk and age,J0332,37,Mechanical,3,Critical,True,1,37
+Risk and age,J0333,37,Mechanical,2,Critical,True,1,37
+Risk and age,J0334,37,Mechanical,2,Critical,True,1,37
+Risk and age,J0335,37,Mechanical,2,Routine,False,10,open
+Risk and age,J0336,38,Mechanical,3,Routine,False,10,open
+Risk and age,J0337,38,Electrical,4,High,False,4,39
+Risk and age,J0338,38,Electrical,4,High,False,4,40
+Risk and age,J0339,38,Mechanical,3,Critical,True,1,38
+Risk and age,J0340,38,Mechanical,3,Routine,False,10,open
+Risk and age,J0341,39,Electrical,4,Routine,False,10,open
+Risk and age,J0342,39,Electrical,3,Routine,False,10,open
+Risk and age,J0343,39,Mechanical,5,Routine,False,10,open
+Risk and age,J0344,39,Electrical,5,Routine,False,10,open
+Risk and age,J0345,40,Electrical,6,High,False,4,open
+Risk and age,J0346,40,Mechanical,6,Routine,False,10,open
+Risk and age,J0347,40,Mechanical,3,Critical,True,1,40
+Risk and age,J0348,40,Electrical,6,High,True,4,40
+Risk and age,J0349,40,Mechanical,4,Routine,False,10,open
+Risk and age,J0350,40,Mechanical,6,High,True,4,open
+Risk and age,J0351,40,Mechanical,6,Routine,False,10,open
+Risk and age,J0352,40,Mechanical,6,High,False,4,open
+Risk and age,J0353,40,Mechanical,2,Routine,False,10,open
+Risk and age,J0354,41,Electrical,5,Routine,False,10,open
+Risk and age,J0355,41,Electrical,5,Routine,False,10,open
+Risk and age,J0356,41,Mechanical,3,Routine,False,10,open
+Risk and age,J0357,41,Electrical,2,High,False,4,open
+Risk and age,J0358,41,Electrical,5,Critical,True,1,41
+Risk and age,J0359,41,Mechanical,3,Critical,True,1,41
+Risk and age,J0360,41,Mechanical,3,Routine,False,10,open

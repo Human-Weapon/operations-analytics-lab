@@ -1,0 +1,45 @@
+Tabla ANOVA de dos factores con interacción
+
+Fuente            GL        SC         MC        F      P
+Part              14  0.270497  0.0193212  919.411  0.000
+Operator           3  0.000300  0.0001000    4.758  0.006
+Part * Operator   42  0.000883  0.0000210    4.089  0.000
+Repetibilidad    120  0.000617  0.0000051
+Total            179  0.272296
+
+α para eliminar el término de interacción = 0.05
+
+R&R del sistema de medición
+
+
+Componentes de la varianza
+
+                               %Contribución
+Fuente                CompVar   (de CompVar)
+Gage R&R total      0.0000122           0.75
+  Repetibilidad     0.0000051           0.32
+  Reproducibilidad  0.0000070           0.43
+    Operator        0.0000018           0.11
+    Operator*Part   0.0000053           0.33
+Parte a parte       0.0016084          99.25
+Variación total     0.0016205         100.00
+
+
+La tolerancia del proceso es = 0.4
+
+
+Evaluación del sistema de medición
+
+                                               %Var.
+                    Desv.Est.  Var. estudio  estudio  %Tolerancia
+Fuente                   (DE)      (6 × DE)    (%VE)   (VE/Toler)
+Gage R&R total      0.0034908      0.020945     8.67         5.24
+  Repetibilidad     0.0022669      0.013601     5.63         3.40
+  Reproducibilidad  0.0026546      0.015928     6.59         3.98
+    Operator        0.0013248      0.007949     3.29         1.99
+    Operator*Part   0.0023004      0.013803     5.71         3.45
+Parte a parte       0.0401042      0.240625    99.62        60.16
+Variación total     0.0402559      0.241535   100.00        60.38
+
+
+Número de categorías distintas = 16

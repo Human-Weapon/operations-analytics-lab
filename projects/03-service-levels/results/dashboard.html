@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Service performance | Simulated ticket review</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f5f6f2;color:#132f44;margin:0;font:16px/1.45 "Segoe UI",Arial,sans-serif}
+main{max-width:1120px;margin:auto;padding:36px 5%}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid #b9c8cd;padding-bottom:16px}
+header span{font-weight:700;letter-spacing:.11em;color:#01695d;font-size:.76rem}
+header small{color:#415764}
+h1{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.04em;margin:24px 0 8px}
+.filters{display:flex;align-items:end;gap:18px;flex-wrap:wrap;margin:24px 0}
+label{display:grid;gap:5px;font-size:.82rem;font-weight:600}
+select,button{border:1px solid #a8b9bc;padding:10px 12px;border-radius:4px;font:inherit;font-size:.95rem;color:inherit;background:#fff}
+button{cursor:pointer;background:#16374c;color:#fff;border-color:#16374c}
+button:hover{background:#076858}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);background:#123448;color:#fff;padding:24px 0}
+.metrics div{padding:0 22px;border-right:1px solid #486071}
+.metrics div:last-child{border:none}
+.metrics span{display:block;color:#b4dad8;font-size:.89rem}
+.metrics strong{font-size:clamp(1.55rem,3vw,2.2rem);font-variant-numeric:tabular-nums}
+article{background:white;padding:22px 26px;margin:22px 0;border:1px solid #d7e0de}
+h2{font-size:1.22rem;margin:0}
+p{color:#445b69;margin:6px 0 12px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:14px 8px;text-align:right;border-bottom:1px solid #e0e7e6}
+th{font-size:.8rem;color:#405c6c}
+td:first-child,th:first-child{text-align:left}
+td:last-child{text-align:right;width:32%;padding-right:0}
+.bar{background:#e3edeb;display:inline-block;width:64%;margin-right:10px;text-align:left}
+.bar i{display:block;height:10px;background:#087668}
+td b{display:inline-block;min-width:62px;text-align:right}
+footer{font-size:.86rem;color:#445b69}
+@media(max-width:680px){
+    main{padding:18px 4%}
+    .metrics{grid-template-columns:1fr 1fr;row-gap:16px}
+    .metrics div{border:none;padding:0 14px}
+    article{padding:15px 10px}
+    .bar{display:none}
+    th,td{padding:10px 4px;font-size:.82rem}
+    td:last-child{width:auto}
+    .filters{gap:10px}
+    header small{font-size:.74rem}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>SERVICE OPERATIONS</span><small>Synthetic study &nbsp; / &nbsp; First 60 days of 2025</small></header>
+<h1>Where are service targets slipping?</h1>
+<p>Review resolved tickets by team, starting priority and reopening history.</p>
+<section class="filters" aria-label="Filters">
+<label>Team<select id="team"><option value="">All teams</option><option>Central</option><option>North</option><option>West</option></select></label>
+<label>Starting priority<select id="priority"><option value="">All priorities</option><option>P1</option><option>P2</option><option>P3</option></select></label>
+<label>History<select id="history"><option value="">All tickets</option><option value="1">Reopened</option><option value="0">Never reopened</option></select></label>
+<button id="reset">Reset filters</button>
+</section>
+<section class="metrics" aria-live="polite">
+<div><span>Resolved</span><strong id="tickets"></strong></div>
+<div><span>Breaches</span><strong id="breaches"></strong></div>
+<div><span>Within target</span><strong id="compliance"></strong></div>
+<div><span>Reopened</span><strong id="reopened"></strong></div>
+</section>
+<article>
+<h2>Breaches by issue</h2>
+<p id="finding"></p>
+<table>
+<thead><tr><th>Issue</th><th>Tickets</th><th>Breaches</th><th>Breach rate</th></tr></thead>
+<tbody id="categories"></tbody>
+</table>
+</article>
+<footer>Local service hours run from 08:00 to 17:00 on weekdays with two simulated closure days. Reopening resumes the clock. Escalation preserves the share of budget already used. The bar scale runs from 0% to 100%.</footer>
+</main>
+<script>
+const summary = [["Central","P1","Access",0,0,12],["Central","P1","Access",0,1,9],["Central","P1","Access",1,0,2],["Central","P1","Access",1,1,2],["Central","P1","Connectivity",0,0,2],["Central","P1","Connectivity",0,1,12],["Central","P1","Connectivity",1,0,1],["Central","P1","Connectivity",1,1,2],["Central","P1","Device setup",0,0,9],["Central","P1","Device setup",0,1,1],["Central","P1","Device setup",1,1,2],["Central","P1","Payments",0,1,7],["Central","P1","Payments",1,0,1],["Central","P1","Payments",1,1,2],["Central","P1","Sync errors",0,0,1],["Central","P1","Sync errors",0,1,11],["Central","P2","Access",0,0,51],["Central","P2","Access",0,1,23],["Central","P2","Access",1,0,5],["Central","P2","Access",1,1,9],["Central","P2","Connectivity",0,0,27],["Central","P2","Connectivity",0,1,34],["Central","P2","Connectivity",1,0,3],["Central","P2","Connectivity",1,1,11],["Central","P2","Device setup",0,0,18],["Central","P2","Device setup",0,1,15],["Central","P2","Device setup",1,0,1],["Central","P2","Device setup",1,1,5],["Central","P2","Payments",0,0,19],["Central","P2","Payments",0,1,27],["Central","P2","Payments",1,0,4],["Central","P2","Payments",1,1,8],["Central","P2","Sync errors",0,0,8],["Central","P2","Sync errors",0,1,25],["Central","P2","Sync errors",1,1,9],["Central","P3","Access",0,0,69],["Central","P3","Access",0,1,2],["Central","P3","Access",1,0,2],["Central","P3","Access",1,1,2],["Central","P3","Connectivity",0,0,41],["Central","P3","Connectivity",0,1,6],["Central","P3","Connectivity",1,0,8],["Central","P3","Connectivity",1,1,2],["Central","P3","Device setup",0,0,23],["Central","P3","Device setup",0,1,2],["Central","P3","Device setup",1,0,4],["Central","P3","Payments",0,0,23],["Central","P3","Payments",0,1,3],["Central","P3","Payments",1,0,4],["Central","P3","Payments",1,1,2],["Central","P3","Sync errors",0,0,11],["Central","P3","Sync errors",0,1,14],["Central","P3","Sync errors",1,0,2],["Central","P3","Sync errors",1,1,2],["North","P1","Access",0,0,15],["North","P1","Access",0,1,12],["North","P1","Access",1,1,2],["North","P1","Connectivity",0,0,6],["North","P1","Connectivity",0,1,7],["North","P1","Connectivity",1,0,1],["North","P1","Device setup",0,0,1],["North","P1","Device setup",0,1,3],["North","P1","Device setup",1,1,1],["North","P1","Payments",0,0,2],["North","P1","Payments",0,1,5],["North","P1","Payments",1,1,2],["North","P1","Sync errors",0,1,9],["North","P1","Sync errors",1,1,1],["North","P2","Access",0,0,65],["North","P2","Access",0,1,21],["North","P2","Access",1,0,6],["North","P2","Access",1,1,9],["North","P2","Connectivity",0,0,31],["North","P2","Connectivity",0,1,39],["North","P2","Connectivity",1,0,3],["North","P2","Connectivity",1,1,9],["North","P2","Device setup",0,0,10],["North","P2","Device setup",0,1,14],["North","P2","Device setup",1,0,1],["North","P2","Device setup",1,1,5],["North","P2","Payments",0,0,26],["North","P2","Payments",0,1,27],["North","P2","Payments",1,0,5],["North","P2","Payments",1,1,3],["North","P2","Sync errors",0,0,9],["North","P2","Sync errors",0,1,25],["North","P2","Sync errors",1,1,2],["North","P3","Access",0,0,50],["North","P3","Access",0,1,4],["North","P3","Access",1,0,16],["North","P3","Access",1,1,1],["North","P3","Connectivity",0,0,40],["North","P3","Connectivity",0,1,9],["North","P3","Connectivity",1,0,4],["North","P3","Connectivity",1,1,1],["North","P3","Device setup",0,0,23],["North","P3","Device setup",0,1,1],["North","P3","Device setup",1,0,5],["North","P3","Device setup",1,1,2],["North","P3","Payments",0,0,26],["North","P3","Payments",0,1,6],["North","P3","Payments",1,0,4],["North","P3","Sync errors",0,0,23],["North","P3","Sync errors",0,1,11],["North","P3","Sync errors",1,0,3],["North","P3","Sync errors",1,1,2],["West","P1","Access",0,0,14],["West","P1","Access",0,1,7],["West","P1","Access",1,1,6],["West","P1","Connectivity",0,0,6],["West","P1","Connectivity",0,1,7],["West","P1","Connectivity",1,1,3],["West","P1","Device setup",0,0,4],["West","P1","Device setup",0,1,6],["West","P1","Device setup",1,1,2],["West","P1","Payments",0,0,2],["West","P1","Payments",0,1,7],["West","P1","Sync errors",0,0,5],["West","P1","Sync errors",0,1,5],["West","P1","Sync errors",1,1,2],["West","P2","Access",0,0,47],["West","P2","Access",0,1,20],["West","P2","Access",1,0,8],["West","P2","Access",1,1,10],["West","P2","Connectivity",0,0,31],["West","P2","Connectivity",0,1,30],["West","P2","Connectivity",1,0,3],["West","P2","Connectivity",1,1,3],["West","P2","Device setup",0,0,17],["West","P2","Device setup",0,1,12],["West","P2","Device setup",1,1,4],["West","P2","Payments",0,0,26],["West","P2","Payments",0,1,24],["West","P2","Payments",1,1,7],["West","P2","Sync errors",0,0,9],["West","P2","Sync errors",0,1,24],["West","P2","Sync errors",1,0,1],["West","P2","Sync errors",1,1,3],["West","P3","Access",0,0,52],["West","P3","Access",0,1,1],["West","P3","Access",1,0,16],["West","P3","Access",1,1,1],["West","P3","Connectivity",0,0,44],["West","P3","Connectivity",0,1,5],["West","P3","Connectivity",1,0,9],["West","P3","Connectivity",1,1,1],["West","P3","Device setup",0,0,20],["West","P3","Device setup",0,1,2],["West","P3","Device setup",1,0,4],["West","P3","Payments",0,0,35],["West","P3","Payments",0,1,3],["West","P3","Payments",1,0,5],["West","P3","Payments",1,1,3],["West","P3","Sync errors",0,0,19],["West","P3","Sync errors",0,1,9],["West","P3","Sync errors",1,0,3],["West","P3","Sync errors",1,1,5]];
+const byId = id => document.getElementById(id);
+const filters = ["team","priority","history"].map(byId);
+const percent = ratio => (100 * ratio).toFixed(1) + "%";
+
+function render() {
+    const [team, priority, history] = filters.map(el => el.value);
+    const groups = new Map();
+    let resolved = 0, missed = 0, reopened = 0;
+    for (const [queue, level, category, repeat, breach, count] of summary) {
+        if (team && team !== queue) continue;
+        if (priority && priority !== level) continue;
+        if (history && Number(history) !== repeat) continue;
+        const row = groups.get(category) || {category, count:0, missed:0};
+        row.count += count;
+        row.missed += breach * count;
+        groups.set(category, row);
+        resolved += count;
+        missed += count * breach;
+        reopened += count * repeat;
+    }
+    byId("tickets").textContent = resolved.toLocaleString("en-US");
+    byId("breaches").textContent = missed;
+    byId("compliance").textContent = resolved ? percent(1 - missed / resolved) : "—";
+    byId("reopened").textContent = reopened;
+    const ordered = Array.from(groups.values()).sort((a,b) => b.missed - a.missed || b.count - a.count);
+    const body = byId("categories");
+    body.replaceChildren();
+    for (const row of ordered) {
+        const tr = body.insertRow();
+        for (const value of [row.category, row.count, row.missed]) tr.insertCell().textContent = value;
+        const rate = row.missed / row.count;
+        const cell = tr.insertCell();
+        const bar = document.createElement("span");
+        bar.className = "bar";
+        const fill = document.createElement("i");
+        fill.style.width = percent(rate);
+        bar.append(fill);
+        const label = document.createElement("b");
+        label.textContent = percent(rate);
+        cell.append(bar,label);
+    }
+    const top = ordered[0];
+    const maxRate = Math.max(...ordered.map(r => r.missed/r.count));
+    byId("finding").textContent = top ?
+        "Largest breach count is " + top.missed + ". Highest issue-level rate is " + percent(maxRate) + "." :
+        "No tickets match this selection.";
+}
+filters.forEach(el => el.addEventListener("change", render));
+byId("reset").addEventListener("click", () => {
+    filters.forEach(el => el.value = "");
+    render();
+});
+render();
+</script>
+</body>
+</html>
